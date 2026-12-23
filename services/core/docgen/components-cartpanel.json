@@ -1,0 +1,512 @@
+{
+  "components": {
+    "components-cartpanel": {
+      "id": "components-cartpanel",
+      "path": "./src/components/cart-panel/CartPanel.stories.tsx",
+      "name": "CartPanel",
+      "description": "BEM block `.k-cart-panel`; elements `__list`, `__action`.\nComposes `ServiceWindow` (wide), `CartLine`, `OrderSummary` and `EmptyState` (inline).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CartPanel",
+        "exportName": "CartPanel",
+        "filePath": "src/components/cart-panel/CartPanel.tsx",
+        "props": {
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "CartPanelItem[]",
+              "element": {
+                "name": "CartPanelItem"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartPanelProps",
+              "fileName": "src/components/cart-panel/CartPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartPanelProps",
+                "fileName": "src/components/cart-panel/CartPanel.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'Корзина'"
+            },
+            "parent": {
+              "name": "CartPanelProps",
+              "fileName": "src/components/cart-panel/CartPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartPanelProps",
+                "fileName": "src/components/cart-panel/CartPanel.tsx"
+              }
+            ]
+          },
+          "subtitle": {
+            "name": "subtitle",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Overrides the generated `N предметов за игровые деньги` summary.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartPanelProps",
+              "fileName": "src/components/cart-panel/CartPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartPanelProps",
+                "fileName": "src/components/cart-panel/CartPanel.tsx"
+              }
+            ]
+          },
+          "totalLabel": {
+            "name": "totalLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'Итого'"
+            },
+            "parent": {
+              "name": "CartPanelProps",
+              "fileName": "src/components/cart-panel/CartPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartPanelProps",
+                "fileName": "src/components/cart-panel/CartPanel.tsx"
+              }
+            ]
+          },
+          "totalValue": {
+            "name": "totalValue",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'0 $'"
+            },
+            "parent": {
+              "name": "CartPanelProps",
+              "fileName": "src/components/cart-panel/CartPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartPanelProps",
+                "fileName": "src/components/cart-panel/CartPanel.tsx"
+              }
+            ]
+          },
+          "checkoutLabel": {
+            "name": "checkoutLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'Оформить заказ'"
+            },
+            "parent": {
+              "name": "CartPanelProps",
+              "fileName": "src/components/cart-panel/CartPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartPanelProps",
+                "fileName": "src/components/cart-panel/CartPanel.tsx"
+              }
+            ]
+          },
+          "emptyTitle": {
+            "name": "emptyTitle",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartPanelProps",
+              "fileName": "src/components/cart-panel/CartPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartPanelProps",
+                "fileName": "src/components/cart-panel/CartPanel.tsx"
+              }
+            ]
+          },
+          "emptyDescription": {
+            "name": "emptyDescription",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartPanelProps",
+              "fileName": "src/components/cart-panel/CartPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartPanelProps",
+                "fileName": "src/components/cart-panel/CartPanel.tsx"
+              }
+            ]
+          },
+          "emptyActionLabel": {
+            "name": "emptyActionLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartPanelProps",
+              "fileName": "src/components/cart-panel/CartPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartPanelProps",
+                "fileName": "src/components/cart-panel/CartPanel.tsx"
+              }
+            ]
+          },
+          "onCheckout": {
+            "name": "onCheckout",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartPanelProps",
+              "fileName": "src/components/cart-panel/CartPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartPanelProps",
+                "fileName": "src/components/cart-panel/CartPanel.tsx"
+              }
+            ]
+          },
+          "onEmptyAction": {
+            "name": "onEmptyAction",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartPanelProps",
+              "fileName": "src/components/cart-panel/CartPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartPanelProps",
+                "fileName": "src/components/cart-panel/CartPanel.tsx"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartPanelProps",
+              "fileName": "src/components/cart-panel/CartPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartPanelProps",
+                "fileName": "src/components/cart-panel/CartPanel.tsx"
+              }
+            ]
+          },
+          "onQuantityChange": {
+            "name": "onQuantityChange",
+            "required": false,
+            "type": {
+              "name": "(id: string, quantity: number) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartPanelProps",
+              "fileName": "src/components/cart-panel/CartPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartPanelProps",
+                "fileName": "src/components/cart-panel/CartPanel.tsx"
+              }
+            ]
+          },
+          "onRemove": {
+            "name": "onRemove",
+            "required": false,
+            "type": {
+              "name": "(id: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartPanelProps",
+              "fileName": "src/components/cart-panel/CartPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartPanelProps",
+                "fileName": "src/components/cart-panel/CartPanel.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes"
+            ],
+            "count": 277
+          }
+        ]
+      },
+      "argTypes": {
+        "items": {
+          "name": "items",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "CartPanelItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "CartPanelItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "CartPanelItem[]"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Корзина'"
+            }
+          }
+        },
+        "subtitle": {
+          "name": "subtitle",
+          "description": "Overrides the generated `N предметов за игровые деньги` summary.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "totalLabel": {
+          "name": "totalLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Итого'"
+            }
+          }
+        },
+        "totalValue": {
+          "name": "totalValue",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'0 $'"
+            }
+          }
+        },
+        "checkoutLabel": {
+          "name": "checkoutLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Оформить заказ'"
+            }
+          }
+        },
+        "emptyTitle": {
+          "name": "emptyTitle",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "emptyDescription": {
+          "name": "emptyDescription",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "emptyActionLabel": {
+          "name": "emptyActionLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onCheckout": {
+          "name": "onCheckout",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onEmptyAction": {
+          "name": "onEmptyAction",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onQuantityChange": {
+          "name": "onQuantityChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(id: string, quantity: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(id: string, quantity: number) => void"
+            }
+          }
+        },
+        "onRemove": {
+          "name": "onRemove",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(id: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(id: string) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "components": {
+    "components-showcasebanner": {
+      "id": "components-showcasebanner",
+      "name": "ShowcaseBanner",
+      "path": "./src/components/showcase-banner/ShowcaseBanner.stories.tsx",
+      "import": "import { ShowcaseBanner } from './ShowcaseBanner';",
+      "stories": {
+        "components-showcasebanner--night": {
+          "id": "components-showcasebanner--night",
+          "name": "Night",
+          "snippet": "const Night = () => (\n  <ShowcaseBanner\n    tone=\"night\"\n    title=\"Премиум\"\n    description=\"Авторская мебель за реальные деньги. Только внешний вид. В демо оплата отключена.\"\n    image={new URL('./assets/banner-night.jpg', import.meta.url).href}\n  />\n);",
+          "template": [
+            "const Night = () => (\n  <ShowcaseBanner",
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n    tone=\"night\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Премиум\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Авторская мебель за реальные деньги. Только внешний вид. В демо оплата отключена.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={new URL('./assets/banner-night.jpg', import.meta.url).href}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tone",
+                "title",
+                "description",
+                "image"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Banner / night — violet premium backdrop."
+        },
+        "components-showcasebanner--show": {
+          "id": "components-showcasebanner--show",
+          "name": "Show",
+          "snippet": "const Show = () => (\n  <ShowcaseBanner\n    tone=\"show\"\n    title=\"Ивенты и шоу\"\n    description=\"Арендуй декорации на сутки для своей площадки или купи отдельные предметы навсегда.\"\n    image={new URL('./assets/banner-show.jpg', import.meta.url).href}\n  />\n);",
+          "template": [
+            "const Show = () => (\n  <ShowcaseBanner",
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n    tone=\"show\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Ивенты и шоу\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Арендуй декорации на сутки для своей площадки или купи отдельные предметы навсегда.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={new URL('./assets/banner-show.jpg', import.meta.url).href}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tone",
+                "title",
+                "description",
+                "image"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Banner / show — blue rental backdrop."
+        },
+        "components-showcasebanner--rewards": {
+          "id": "components-showcasebanner--rewards",
+          "name": "Rewards",
+          "snippet": "const Rewards = () => (\n  <ShowcaseBanner\n    tone=\"rewards\"\n    title=\"Закрытые коллекции\"\n    description=\"Награды за участие в жизни города. Здесь видно, что осталось сделать и какие события уже прошли.\"\n    image={new URL('./assets/banner-rewards.jpg', import.meta.url).href}\n  />\n);",
+          "template": [
+            "const Rewards = () => (\n  <ShowcaseBanner",
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n    tone=\"rewards\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Закрытые коллекции\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Награды за участие в жизни города. Здесь видно, что осталось сделать и какие события уже прошли.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={new URL('./assets/banner-rewards.jpg', import.meta.url).href}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tone",
+                "title",
+                "description",
+                "image"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Banner / rewards — gold rewards backdrop."
+        },
+        "components-showcasebanner--short-copy": {
+          "id": "components-showcasebanner--short-copy",
+          "name": "Short Copy",
+          "snippet": "const ShortCopy = () => (\n  <ShowcaseBanner\n    tone=\"show\"\n    title=\"Ивенты и шоу\"\n    description=\"Аренда декораций на сутки.\"\n    image={new URL('./assets/banner-show.jpg', import.meta.url).href}\n  />\n);",
+          "template": [
+            "const ShortCopy = () => (\n  <ShowcaseBanner",
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n    tone=\"show\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Ивенты и шоу\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Аренда декораций на сутки.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={new URL('./assets/banner-show.jpg', import.meta.url).href}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tone",
+                "title",
+                "description",
+                "image"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Single-line state — short description."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,497 @@
+{
+  "components": {
+    "components-quantitystepper": {
+      "id": "components-quantitystepper",
+      "name": "QuantityStepper",
+      "path": "./src/components/quantity-stepper/QuantityStepper.stories.tsx",
+      "import": "import { QuantityStepper } from './QuantityStepper';",
+      "stories": {
+        "components-quantitystepper--default": {
+          "id": "components-quantitystepper--default",
+          "name": "Default",
+          "snippet": "const Default = () => <QuantityStepper defaultValue={1} appearance=\"light\" />;",
+          "template": [
+            "const Default = () => <QuantityStepper",
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue={1}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "appearance",
+              "text": " appearance=\"light\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "defaultValue",
+                "appearance"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-quantitystepper--value-five": {
+          "id": "components-quantitystepper--value-five",
+          "name": "Value Five",
+          "snippet": "const ValueFive = () => <QuantityStepper defaultValue={5} appearance=\"light\" />;",
+          "template": [
+            "const ValueFive = () => <QuantityStepper",
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue={5}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "appearance",
+              "text": " appearance=\"light\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "defaultValue",
+                "appearance"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-quantitystepper--min-reached": {
+          "id": "components-quantitystepper--min-reached",
+          "name": "Min Reached",
+          "snippet": "const MinReached = () => (\n  <QuantityStepper defaultValue={1} appearance=\"light\" min={1} />\n);",
+          "template": [
+            "const MinReached = () => (\n  <QuantityStepper",
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue={1}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "appearance",
+              "text": " appearance=\"light\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": " min={1}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "defaultValue",
+                "appearance",
+                "min"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Decrement is disabled on the lower bound."
+        },
+        "components-quantitystepper--max-reached": {
+          "id": "components-quantitystepper--max-reached",
+          "name": "Max Reached",
+          "snippet": "const MaxReached = () => (\n  <QuantityStepper defaultValue={5} appearance=\"light\" min={1} max={5} />\n);",
+          "template": [
+            "const MaxReached = () => (\n  <QuantityStepper",
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue={5}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "appearance",
+              "text": " appearance=\"light\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": " min={1}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": " max={5}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "defaultValue",
+                "appearance",
+                "min",
+                "max"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Increment is disabled on the upper bound."
+        },
+        "components-quantitystepper--disabled": {
+          "id": "components-quantitystepper--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <QuantityStepper defaultValue={1} appearance=\"light\" disabled />\n);",
+          "template": [
+            "const Disabled = () => (\n  <QuantityStepper",
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue={1}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "appearance",
+              "text": " appearance=\"light\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "defaultValue",
+                "appearance",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Whole control disabled."
+        },
+        "components-quantitystepper--step-two": {
+          "id": "components-quantitystepper--step-two",
+          "name": "Step Two",
+          "snippet": "const StepTwo = () => (\n  <QuantityStepper\n    defaultValue={2}\n    appearance=\"light\"\n    min={2}\n    max={20}\n    step={2}\n  />\n);",
+          "template": [
+            "const StepTwo = () => (\n  <QuantityStepper",
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "appearance",
+              "text": "\n    appearance=\"light\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "defaultValue",
+                "appearance",
+                "min",
+                "max",
+                "step"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Step of 2 with a large upper bound."
+        },
+        "components-quantitystepper--increment-only": {
+          "id": "components-quantitystepper--increment-only",
+          "name": "Increment Only",
+          "snippet": "const IncrementOnly = () => (\n  <QuantityStepper defaultValue={1} appearance=\"light\" showDecrement={false} />\n);",
+          "template": [
+            "const IncrementOnly = () => (\n  <QuantityStepper",
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue={1}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "appearance",
+              "text": " appearance=\"light\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showDecrement",
+              "text": " showDecrement={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "defaultValue",
+                "appearance",
+                "showDecrement"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Decrement control hidden."
+        },
+        "components-quantitystepper--decrement-only": {
+          "id": "components-quantitystepper--decrement-only",
+          "name": "Decrement Only",
+          "snippet": "const DecrementOnly = () => (\n  <QuantityStepper defaultValue={1} appearance=\"light\" showIncrement={false} />\n);",
+          "template": [
+            "const DecrementOnly = () => (\n  <QuantityStepper",
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue={1}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "appearance",
+              "text": " appearance=\"light\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showIncrement",
+              "text": " showIncrement={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "defaultValue",
+                "appearance",
+                "showIncrement"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Increment control hidden."
+        },
+        "components-quantitystepper--dark": {
+          "id": "components-quantitystepper--dark",
+          "name": "Dark",
+          "snippet": "const Dark = () => <QuantityStepper defaultValue={1} appearance=\"dark\" />;",
+          "template": [
+            "const Dark = () => <QuantityStepper",
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue={1}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "appearance",
+              "text": " appearance=\"dark\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "defaultValue",
+                "appearance"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "HUD V2 dark appearance — 148×36 panel with coloured glyphs."
+        },
+        "components-quantitystepper--dark-value": {
+          "id": "components-quantitystepper--dark-value",
+          "name": "Dark Value",
+          "snippet": "const DarkValue = () => <QuantityStepper defaultValue={28} appearance=\"dark\" />;",
+          "template": [
+            "const DarkValue = () => <QuantityStepper",
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue={28}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "appearance",
+              "text": " appearance=\"dark\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "defaultValue",
+                "appearance"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-quantitystepper--dark-max-reached": {
+          "id": "components-quantitystepper--dark-max-reached",
+          "name": "Dark Max Reached",
+          "snippet": "const DarkMaxReached = () => (\n  <QuantityStepper defaultValue={10} appearance=\"dark\" min={1} max={10} />\n);",
+          "template": [
+            "const DarkMaxReached = () => (\n  <QuantityStepper",
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue={10}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "appearance",
+              "text": " appearance=\"dark\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": " min={1}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": " max={10}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "defaultValue",
+                "appearance",
+                "min",
+                "max"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-quantitystepper--dark-disabled": {
+          "id": "components-quantitystepper--dark-disabled",
+          "name": "Dark Disabled",
+          "snippet": "const DarkDisabled = () => (\n  <QuantityStepper defaultValue={1} appearance=\"dark\" disabled />\n);",
+          "template": [
+            "const DarkDisabled = () => (\n  <QuantityStepper",
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue={1}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "appearance",
+              "text": " appearance=\"dark\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "defaultValue",
+                "appearance",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-quantitystepper--appearances": {
+          "id": "components-quantitystepper--appearances",
+          "name": "Appearances",
+          "snippet": "const Appearances = () => (\n  <div style={{ display: 'flex', gap: '20rem', alignItems: 'center' }}>\n    <QuantityStepper appearance=\"light\" defaultValue={1} />\n    <QuantityStepper appearance=\"dark\" defaultValue={1} />\n    <QuantityStepper appearance=\"dark\" defaultValue={10} min={1} max={10} />\n    <QuantityStepper appearance=\"dark\" defaultValue={1} disabled />\n  </div>\n);",
+          "template": [
+            "const Appearances = () => (\n  <div style={{ display: 'flex', gap: '20rem', alignItems: 'center' }}>\n    <QuantityStepper appearance=\"light\" defaultValue={1} />\n    <QuantityStepper appearance=\"dark\" defaultValue={1} />\n    <QuantityStepper appearance=\"dark\" defaultValue={10} min={1} max={10} />\n    <QuantityStepper appearance=\"dark\" defaultValue={1} disabled />\n  </div>\n);"
+          ],
+          "description": "Both appearances side by side."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

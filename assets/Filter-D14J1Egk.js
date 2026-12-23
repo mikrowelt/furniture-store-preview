@@ -1,0 +1,1 @@
+import{j as n}from"./jsx-runtime-u17CrQMm.js";function l({active:t=!1,type:e="button",className:r="",children:s,...o}){const i=["k-filter",t?"k-filter--active":"",r].filter(Boolean).join(" ");return n.jsx("button",{type:e,"aria-pressed":t,className:i,...o,children:s})}export{l as F};

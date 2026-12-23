@@ -1,0 +1,22 @@
+{
+  "components": {
+    "pages-servicewindows": {
+      "id": "pages-servicewindows",
+      "name": "ServiceWindows",
+      "path": "./src/pages/service-windows.stories.tsx",
+      "import": "import { Confirmation } from '../components/confirmation/Confirmation';\nimport { RoleAccess } from '../components/role-access/RoleAccess';\nimport { StoreGuide } from '../components/store-guide/StoreGuide';",
+      "stories": {
+        "pages-servicewindows--kit": {
+          "id": "pages-servicewindows--kit",
+          "name": "Kit",
+          "snippet": "const Kit = () => (\n  <div className=\"k-page k-service-windows-page\">\n    <p className=\"k-service-windows-page__label\">{'14   /   Сервисные окна'}</p>\n    <Confirmation\n      title=\"Завершить аренду?\"\n      description=\"Весь набор «Открытый микрофон» исчезнет с площадки и из проката. Оплата за сутки не возвращается.\"\n      confirmLabel=\"Вернуть набор\"\n      cancelLabel=\"Отмена\"\n    />\n    <Confirmation\n      title=\"Сбросить демо?\"\n      description=\"Очистятся покупки, расстановка, избранное и корзина в этом прототипе. Баланс вернётся к 28 500 $.\"\n      confirmLabel=\"Сбросить\"\n      cancelLabel=\"Отмена\"\n    />\n    <RoleAccess\n      eyebrow=\"KULT HOME · ДЕМОРОЛЬ\"\n      title=\"Проверить доступ по роли\"\n      description=\"Это переключатель для макета. В игре роль и право расстановки задаёт сервер. Просмотр открывает служебный каталог. Расстановка дополнительно даёт право менять план своей площадки.\"\n      roles={[\n        { id: 'medics', title: 'Медики', subtitle: 'Больница' },\n        { id: 'police', title: 'Полиция', subtitle: 'Полицейский участок' },\n        { id: 'studio', title: 'Киностудия', subtitle: 'Павильон киностудии' },\n      ]}\n      footerLabel=\"Обычный игрок\"\n    />\n    <StoreGuide\n      eyebrow=\"KULT HOME · ДЕМО\"\n      title=\"Как устроен магазин\"\n      sections={guideSections}\n      footnote=\"Локальный прототип. Суммы, размеры, условия и изображения примерные. Нет соединения с сервером или платёжной системой.\"\n      actionLabel=\"Понятно\"\n    />\n  </div>\n);",
+          "template": [
+            "const Kit = () => (\n  <div className=\"k-page k-service-windows-page\">\n    <p className=\"k-service-windows-page__label\">{'14   /   Сервисные окна'}</p>\n    <Confirmation\n      title=\"Завершить аренду?\"\n      description=\"Весь набор «Открытый микрофон» исчезнет с площадки и из проката. Оплата за сутки не возвращается.\"\n      confirmLabel=\"Вернуть набор\"\n      cancelLabel=\"Отмена\"\n    />\n    <Confirmation\n      title=\"Сбросить демо?\"\n      description=\"Очистятся покупки, расстановка, избранное и корзина в этом прототипе. Баланс вернётся к 28 500 $.\"\n      confirmLabel=\"Сбросить\"\n      cancelLabel=\"Отмена\"\n    />\n    <RoleAccess\n      eyebrow=\"KULT HOME · ДЕМОРОЛЬ\"\n      title=\"Проверить доступ по роли\"\n      description=\"Это переключатель для макета. В игре роль и право расстановки задаёт сервер. Просмотр открывает служебный каталог. Расстановка дополнительно даёт право менять план своей площадки.\"\n      roles={[\n        { id: 'medics', title: 'Медики', subtitle: 'Больница' },\n        { id: 'police', title: 'Полиция', subtitle: 'Полицейский участок' },\n        { id: 'studio', title: 'Киностудия', subtitle: 'Павильон киностудии' },\n      ]}\n      footerLabel=\"Обычный игрок\"\n    />\n    <StoreGuide\n      eyebrow=\"KULT HOME · ДЕМО\"\n      title=\"Как устроен магазин\"\n      sections={guideSections}\n      footnote=\"Локальный прототип. Суммы, размеры, условия и изображения примерные. Нет соединения с сервером или платёжной системой.\"\n      actionLabel=\"Понятно\"\n    />\n  </div>\n);"
+          ],
+          "description": "Kit 14 · Сервисные окна — confirmations, role access switcher, store guide."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

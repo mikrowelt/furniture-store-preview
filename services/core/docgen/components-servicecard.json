@@ -1,0 +1,384 @@
+{
+  "components": {
+    "components-servicecard": {
+      "id": "components-servicecard",
+      "path": "./src/components/service-card/ServiceCard.stories.tsx",
+      "name": "ServiceCard",
+      "description": "BEM block `.k-service-card`, elements `__preview`, `__description`, `__action`.\nSurface, eyebrow, title and close are composed from `.k-service-window`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ServiceCard",
+        "exportName": "ServiceCard",
+        "filePath": "src/components/service-card/ServiceCard.tsx",
+        "props": {
+          "eyebrow": {
+            "name": "eyebrow",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Small uppercase kicker above the title, e.g. «МЕДИКИ · СЛУЖЕБНЫЙ ПРЕДМЕТ».",
+            "defaultValue": null,
+            "parent": {
+              "name": "ServiceCardProps",
+              "fileName": "src/components/service-card/ServiceCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ServiceCardProps",
+                "fileName": "src/components/service-card/ServiceCard.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ServiceCardProps",
+              "fileName": "src/components/service-card/ServiceCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ServiceCardProps",
+                "fileName": "src/components/service-card/ServiceCard.tsx"
+              }
+            ]
+          },
+          "preview": {
+            "name": "preview",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Preview media — an `<img>` of the photo or equipment artwork.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ServiceCardProps",
+              "fileName": "src/components/service-card/ServiceCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ServiceCardProps",
+                "fileName": "src/components/service-card/ServiceCard.tsx"
+              }
+            ]
+          },
+          "previewVariant": {
+            "name": "previewVariant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"photo\" | \"artwork\"",
+              "value": [
+                {
+                  "value": "\"photo\""
+                },
+                {
+                  "value": "\"artwork\""
+                }
+              ]
+            },
+            "description": "`photo` covers the frame with the image; `artwork` places the equipment SVG on the dark tinted stage.",
+            "defaultValue": {
+              "value": "'photo'"
+            },
+            "parent": {
+              "name": "ServiceCardProps",
+              "fileName": "src/components/service-card/ServiceCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ServiceCardProps",
+                "fileName": "src/components/service-card/ServiceCard.tsx"
+              }
+            ]
+          },
+          "actionLabel": {
+            "name": "actionLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ServiceCardProps",
+              "fileName": "src/components/service-card/ServiceCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ServiceCardProps",
+                "fileName": "src/components/service-card/ServiceCard.tsx"
+              }
+            ]
+          },
+          "onAction": {
+            "name": "onAction",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ServiceCardProps",
+              "fileName": "src/components/service-card/ServiceCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ServiceCardProps",
+                "fileName": "src/components/service-card/ServiceCard.tsx"
+              }
+            ]
+          },
+          "showClose": {
+            "name": "showClose",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "ServiceCardProps",
+              "fileName": "src/components/service-card/ServiceCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ServiceCardProps",
+                "fileName": "src/components/service-card/ServiceCard.tsx"
+              }
+            ]
+          },
+          "closeLabel": {
+            "name": "closeLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'Закрыть'"
+            },
+            "parent": {
+              "name": "ServiceCardProps",
+              "fileName": "src/components/service-card/ServiceCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ServiceCardProps",
+                "fileName": "src/components/service-card/ServiceCard.tsx"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ServiceCardProps",
+              "fileName": "src/components/service-card/ServiceCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ServiceCardProps",
+                "fileName": "src/components/service-card/ServiceCard.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Description paragraphs (14/18 secondary text, 17rem gap).",
+            "defaultValue": null,
+            "parent": {
+              "name": "ServiceCardProps",
+              "fileName": "src/components/service-card/ServiceCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ServiceCardProps",
+                "fileName": "src/components/service-card/ServiceCard.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes"
+            ],
+            "count": 276
+          }
+        ]
+      },
+      "argTypes": {
+        "eyebrow": {
+          "name": "eyebrow",
+          "description": "Small uppercase kicker above the title, e.g. «МЕДИКИ · СЛУЖЕБНЫЙ ПРЕДМЕТ».",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "preview": {
+          "name": "preview",
+          "description": "Preview media — an `<img>` of the photo or equipment artwork.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "previewVariant": {
+          "name": "previewVariant",
+          "description": "`photo` covers the frame with the image; `artwork` places the equipment SVG on the dark tinted stage.",
+          "type": {
+            "required": false,
+            "raw": "\"photo\" | \"artwork\"",
+            "name": "enum",
+            "value": [
+              "photo",
+              "artwork"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"photo\" | \"artwork\""
+            },
+            "defaultValue": {
+              "summary": "'photo'"
+            }
+          }
+        },
+        "actionLabel": {
+          "name": "actionLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onAction": {
+          "name": "onAction",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "showClose": {
+          "name": "showClose",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "closeLabel": {
+          "name": "closeLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Закрыть'"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Description paragraphs (14/18 secondary text, 17rem gap).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

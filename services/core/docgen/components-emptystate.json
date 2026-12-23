@@ -1,0 +1,295 @@
+{
+  "components": {
+    "components-emptystate": {
+      "id": "components-emptystate",
+      "path": "./src/components/empty-state/EmptyState.stories.tsx",
+      "name": "EmptyState",
+      "description": "BEM block: `.k-empty-state`, elements `__icon` / `__title` / `__description` / `__action`;\nmodifiers `--panel` (Kit/07 1144×284), `--inline` (compact cart empty) and the\nKit/08 copy variants `--inventory` / `--rental` / `--history` / `--installed`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "EmptyState",
+        "exportName": "EmptyState",
+        "filePath": "src/components/empty-state/EmptyState.tsx",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"panel\" | \"inline\" | \"inventory\" | \"rental\" | \"history\" | \"installed\"",
+              "value": [
+                {
+                  "value": "\"panel\""
+                },
+                {
+                  "value": "\"inline\""
+                },
+                {
+                  "value": "\"inventory\""
+                },
+                {
+                  "value": "\"rental\""
+                },
+                {
+                  "value": "\"history\""
+                },
+                {
+                  "value": "\"installed\""
+                }
+              ]
+            },
+            "description": "`panel` — Kit/07 favourites empty; `inline` — compact cart empty;\n`inventory` / `rental` / `history` / `installed` — the four Kit/08\n«Моя мебель» empty states (same 1144×284 panel styling, Figma copy).",
+            "defaultValue": {
+              "value": "'panel'"
+            },
+            "parent": {
+              "name": "EmptyStateProps",
+              "fileName": "src/components/empty-state/EmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EmptyStateProps",
+                "fileName": "src/components/empty-state/EmptyState.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Headline. Defaults to the variant's Figma copy.",
+            "defaultValue": null,
+            "parent": {
+              "name": "EmptyStateProps",
+              "fileName": "src/components/empty-state/EmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EmptyStateProps",
+                "fileName": "src/components/empty-state/EmptyState.tsx"
+              }
+            ]
+          },
+          "description": {
+            "name": "description",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Supporting line under the headline. Pass `null` to hide it.",
+            "defaultValue": null,
+            "parent": {
+              "name": "EmptyStateProps",
+              "fileName": "src/components/empty-state/EmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EmptyStateProps",
+                "fileName": "src/components/empty-state/EmptyState.tsx"
+              }
+            ]
+          },
+          "actionLabel": {
+            "name": "actionLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Primary button label. Pass an empty string to hide the button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "EmptyStateProps",
+              "fileName": "src/components/empty-state/EmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EmptyStateProps",
+                "fileName": "src/components/empty-state/EmptyState.tsx"
+              }
+            ]
+          },
+          "onAction": {
+            "name": "onAction",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "EmptyStateProps",
+              "fileName": "src/components/empty-state/EmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EmptyStateProps",
+                "fileName": "src/components/empty-state/EmptyState.tsx"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Glyph shown above the headline. Defaults to the variant's icon.",
+            "defaultValue": null,
+            "parent": {
+              "name": "EmptyStateProps",
+              "fileName": "src/components/empty-state/EmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EmptyStateProps",
+                "fileName": "src/components/empty-state/EmptyState.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "EmptyStateProps",
+              "fileName": "src/components/empty-state/EmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EmptyStateProps",
+                "fileName": "src/components/empty-state/EmptyState.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes"
+            ],
+            "count": 276
+          }
+        ]
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "`panel` — Kit/07 favourites empty; `inline` — compact cart empty;\n`inventory` / `rental` / `history` / `installed` — the four Kit/08\n«Моя мебель» empty states (same 1144×284 panel styling, Figma copy).",
+          "type": {
+            "required": false,
+            "raw": "\"panel\" | \"inline\" | \"inventory\" | \"rental\" | \"history\" | \"installed\"",
+            "name": "enum",
+            "value": [
+              "panel",
+              "inline",
+              "inventory",
+              "rental",
+              "history",
+              "installed"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"panel\" | \"inline\" | \"inventory\" | \"rental\" | \"history\" | \"installed\""
+            },
+            "defaultValue": {
+              "summary": "'panel'"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "Headline. Defaults to the variant's Figma copy.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "description": {
+          "name": "description",
+          "description": "Supporting line under the headline. Pass `null` to hide it.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "actionLabel": {
+          "name": "actionLabel",
+          "description": "Primary button label. Pass an empty string to hide the button.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onAction": {
+          "name": "onAction",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "Glyph shown above the headline. Defaults to the variant's icon.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

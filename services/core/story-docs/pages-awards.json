@@ -1,0 +1,22 @@
+{
+  "components": {
+    "pages-awards": {
+      "id": "pages-awards",
+      "name": "Awards",
+      "path": "./src/pages/awards.stories.tsx",
+      "import": "import { AwardCard } from '../components/award-card/AwardCard';\nimport { EmptyState } from '../components/empty-state/EmptyState';",
+      "stories": {
+        "pages-awards--kit": {
+          "id": "pages-awards--kit",
+          "name": "Kit",
+          "snippet": "const Kit = () => (\n  <div className=\"k-page k-awards-page\">\n    <section className=\"k-awards-page__kit\">\n      <h2 className=\"k-awards-page__title\">07   /   Награды и статусы</h2>\n      <div className=\"k-awards-page__awards\">\n        {AWARDS.map((award) => (\n          <AwardCard key={award.title} {...award} />\n        ))}\n      </div>\n      <EmptyState />\n    </section>\n  </div>\n);",
+          "template": [
+            "const Kit = () => (\n  <div className=\"k-page k-awards-page\">\n    <section className=\"k-awards-page__kit\">\n      <h2 className=\"k-awards-page__title\">07   /   Награды и статусы</h2>\n      <div className=\"k-awards-page__awards\">\n        {AWARDS.map((award) => (\n          <AwardCard key={award.title} {...award} />\n        ))}\n      </div>\n      <EmptyState />\n    </section>\n  </div>\n);"
+          ],
+          "description": "Kit/07 «Награды и статусы» — full 1440×960 screen."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

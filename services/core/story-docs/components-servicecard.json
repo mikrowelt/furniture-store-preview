@@ -1,0 +1,353 @@
+{
+  "components": {
+    "components-servicecard": {
+      "id": "components-servicecard",
+      "name": "ServiceCard",
+      "path": "./src/components/service-card/ServiceCard.stories.tsx",
+      "import": "import { ServiceCard } from './ServiceCard';\nimport artworkExam from './assets/artwork-exam.svg';\nimport artworkSecurecab from './assets/artwork-securecab.svg';\nimport cameraPreview from './assets/camera-preview.jpg';",
+      "stories": {
+        "components-servicecard--medics": {
+          "id": "components-servicecard--medics",
+          "name": "Medics",
+          "snippet": "const Medics = () => (\n  <ServiceCard\n    eyebrow=\"МЕДИКИ · СЛУЖЕБНЫЙ ПРЕДМЕТ\"\n    title=\"Смотровая кушетка\"\n    previewVariant=\"artwork\"\n    preview={<img src={artworkExam} alt=\"\" />}\n    actionLabel=\"Закрыть\"\n    showClose\n  >\n    <>\n      <p>Кушетка для процедурной. В макете это мебель, без медицинских действий.</p>\n      <p>Место установки: Больница. Предмет не попадает в личный инвентарь.</p>\n    </>\n  </ServiceCard>\n);",
+          "template": [
+            "const Medics = () => (\n  <ServiceCard",
+            {
+              "kind": "attr",
+              "arg": "eyebrow",
+              "text": "\n    eyebrow=\"МЕДИКИ · СЛУЖЕБНЫЙ ПРЕДМЕТ\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Смотровая кушетка\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "previewVariant",
+              "text": "\n    previewVariant=\"artwork\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "preview",
+              "text": "\n    preview={<img src={artworkExam} alt=\"\" />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actionLabel",
+              "text": "\n    actionLabel=\"Закрыть\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showClose",
+              "text": "\n    showClose",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "eyebrow",
+                "title",
+                "previewVariant",
+                "preview",
+                "actionLabel",
+                "showClose",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <p>Кушетка для процедурной. В макете это мебель, без медицинских действий.</p>\n      <p>Место установки: Больница. Предмет не попадает в личный инвентарь.</p>\n    </>",
+              "space": "\n    "
+            },
+            "\n  </ServiceCard>\n);"
+          ]
+        },
+        "components-servicecard--police": {
+          "id": "components-servicecard--police",
+          "name": "Police",
+          "snippet": "const Police = () => (\n  <ServiceCard\n    eyebrow=\"ПОЛИЦИЯ · СЛУЖЕБНЫЙ ПРЕДМЕТ\"\n    title=\"Служебный шкаф\"\n    previewVariant=\"artwork\"\n    preview={<img src={artworkSecurecab} alt=\"\" />}\n    actionLabel=\"Закрыть\"\n    showClose\n  >\n    <>\n      <p>\n        Один шкаф для закрытого хранения; доступ, содержимое и назначение определяет\n        организация. В прототипе двери не интерактивны.\n      </p>\n      <p>Место установки: Полицейский участок. Предмет не попадает в личный инвентарь.</p>\n    </>\n  </ServiceCard>\n);",
+          "template": [
+            "const Police = () => (\n  <ServiceCard",
+            {
+              "kind": "attr",
+              "arg": "eyebrow",
+              "text": "\n    eyebrow=\"ПОЛИЦИЯ · СЛУЖЕБНЫЙ ПРЕДМЕТ\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Служебный шкаф\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "previewVariant",
+              "text": "\n    previewVariant=\"artwork\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "preview",
+              "text": "\n    preview={<img src={artworkSecurecab} alt=\"\" />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actionLabel",
+              "text": "\n    actionLabel=\"Закрыть\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showClose",
+              "text": "\n    showClose",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "eyebrow",
+                "title",
+                "previewVariant",
+                "preview",
+                "actionLabel",
+                "showClose",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <p>\n        Один шкаф для закрытого хранения; доступ, содержимое и назначение определяет\n        организация. В прототипе двери не интерактивны.\n      </p>\n      <p>Место установки: Полицейский участок. Предмет не попадает в личный инвентарь.</p>\n    </>",
+              "space": "\n    "
+            },
+            "\n  </ServiceCard>\n);"
+          ]
+        },
+        "components-servicecard--cinema-studio": {
+          "id": "components-servicecard--cinema-studio",
+          "name": "Cinema Studio",
+          "snippet": "const CinemaStudio = () => (\n  <ServiceCard\n    eyebrow=\"КИНОСТУДИЯ · СЛУЖЕБНЫЙ ПРЕДМЕТ\"\n    title=\"Камера «Дубль»\"\n    previewVariant=\"photo\"\n    preview={<img src={cameraPreview} alt=\"Камера со штативом\" />}\n    actionLabel=\"Закрыть\"\n    showClose\n  >\n    <>\n      <p>Камера со штативом для съёмочной площадки.</p>\n      <p>Место установки: Павильон киностудии. Предмет не попадает в личный инвентарь.</p>\n    </>\n  </ServiceCard>\n);",
+          "template": [
+            "const CinemaStudio = () => (\n  <ServiceCard",
+            {
+              "kind": "attr",
+              "arg": "eyebrow",
+              "text": "\n    eyebrow=\"КИНОСТУДИЯ · СЛУЖЕБНЫЙ ПРЕДМЕТ\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Камера «Дубль»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "previewVariant",
+              "text": "\n    previewVariant=\"photo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "preview",
+              "text": "\n    preview={<img src={cameraPreview} alt=\"Камера со штативом\" />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actionLabel",
+              "text": "\n    actionLabel=\"Закрыть\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showClose",
+              "text": "\n    showClose",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "eyebrow",
+                "title",
+                "previewVariant",
+                "preview",
+                "actionLabel",
+                "showClose",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <p>Камера со штативом для съёмочной площадки.</p>\n      <p>Место установки: Павильон киностудии. Предмет не попадает в личный инвентарь.</p>\n    </>",
+              "space": "\n    "
+            },
+            "\n  </ServiceCard>\n);"
+          ]
+        },
+        "components-servicecard--without-close": {
+          "id": "components-servicecard--without-close",
+          "name": "Without Close",
+          "snippet": "const WithoutClose = () => (\n  <ServiceCard\n    eyebrow=\"МЕДИКИ · СЛУЖЕБНЫЙ ПРЕДМЕТ\"\n    title=\"Смотровая кушетка\"\n    previewVariant=\"artwork\"\n    preview={<img src={artworkExam} alt=\"\" />}\n    actionLabel=\"Закрыть\"\n    showClose={false}\n  >\n    <>\n      <p>Кушетка для процедурной. В макете это мебель, без медицинских действий.</p>\n      <p>Место установки: Больница. Предмет не попадает в личный инвентарь.</p>\n    </>\n  </ServiceCard>\n);",
+          "template": [
+            "const WithoutClose = () => (\n  <ServiceCard",
+            {
+              "kind": "attr",
+              "arg": "eyebrow",
+              "text": "\n    eyebrow=\"МЕДИКИ · СЛУЖЕБНЫЙ ПРЕДМЕТ\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Смотровая кушетка\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "previewVariant",
+              "text": "\n    previewVariant=\"artwork\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "preview",
+              "text": "\n    preview={<img src={artworkExam} alt=\"\" />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actionLabel",
+              "text": "\n    actionLabel=\"Закрыть\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showClose",
+              "text": "\n    showClose={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "eyebrow",
+                "title",
+                "previewVariant",
+                "preview",
+                "actionLabel",
+                "showClose",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <p>Кушетка для процедурной. В макете это мебель, без медицинских действий.</p>\n      <p>Место установки: Больница. Предмет не попадает в личный инвентарь.</p>\n    </>",
+              "space": "\n    "
+            },
+            "\n  </ServiceCard>\n);"
+          ]
+        },
+        "components-servicecard--without-action": {
+          "id": "components-servicecard--without-action",
+          "name": "Without Action",
+          "snippet": "const WithoutAction = () => (\n  <ServiceCard\n    eyebrow=\"МЕДИКИ · СЛУЖЕБНЫЙ ПРЕДМЕТ\"\n    title=\"Смотровая кушетка\"\n    previewVariant=\"artwork\"\n    preview={<img src={artworkExam} alt=\"\" />}\n    actionLabel={undefined}\n    showClose\n  >\n    <>\n      <p>Кушетка для процедурной. В макете это мебель, без медицинских действий.</p>\n      <p>Место установки: Больница. Предмет не попадает в личный инвентарь.</p>\n    </>\n  </ServiceCard>\n);",
+          "template": [
+            "const WithoutAction = () => (\n  <ServiceCard",
+            {
+              "kind": "attr",
+              "arg": "eyebrow",
+              "text": "\n    eyebrow=\"МЕДИКИ · СЛУЖЕБНЫЙ ПРЕДМЕТ\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Смотровая кушетка\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "previewVariant",
+              "text": "\n    previewVariant=\"artwork\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "preview",
+              "text": "\n    preview={<img src={artworkExam} alt=\"\" />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actionLabel",
+              "text": "\n    actionLabel={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showClose",
+              "text": "\n    showClose",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "eyebrow",
+                "title",
+                "previewVariant",
+                "preview",
+                "actionLabel",
+                "showClose",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <p>Кушетка для процедурной. В макете это мебель, без медицинских действий.</p>\n      <p>Место установки: Больница. Предмет не попадает в личный инвентарь.</p>\n    </>",
+              "space": "\n    "
+            },
+            "\n  </ServiceCard>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

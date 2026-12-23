@@ -1,0 +1,277 @@
+{
+  "components": {
+    "components-categoryrow": {
+      "id": "components-categoryrow",
+      "name": "CategoryRow",
+      "path": "./src/components/category-row/CategoryRow.stories.tsx",
+      "import": "import { CategoryRow } from './CategoryRow';",
+      "stories": {
+        "components-categoryrow--default": {
+          "id": "components-categoryrow--default",
+          "name": "Default",
+          "snippet": "const Default = () => <CategoryRow icon=\"dining\" label=\"Столовая\" />;",
+          "template": [
+            "const Default = () => <CategoryRow",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon=\"dining\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Столовая\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-categoryrow--active": {
+          "id": "components-categoryrow--active",
+          "name": "Active",
+          "snippet": "const Active = () => <CategoryRow icon=\"dining\" label=\"Столовая\" active />;",
+          "template": [
+            "const Active = () => <CategoryRow",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon=\"dining\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Столовая\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon",
+                "label",
+                "active"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-categoryrow--selected": {
+          "id": "components-categoryrow--selected",
+          "name": "Selected",
+          "snippet": "const Selected = () => (\n  <CategoryRow icon=\"dining\" label=\"Столовая\" active=\"selected\" />\n);",
+          "template": [
+            "const Selected = () => (\n  <CategoryRow",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon=\"dining\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Столовая\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"selected\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon",
+                "label",
+                "active"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-categoryrow--disabled": {
+          "id": "components-categoryrow--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => <CategoryRow icon=\"dining\" label=\"Столовая\" disabled />;",
+          "template": [
+            "const Disabled = () => <CategoryRow",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon=\"dining\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Столовая\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon",
+                "label",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-categoryrow--all-icons": {
+          "id": "components-categoryrow--all-icons",
+          "name": "All Icons",
+          "snippet": "const AllIcons = (args) => (\n  <div style={{ display: 'flex', gap: '10rem', flexWrap: 'wrap', maxWidth: '574rem' }}>\n    {ALL_CATEGORIES.map((item) => (\n      <CategoryRow key={item.icon} {...args} icon={item.icon} label={item.label} />\n    ))}\n  </div>\n);",
+          "template": [
+            "const AllIcons = (args) => (\n  <div style={{ display: 'flex', gap: '10rem', flexWrap: 'wrap', maxWidth: '574rem' }}>\n    {ALL_CATEGORIES.map((item) => (\n      <CategoryRow key={item.icon} {...args} icon={item.icon} label={item.label} />\n    ))}\n  </div>\n);"
+          ]
+        },
+        "components-categoryrow--states": {
+          "id": "components-categoryrow--states",
+          "name": "States",
+          "snippet": "const States = () => <div style={{ display: 'flex', gap: '10rem', alignItems: 'center' }}>\n  <CategoryRow icon=\"dining\" label=\"Столовая\" />\n  <CategoryRow icon=\"dining\" label=\"Столовая\" active />\n  <CategoryRow icon=\"dining\" label=\"Столовая\" active=\"selected\" />\n  <CategoryRow icon=\"dining\" label=\"Столовая\" disabled />\n</div>;",
+          "template": [
+            "const States = () => <div style={{ display: 'flex', gap: '10rem', alignItems: 'center' }}>\n  <CategoryRow",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon=\"dining\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Столовая\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n  <CategoryRow",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon=\"dining\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Столовая\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "icon",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " active />\n  <CategoryRow",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon=\"dining\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Столовая\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "icon",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " active=\"selected\" />\n  <CategoryRow",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon=\"dining\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Столовая\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "disabled",
+                "icon",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " disabled />\n</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,746 @@
+{
+  "components": {
+    "components-showcasehero": {
+      "id": "components-showcasehero",
+      "name": "ShowcaseHero",
+      "path": "./src/components/showcase-hero/ShowcaseHero.stories.tsx",
+      "import": "import { ShowcaseHero } from './ShowcaseHero';",
+      "stories": {
+        "components-showcasehero--living": {
+          "id": "components-showcasehero--living",
+          "name": "Living",
+          "snippet": "const Living = () => (\n  <ShowcaseHero\n    tone=\"primary\"\n    icon=\"layers\"\n    eyebrow=\"НАБОР ДЛЯ ГОСТИНОЙ\"\n    title=\"Тёплый модерн\"\n    meta=\"10 предметов    •    Выгода 10%\"\n    price=\"7 749 $\"\n    image={new URL('./assets/hero-living.jpg', import.meta.url).href}\n    hotspots={[\n      { x: 806.1, y: 60.59, label: 'Торшер' },\n      { x: 643.66, y: 210.43, label: 'Журнальный стол' },\n      { x: 758.06, y: 282.12, label: 'Книги' },\n      { x: 974.27, y: 116.11, label: 'Растение' },\n    ]}\n    slides={4}\n    activeSlide={0}\n  />\n);",
+          "template": [
+            "const Living = () => (\n  <ShowcaseHero",
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n    tone=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon=\"layers\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "eyebrow",
+              "text": "\n    eyebrow=\"НАБОР ДЛЯ ГОСТИНОЙ\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Тёплый модерн\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"10 предметов    •    Выгода 10%\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price=\"7 749 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={new URL('./assets/hero-living.jpg', import.meta.url).href}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hotspots",
+              "text": "\n    hotspots={[\n      { x: 806.1, y: 60.59, label: 'Торшер' },\n      { x: 643.66, y: 210.43, label: 'Журнальный стол' },\n      { x: 758.06, y: 282.12, label: 'Книги' },\n      { x: 974.27, y: 116.11, label: 'Растение' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "slides",
+              "text": "\n    slides={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "activeSlide",
+              "text": "\n    activeSlide={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tone",
+                "icon",
+                "eyebrow",
+                "title",
+                "meta",
+                "price",
+                "image",
+                "hotspots",
+                "slides",
+                "activeSlide"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Hero / living — lime accent, warm backdrop, active slide 1."
+        },
+        "components-showcasehero--night": {
+          "id": "components-showcasehero--night",
+          "name": "Night",
+          "snippet": "const Night = () => (\n  <ShowcaseHero\n    tone=\"premium\"\n    icon=\"pro\"\n    eyebrow=\"ПРЕМИУМ • ГОСТИНАЯ\"\n    title=\"После полуночи\"\n    meta=\"6 предметов    •    Выгода 20%\"\n    price=\"1 488 ₽\"\n    image={new URL('./assets/hero-night.jpg', import.meta.url).href}\n    hotspots={[\n      { x: 696.28, y: 71.37, label: 'Лампа' },\n      { x: 776.36, y: 243.85, label: 'Диван' },\n      { x: 1039.48, y: 281.58, label: 'Кресло' },\n    ]}\n    slides={4}\n    activeSlide={1}\n  />\n);",
+          "template": [
+            "const Night = () => (\n  <ShowcaseHero",
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n    tone=\"premium\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon=\"pro\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "eyebrow",
+              "text": "\n    eyebrow=\"ПРЕМИУМ • ГОСТИНАЯ\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"После полуночи\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"6 предметов    •    Выгода 20%\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price=\"1 488 ₽\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={new URL('./assets/hero-night.jpg', import.meta.url).href}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hotspots",
+              "text": "\n    hotspots={[\n      { x: 696.28, y: 71.37, label: 'Лампа' },\n      { x: 776.36, y: 243.85, label: 'Диван' },\n      { x: 1039.48, y: 281.58, label: 'Кресло' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "slides",
+              "text": "\n    slides={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "activeSlide",
+              "text": "\n    activeSlide={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tone",
+                "icon",
+                "eyebrow",
+                "title",
+                "meta",
+                "price",
+                "image",
+                "hotspots",
+                "slides",
+                "activeSlide"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Hero / night — premium tone, cool backdrop, violet CTA, active slide 2."
+        },
+        "components-showcasehero--campus": {
+          "id": "components-showcasehero--campus",
+          "name": "Campus",
+          "snippet": "const Campus = () => (\n  <ShowcaseHero\n    tone=\"primary\"\n    icon=\"layers\"\n    eyebrow=\"НАБОР ДЛЯ КАМПУСА\"\n    title=\"Первый курс\"\n    meta=\"7 предметов    •    Выгода 10%\"\n    price=\"4 671 $\"\n    image={new URL('./assets/hero-uni.jpg', import.meta.url).href}\n    hotspots={[\n      { x: 581.88, y: 203.68, label: 'Стол' },\n      { x: 902.2, y: 251.14, label: 'Кресло-мешок' },\n    ]}\n    slides={4}\n    activeSlide={2}\n  />\n);",
+          "template": [
+            "const Campus = () => (\n  <ShowcaseHero",
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n    tone=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon=\"layers\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "eyebrow",
+              "text": "\n    eyebrow=\"НАБОР ДЛЯ КАМПУСА\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Первый курс\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"7 предметов    •    Выгода 10%\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price=\"4 671 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={new URL('./assets/hero-uni.jpg', import.meta.url).href}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hotspots",
+              "text": "\n    hotspots={[\n      { x: 581.88, y: 203.68, label: 'Стол' },\n      { x: 902.2, y: 251.14, label: 'Кресло-мешок' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "slides",
+              "text": "\n    slides={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "activeSlide",
+              "text": "\n    activeSlide={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tone",
+                "icon",
+                "eyebrow",
+                "title",
+                "meta",
+                "price",
+                "image",
+                "hotspots",
+                "slides",
+                "activeSlide"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Hero / uni — «Первый курс», campus set, active slide 3."
+        },
+        "components-showcasehero--show": {
+          "id": "components-showcasehero--show",
+          "name": "Show",
+          "snippet": "const Show = () => (\n  <ShowcaseHero\n    tone=\"primary\"\n    icon=\"movie\"\n    eyebrow=\"ИВЕНТЫ И ШОУ\"\n    title=\"Открытый микрофон\"\n    meta=\"10 предметов    •    Аренда на сутки\"\n    price=\"1 250 $ / сутки\"\n    image={new URL('./assets/hero-show.jpg', import.meta.url).href}\n    hotspots={[\n      { x: 559, y: 122.32, label: 'Микрофон' },\n      { x: 913.64, y: 257.92, label: 'Колонка' },\n    ]}\n    slides={4}\n    activeSlide={3}\n    backdrop=\"cool\"\n    titleSize=\"md\"\n  />\n);",
+          "template": [
+            "const Show = () => (\n  <ShowcaseHero",
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n    tone=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon=\"movie\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "eyebrow",
+              "text": "\n    eyebrow=\"ИВЕНТЫ И ШОУ\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Открытый микрофон\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"10 предметов    •    Аренда на сутки\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price=\"1 250 $ / сутки\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={new URL('./assets/hero-show.jpg', import.meta.url).href}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hotspots",
+              "text": "\n    hotspots={[\n      { x: 559, y: 122.32, label: 'Микрофон' },\n      { x: 913.64, y: 257.92, label: 'Колонка' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "slides",
+              "text": "\n    slides={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "activeSlide",
+              "text": "\n    activeSlide={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "backdrop",
+              "text": "\n    backdrop=\"cool\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "titleSize",
+              "text": "\n    titleSize=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tone",
+                "icon",
+                "eyebrow",
+                "title",
+                "meta",
+                "price",
+                "image",
+                "hotspots",
+                "slides",
+                "activeSlide",
+                "backdrop",
+                "titleSize"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Hero / show — smaller 34/40 title, cool backdrop, rental price, active slide 4."
+        },
+        "components-showcasehero--no-hotspots": {
+          "id": "components-showcasehero--no-hotspots",
+          "name": "No Hotspots",
+          "snippet": "const NoHotspots = () => (\n  <ShowcaseHero\n    tone=\"primary\"\n    icon=\"layers\"\n    eyebrow=\"НАБОР ДЛЯ ГОСТИНОЙ\"\n    title=\"Тёплый модерн\"\n    meta=\"10 предметов    •    Выгода 10%\"\n    price=\"7 749 $\"\n    image={new URL('./assets/hero-living.jpg', import.meta.url).href}\n    hotspots={[]}\n    slides={4}\n    activeSlide={0}\n  />\n);",
+          "template": [
+            "const NoHotspots = () => (\n  <ShowcaseHero",
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n    tone=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon=\"layers\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "eyebrow",
+              "text": "\n    eyebrow=\"НАБОР ДЛЯ ГОСТИНОЙ\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Тёплый модерн\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"10 предметов    •    Выгода 10%\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price=\"7 749 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={new URL('./assets/hero-living.jpg', import.meta.url).href}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hotspots",
+              "text": "\n    hotspots={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "slides",
+              "text": "\n    slides={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "activeSlide",
+              "text": "\n    activeSlide={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tone",
+                "icon",
+                "eyebrow",
+                "title",
+                "meta",
+                "price",
+                "image",
+                "hotspots",
+                "slides",
+                "activeSlide"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Empty state — no product hotspots on the photo."
+        },
+        "components-showcasehero--single-slide": {
+          "id": "components-showcasehero--single-slide",
+          "name": "Single Slide",
+          "snippet": "const SingleSlide = () => (\n  <ShowcaseHero\n    tone=\"primary\"\n    icon=\"layers\"\n    eyebrow=\"НАБОР ДЛЯ ГОСТИНОЙ\"\n    title=\"Тёплый модерн\"\n    meta=\"10 предметов    •    Выгода 10%\"\n    price=\"7 749 $\"\n    image={new URL('./assets/hero-living.jpg', import.meta.url).href}\n    hotspots={[]}\n    slides={1}\n    activeSlide={0}\n  />\n);",
+          "template": [
+            "const SingleSlide = () => (\n  <ShowcaseHero",
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n    tone=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon=\"layers\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "eyebrow",
+              "text": "\n    eyebrow=\"НАБОР ДЛЯ ГОСТИНОЙ\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Тёплый модерн\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"10 предметов    •    Выгода 10%\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price=\"7 749 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={new URL('./assets/hero-living.jpg', import.meta.url).href}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hotspots",
+              "text": "\n    hotspots={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "slides",
+              "text": "\n    slides={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "activeSlide",
+              "text": "\n    activeSlide={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tone",
+                "icon",
+                "eyebrow",
+                "title",
+                "meta",
+                "price",
+                "image",
+                "hotspots",
+                "slides",
+                "activeSlide"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Single-slide state — one active pill, no trailing dots."
+        },
+        "components-showcasehero--custom-cta": {
+          "id": "components-showcasehero--custom-cta",
+          "name": "Custom Cta",
+          "snippet": "const CustomCta = () => (\n  <ShowcaseHero\n    tone=\"primary\"\n    icon=\"layers\"\n    eyebrow=\"НАБОР ДЛЯ ГОСТИНОЙ\"\n    title=\"Тёплый модерн\"\n    meta=\"10 предметов    •    Выгода 10%\"\n    price=\"от 3 200 $\"\n    image={new URL('./assets/hero-living.jpg', import.meta.url).href}\n    hotspots={[\n      { x: 806.1, y: 60.59, label: 'Торшер' },\n      { x: 643.66, y: 210.43, label: 'Журнальный стол' },\n      { x: 758.06, y: 282.12, label: 'Книги' },\n      { x: 974.27, y: 116.11, label: 'Растение' },\n    ]}\n    slides={4}\n    activeSlide={0}\n    ctaLabel=\"Открыть коллекцию\"\n  />\n);",
+          "template": [
+            "const CustomCta = () => (\n  <ShowcaseHero",
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n    tone=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon=\"layers\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "eyebrow",
+              "text": "\n    eyebrow=\"НАБОР ДЛЯ ГОСТИНОЙ\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Тёплый модерн\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"10 предметов    •    Выгода 10%\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price=\"от 3 200 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={new URL('./assets/hero-living.jpg', import.meta.url).href}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hotspots",
+              "text": "\n    hotspots={[\n      { x: 806.1, y: 60.59, label: 'Торшер' },\n      { x: 643.66, y: 210.43, label: 'Журнальный стол' },\n      { x: 758.06, y: 282.12, label: 'Книги' },\n      { x: 974.27, y: 116.11, label: 'Растение' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "slides",
+              "text": "\n    slides={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "activeSlide",
+              "text": "\n    activeSlide={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "ctaLabel",
+              "text": "\n    ctaLabel=\"Открыть коллекцию\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tone",
+                "icon",
+                "eyebrow",
+                "title",
+                "meta",
+                "price",
+                "image",
+                "hotspots",
+                "slides",
+                "activeSlide",
+                "ctaLabel"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Custom CTA label and price."
+        },
+        "components-showcasehero--interactive": {
+          "id": "components-showcasehero--interactive",
+          "name": "Interactive",
+          "snippet": "const Interactive = () => <InteractiveHero\n  tone=\"primary\"\n  icon=\"layers\"\n  eyebrow=\"НАБОР ДЛЯ ГОСТИНОЙ\"\n  title=\"Тёплый модерн\"\n  meta=\"10 предметов    •    Выгода 10%\"\n  price=\"7 749 $\"\n  image={new URL('./assets/hero-living.jpg', import.meta.url).href}\n  hotspots={[\n    { x: 806.1, y: 60.59, label: 'Торшер' },\n    { x: 643.66, y: 210.43, label: 'Журнальный стол' },\n    { x: 758.06, y: 282.12, label: 'Книги' },\n    { x: 974.27, y: 116.11, label: 'Растение' },\n  ]}\n  slides={4}\n  activeSlide={0}\n/>;",
+          "template": [
+            "const Interactive = () => <InteractiveHero",
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n  tone=\"primary\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n  icon=\"layers\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "eyebrow",
+              "text": "\n  eyebrow=\"НАБОР ДЛЯ ГОСТИНОЙ\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Тёплый модерн\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n  meta=\"10 предметов    •    Выгода 10%\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n  price=\"7 749 $\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n  image={new URL('./assets/hero-living.jpg', import.meta.url).href}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "hotspots",
+              "text": "\n  hotspots={[\n    { x: 806.1, y: 60.59, label: 'Торшер' },\n    { x: 643.66, y: 210.43, label: 'Журнальный стол' },\n    { x: 758.06, y: 282.12, label: 'Книги' },\n    { x: 974.27, y: 116.11, label: 'Растение' },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "slides",
+              "text": "\n  slides={4}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "activeSlide",
+              "text": "\n  activeSlide={0}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tone",
+                "icon",
+                "eyebrow",
+                "title",
+                "meta",
+                "price",
+                "image",
+                "hotspots",
+                "slides",
+                "activeSlide"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "description": "Interactive state — arrows and slide dots update the active indicator."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

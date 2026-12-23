@@ -1,0 +1,218 @@
+{
+  "components": {
+    "components-cartpanel": {
+      "id": "components-cartpanel",
+      "name": "CartPanel",
+      "path": "./src/components/cart-panel/CartPanel.stories.tsx",
+      "import": "import { CartPanel } from './CartPanel';\nimport mango from '../store-home/assets/photo-mango.png';\nimport floorLamp from '../store-home/assets/photo-floor-lamp.png';\nimport pouf from '../store-home/assets/photo-pouf.png';\nimport uvLamp from '../store-home/assets/photo-uv-lamp.png';",
+      "stories": {
+        "components-cartpanel--default": {
+          "id": "components-cartpanel--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <CartPanel\n    items={[\n      {\n        id: 'mango',\n        title: 'Кресло «Манго»',\n        subtitle: 'Кресла  ·  2 шт.',\n        image: mango,\n        quantity: 2,\n        price: '2 900 $',\n      },\n      {\n        id: 'floor-lamp',\n        title: 'Торшер «Луна»',\n        subtitle: 'Торшеры  ·  1 шт.',\n        image: floorLamp,\n        quantity: 1,\n        price: '740 $',\n      },\n    ]}\n    totalValue=\"3 640 $\"\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <CartPanel",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      {\n        id: 'mango',\n        title: 'Кресло «Манго»',\n        subtitle: 'Кресла  ·  2 шт.',\n        image: mango,\n        quantity: 2,\n        price: '2 900 $',\n      },\n      {\n        id: 'floor-lamp',\n        title: 'Торшер «Луна»',\n        subtitle: 'Торшеры  ·  1 шт.',\n        image: floorLamp,\n        quantity: 1,\n        price: '740 $',\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalValue",
+              "text": "\n    totalValue=\"3 640 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "totalValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-cartpanel--empty": {
+          "id": "components-cartpanel--empty",
+          "name": "Empty",
+          "snippet": "const Empty = () => <CartPanel items={[]} totalValue=\"0 $\" />;",
+          "template": [
+            "const Empty = () => <CartPanel",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": " items={[]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalValue",
+              "text": " totalValue=\"0 $\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "totalValue"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-cartpanel--single-item": {
+          "id": "components-cartpanel--single-item",
+          "name": "Single Item",
+          "snippet": "const SingleItem = () => (\n  <CartPanel items={[twoItems[0]]} totalValue=\"2 900 $\" />\n);",
+          "template": [
+            "const SingleItem = () => (\n  <CartPanel",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": " items={[twoItems[0]]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalValue",
+              "text": " totalValue=\"2 900 $\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "totalValue"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `twoItems` could not be resolved statically."
+        },
+        "components-cartpanel--many-items": {
+          "id": "components-cartpanel--many-items",
+          "name": "Many Items",
+          "snippet": "const ManyItems = () => (\n  <CartPanel\n    items={[\n      ...twoItems,\n      {\n        id: 'pouf',\n        title: 'Пуф «Бит»',\n        subtitle: 'Пуфы и банкетки  ·  1 шт.',\n        image: pouf,\n        quantity: 1,\n        price: '450 $',\n      },\n      {\n        id: 'uv-lamp',\n        title: 'Лампа «Ультрафиолет»',\n        subtitle: 'Настольные лампы  ·  1 шт.',\n        image: uvLamp,\n        quantity: 1,\n        price: '240 $',\n      },\n    ]}\n    totalValue=\"4 330 $\"\n    subtitle=\"4 предмета за игровые деньги\"\n  />\n);",
+          "template": [
+            "const ManyItems = () => (\n  <CartPanel",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      ...twoItems,\n      {\n        id: 'pouf',\n        title: 'Пуф «Бит»',\n        subtitle: 'Пуфы и банкетки  ·  1 шт.',\n        image: pouf,\n        quantity: 1,\n        price: '450 $',\n      },\n      {\n        id: 'uv-lamp',\n        title: 'Лампа «Ультрафиолет»',\n        subtitle: 'Настольные лампы  ·  1 шт.',\n        image: uvLamp,\n        quantity: 1,\n        price: '240 $',\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalValue",
+              "text": "\n    totalValue=\"4 330 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "subtitle",
+              "text": "\n    subtitle=\"4 предмета за игровые деньги\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "totalValue",
+                "subtitle"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `twoItems` could not be resolved statically."
+        },
+        "components-cartpanel--custom-copy": {
+          "id": "components-cartpanel--custom-copy",
+          "name": "Custom Copy",
+          "snippet": "const CustomCopy = () => (\n  <CartPanel\n    items={[]}\n    totalValue=\"3 640 $\"\n    title=\"Корзина\"\n    emptyTitle=\"Здесь пока ничего нет\"\n    emptyDescription=\"Выберите мебель в каталоге, чтобы оформить заказ.\"\n    emptyActionLabel=\"В каталог\"\n  />\n);",
+          "template": [
+            "const CustomCopy = () => (\n  <CartPanel",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalValue",
+              "text": "\n    totalValue=\"3 640 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Корзина\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "emptyTitle",
+              "text": "\n    emptyTitle=\"Здесь пока ничего нет\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "emptyDescription",
+              "text": "\n    emptyDescription=\"Выберите мебель в каталоге, чтобы оформить заказ.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "emptyActionLabel",
+              "text": "\n    emptyActionLabel=\"В каталог\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "totalValue",
+                "title",
+                "emptyTitle",
+                "emptyDescription",
+                "emptyActionLabel"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-cartpanel--interactive": {
+          "id": "components-cartpanel--interactive",
+          "name": "Interactive",
+          "snippet": "const Interactive = () => <InteractiveCartPanel />;",
+          "template": [
+            "const Interactive = () => <InteractiveCartPanel />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

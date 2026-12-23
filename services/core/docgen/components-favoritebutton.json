@@ -1,0 +1,152 @@
+{
+  "components": {
+    "components-favoritebutton": {
+      "id": "components-favoritebutton",
+      "path": "./src/components/favorite-button/FavoriteButton.stories.tsx",
+      "name": "FavoriteButton",
+      "description": "BEM block: `.k-favorite-button`, element `__icon`, modifiers `--active`, `--danger`.\n34×34 white circle with an 18×18 heart, as on the Kit/07 award cards.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "FavoriteButton",
+        "exportName": "FavoriteButton",
+        "filePath": "src/components/favorite-button/FavoriteButton.tsx",
+        "props": {
+          "active": {
+            "name": "active",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the item is already in favourites.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "FavoriteButtonProps",
+              "fileName": "src/components/favorite-button/FavoriteButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FavoriteButtonProps",
+                "fileName": "src/components/favorite-button/FavoriteButton.tsx"
+              }
+            ]
+          },
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\" | \"danger\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"danger\""
+                }
+              ]
+            },
+            "description": "Active colour tone: `primary` (lime) or `danger` (red). Defaults to `primary`.",
+            "defaultValue": {
+              "value": "'primary'"
+            },
+            "parent": {
+              "name": "FavoriteButtonProps",
+              "fileName": "src/components/favorite-button/FavoriteButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FavoriteButtonProps",
+                "fileName": "src/components/favorite-button/FavoriteButton.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label. Defaults to a Russian «В избранное» / «Убрать из избранного».",
+            "defaultValue": null,
+            "parent": {
+              "name": "FavoriteButtonProps",
+              "fileName": "src/components/favorite-button/FavoriteButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FavoriteButtonProps",
+                "fileName": "src/components/favorite-button/FavoriteButton.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes",
+              "ButtonHTMLAttributes"
+            ],
+            "count": 287
+          }
+        ]
+      },
+      "argTypes": {
+        "active": {
+          "name": "active",
+          "description": "Whether the item is already in favourites.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "tone": {
+          "name": "tone",
+          "description": "Active colour tone: `primary` (lime) or `danger` (red). Defaults to `primary`.",
+          "type": {
+            "required": false,
+            "raw": "\"primary\" | \"danger\"",
+            "name": "enum",
+            "value": [
+              "primary",
+              "danger"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\" | \"danger\""
+            },
+            "defaultValue": {
+              "summary": "'primary'"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Accessible label. Defaults to a Russian «В избранное» / «Убрать из избранного».",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

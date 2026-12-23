@@ -1,0 +1,710 @@
+{
+  "components": {
+    "pages-purchaseoptions": {
+      "id": "pages-purchaseoptions",
+      "path": "./src/pages/purchase-options.stories.tsx",
+      "name": "PurchaseOptionsScreen",
+      "description": "BEM block: `.k-purchase-option`, elements `__divider` / `__note` / `__actions` / `__button`;\nmodifiers `--buy` / `--premium` / `--set` / `--rent` / `--owned` / `--reward`\nand `__button--primary` / `__button--premium` / `__button--secondary`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PurchaseOption",
+        "exportName": "PurchaseOption",
+        "filePath": "src/components/purchase-option/PurchaseOption.tsx",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"buy\" | \"premium\" | \"set\" | \"rent\" | \"owned\" | \"reward\"",
+              "value": [
+                {
+                  "value": "\"buy\""
+                },
+                {
+                  "value": "\"premium\""
+                },
+                {
+                  "value": "\"set\""
+                },
+                {
+                  "value": "\"rent\""
+                },
+                {
+                  "value": "\"owned\""
+                },
+                {
+                  "value": "\"reward\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'buy'"
+            },
+            "parent": {
+              "name": "PurchaseOptionProps",
+              "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PurchaseOptionProps",
+                "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+              }
+            ]
+          },
+          "price": {
+            "name": "price",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Unit / total price, e.g. «1 450 $ / шт.», «7 749 $», «240 ₽ / шт.».",
+            "defaultValue": null,
+            "parent": {
+              "name": "PurchaseOptionProps",
+              "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PurchaseOptionProps",
+                "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+              }
+            ]
+          },
+          "totalLabel": {
+            "name": "totalLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Label for the `total` row. Defaults to «Итого».",
+            "defaultValue": {
+              "value": "'Итого'"
+            },
+            "parent": {
+              "name": "PurchaseOptionProps",
+              "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PurchaseOptionProps",
+                "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+              }
+            ]
+          },
+          "priceTone": {
+            "name": "priceTone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"default\" | \"premium\"",
+              "value": [
+                {
+                  "value": "\"default\""
+                },
+                {
+                  "value": "\"premium\""
+                }
+              ]
+            },
+            "description": "Accent colour of the price.",
+            "defaultValue": {
+              "value": "'default'"
+            },
+            "parent": {
+              "name": "PurchaseOptionProps",
+              "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PurchaseOptionProps",
+                "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+              }
+            ]
+          },
+          "quantity": {
+            "name": "quantity",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Controlled quantity for the `buy` stepper.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PurchaseOptionProps",
+              "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PurchaseOptionProps",
+                "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+              }
+            ]
+          },
+          "defaultQuantity": {
+            "name": "defaultQuantity",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "1"
+            },
+            "parent": {
+              "name": "PurchaseOptionProps",
+              "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PurchaseOptionProps",
+                "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+              }
+            ]
+          },
+          "onQuantityChange": {
+            "name": "onQuantityChange",
+            "required": false,
+            "type": {
+              "name": "(quantity: number) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PurchaseOptionProps",
+              "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PurchaseOptionProps",
+                "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+              }
+            ]
+          },
+          "actionLabel": {
+            "name": "actionLabel",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Primary action label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PurchaseOptionProps",
+              "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PurchaseOptionProps",
+                "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+              }
+            ]
+          },
+          "actionTone": {
+            "name": "actionTone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\" | \"premium\" | \"secondary\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"premium\""
+                },
+                {
+                  "value": "\"secondary\""
+                }
+              ]
+            },
+            "description": "Primary action colour. Defaults to `premium` for premium cards, `secondary` for rewards, else `primary`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PurchaseOptionProps",
+              "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PurchaseOptionProps",
+                "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+              }
+            ]
+          },
+          "onAction": {
+            "name": "onAction",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PurchaseOptionProps",
+              "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PurchaseOptionProps",
+                "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+              }
+            ]
+          },
+          "secondaryLabel": {
+            "name": "secondaryLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Secondary action label for the `buy` variant, e.g. «В корзину».",
+            "defaultValue": null,
+            "parent": {
+              "name": "PurchaseOptionProps",
+              "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PurchaseOptionProps",
+                "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+              }
+            ]
+          },
+          "onSecondaryAction": {
+            "name": "onSecondaryAction",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PurchaseOptionProps",
+              "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PurchaseOptionProps",
+                "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+              }
+            ]
+          },
+          "note": {
+            "name": "note",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Muted explanatory line above the button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PurchaseOptionProps",
+              "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PurchaseOptionProps",
+                "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+              }
+            ]
+          },
+          "platformLabel": {
+            "name": "platformLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "`rent` only: row label, options and current value.",
+            "defaultValue": {
+              "value": "'Площадка'"
+            },
+            "parent": {
+              "name": "PurchaseOptionProps",
+              "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PurchaseOptionProps",
+                "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+              }
+            ]
+          },
+          "platform": {
+            "name": "platform",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PurchaseOptionProps",
+              "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PurchaseOptionProps",
+                "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+              }
+            ]
+          },
+          "defaultPlatform": {
+            "name": "defaultPlatform",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PurchaseOptionProps",
+              "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PurchaseOptionProps",
+                "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+              }
+            ]
+          },
+          "platforms": {
+            "name": "platforms",
+            "required": false,
+            "type": {
+              "name": "string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "PurchaseOptionProps",
+              "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PurchaseOptionProps",
+                "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+              }
+            ]
+          },
+          "onPlatformChange": {
+            "name": "onPlatformChange",
+            "required": false,
+            "type": {
+              "name": "(platform: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PurchaseOptionProps",
+              "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PurchaseOptionProps",
+                "fileName": "src/components/purchase-option/PurchaseOption.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes"
+            ],
+            "count": 277
+          }
+        ]
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"buy\" | \"premium\" | \"set\" | \"rent\" | \"owned\" | \"reward\"",
+            "name": "enum",
+            "value": [
+              "buy",
+              "premium",
+              "set",
+              "rent",
+              "owned",
+              "reward"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"buy\" | \"premium\" | \"set\" | \"rent\" | \"owned\" | \"reward\""
+            },
+            "defaultValue": {
+              "summary": "'buy'"
+            }
+          }
+        },
+        "price": {
+          "name": "price",
+          "description": "Unit / total price, e.g. «1 450 $ / шт.», «7 749 $», «240 ₽ / шт.».",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "totalLabel": {
+          "name": "totalLabel",
+          "description": "Label for the `total` row. Defaults to «Итого».",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Итого'"
+            }
+          }
+        },
+        "priceTone": {
+          "name": "priceTone",
+          "description": "Accent colour of the price.",
+          "type": {
+            "required": false,
+            "raw": "\"default\" | \"premium\"",
+            "name": "enum",
+            "value": [
+              "default",
+              "premium"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"default\" | \"premium\""
+            },
+            "defaultValue": {
+              "summary": "'default'"
+            }
+          }
+        },
+        "quantity": {
+          "name": "quantity",
+          "description": "Controlled quantity for the `buy` stepper.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "defaultQuantity": {
+          "name": "defaultQuantity",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "1"
+            }
+          }
+        },
+        "onQuantityChange": {
+          "name": "onQuantityChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(quantity: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(quantity: number) => void"
+            }
+          }
+        },
+        "actionLabel": {
+          "name": "actionLabel",
+          "description": "Primary action label.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "actionTone": {
+          "name": "actionTone",
+          "description": "Primary action colour. Defaults to `premium` for premium cards, `secondary` for rewards, else `primary`.",
+          "type": {
+            "required": false,
+            "raw": "\"primary\" | \"premium\" | \"secondary\"",
+            "name": "enum",
+            "value": [
+              "primary",
+              "premium",
+              "secondary"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\" | \"premium\" | \"secondary\""
+            }
+          }
+        },
+        "onAction": {
+          "name": "onAction",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "secondaryLabel": {
+          "name": "secondaryLabel",
+          "description": "Secondary action label for the `buy` variant, e.g. «В корзину».",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onSecondaryAction": {
+          "name": "onSecondaryAction",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "note": {
+          "name": "note",
+          "description": "Muted explanatory line above the button.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "platformLabel": {
+          "name": "platformLabel",
+          "description": "`rent` only: row label, options and current value.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Площадка'"
+            }
+          }
+        },
+        "platform": {
+          "name": "platform",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "defaultPlatform": {
+          "name": "defaultPlatform",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "platforms": {
+          "name": "platforms",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "string[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "onPlatformChange": {
+          "name": "onPlatformChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(platform: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(platform: string) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

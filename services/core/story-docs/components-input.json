@@ -1,0 +1,358 @@
+{
+  "components": {
+    "components-input": {
+      "id": "components-input",
+      "name": "Input",
+      "path": "./src/components/input/Input.stories.tsx",
+      "import": "import { Input } from './Input';",
+      "stories": {
+        "components-input--empty": {
+          "id": "components-input--empty",
+          "name": "Empty",
+          "snippet": "const Empty = () => <Input placeholder=\"Поиск…\" />;",
+          "template": [
+            "const Empty = () => <Input",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Поиск…\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placeholder"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-input--filled": {
+          "id": "components-input--filled",
+          "name": "Filled",
+          "snippet": "const Filled = () => (\n  <Input placeholder=\"Поиск…\" defaultValue=\"Кресло «Манго»\" />\n);",
+          "template": [
+            "const Filled = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Поиск…\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue=\"Кресло «Манго»\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placeholder",
+                "defaultValue"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-input--with-label": {
+          "id": "components-input--with-label",
+          "name": "With Label",
+          "snippet": "const WithLabel = () => (\n  <Input placeholder=\"Например, «Манго»\" label=\"Название предмета\" />\n);",
+          "template": [
+            "const WithLabel = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Например, «Манго»\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Название предмета\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placeholder",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-input--search": {
+          "id": "components-input--search",
+          "name": "Search",
+          "snippet": "const Search = () => <Input placeholder=\"Поиск…\" leadingIcon=\"search\" />;",
+          "template": [
+            "const Search = () => <Input",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Поиск…\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "leadingIcon",
+              "text": " leadingIcon=\"search\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placeholder",
+                "leadingIcon"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-input--clearable": {
+          "id": "components-input--clearable",
+          "name": "Clearable",
+          "snippet": "const Clearable = () => (\n  <Input\n    placeholder=\"Поиск…\"\n    defaultValue=\"Кресло «Манго»\"\n    leadingIcon=\"search\"\n    clearable\n  />\n);",
+          "template": [
+            "const Clearable = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Поиск…\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"Кресло «Манго»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "leadingIcon",
+              "text": "\n    leadingIcon=\"search\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": "\n    clearable",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placeholder",
+                "defaultValue",
+                "leadingIcon",
+                "clearable"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-input--with-hint": {
+          "id": "components-input--with-hint",
+          "name": "With Hint",
+          "snippet": "const WithHint = () => (\n  <Input\n    placeholder=\"Поиск…\"\n    label=\"Название предмета\"\n    hint=\"Введите название предмета\"\n    defaultValue=\"Кресло «Манго»\"\n  />\n);",
+          "template": [
+            "const WithHint = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Поиск…\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Название предмета\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": "\n    hint=\"Введите название предмета\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"Кресло «Манго»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placeholder",
+                "label",
+                "hint",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-input--error": {
+          "id": "components-input--error",
+          "name": "Error",
+          "snippet": "const Error = () => (\n  <Input\n    placeholder=\"Например, «Манго»\"\n    label=\"Название предмета\"\n    error=\"Заполните поле\"\n  />\n);",
+          "template": [
+            "const Error = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Например, «Манго»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Название предмета\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "error",
+              "text": "\n    error=\"Заполните поле\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placeholder",
+                "label",
+                "error"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-input--disabled": {
+          "id": "components-input--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <Input\n    placeholder=\"Поиск…\"\n    label=\"Название предмета\"\n    defaultValue=\"Кресло «Манго»\"\n    disabled\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Поиск…\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Название предмета\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"Кресло «Манго»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placeholder",
+                "label",
+                "defaultValue",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-input--disabled-empty": {
+          "id": "components-input--disabled-empty",
+          "name": "Disabled Empty",
+          "snippet": "const DisabledEmpty = () => (\n  <Input placeholder=\"Поиск…\" leadingIcon=\"search\" disabled />\n);",
+          "template": [
+            "const DisabledEmpty = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Поиск…\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "leadingIcon",
+              "text": " leadingIcon=\"search\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placeholder",
+                "leadingIcon",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-input--states": {
+          "id": "components-input--states",
+          "name": "States",
+          "snippet": "const States = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', gap: '16rem' }}>\n    <Input placeholder=\"Поиск…\" leadingIcon=\"search\" />\n    <Input defaultValue=\"Кресло «Манго»\" leadingIcon=\"search\" clearable />\n    <Input placeholder=\"Например, «Манго»\" error=\"Заполните поле\" />\n    <Input defaultValue=\"Кресло «Манго»\" disabled />\n  </div>\n);",
+          "template": [
+            "const States = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', gap: '16rem' }}>\n    <Input placeholder=\"Поиск…\" leadingIcon=\"search\" />\n    <Input defaultValue=\"Кресло «Манго»\" leadingIcon=\"search\" clearable />\n    <Input placeholder=\"Например, «Манго»\" error=\"Заполните поле\" />\n    <Input defaultValue=\"Кресло «Манго»\" disabled />\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,284 @@
+{
+  "components": {
+    "components-storehome": {
+      "id": "components-storehome",
+      "name": "StoreHome",
+      "path": "./src/components/store-home/StoreHome.stories.tsx",
+      "import": "import { StoreHome } from './StoreHome';",
+      "stories": {
+        "components-storehome--storefront": {
+          "id": "components-storehome--storefront",
+          "name": "Storefront",
+          "snippet": "const Storefront = () => <StoreHome variant=\"storefront\" />;",
+          "template": [
+            "const Storefront = () => <StoreHome",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"storefront\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-storehome--bundles": {
+          "id": "components-storehome--bundles",
+          "name": "Bundles",
+          "snippet": "const Bundles = () => <StoreHome variant=\"bundles\" />;",
+          "template": [
+            "const Bundles = () => <StoreHome",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"bundles\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-storehome--events": {
+          "id": "components-storehome--events",
+          "name": "Events",
+          "snippet": "const Events = () => <StoreHome variant=\"events\" />;",
+          "template": [
+            "const Events = () => <StoreHome",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"events\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-storehome--vip": {
+          "id": "components-storehome--vip",
+          "name": "Vip",
+          "snippet": "const Vip = () => <StoreHome variant=\"vip\" />;",
+          "template": [
+            "const Vip = () => <StoreHome",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"vip\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-storehome--awards": {
+          "id": "components-storehome--awards",
+          "name": "Awards",
+          "snippet": "const Awards = () => <StoreHome variant=\"awards\" />;",
+          "template": [
+            "const Awards = () => <StoreHome",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"awards\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-storehome--medical": {
+          "id": "components-storehome--medical",
+          "name": "Medical",
+          "snippet": "const Medical = () => <StoreHome variant=\"medical\" />;",
+          "template": [
+            "const Medical = () => <StoreHome",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"medical\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-storehome--police": {
+          "id": "components-storehome--police",
+          "name": "Police",
+          "snippet": "const Police = () => <StoreHome variant=\"police\" />;",
+          "template": [
+            "const Police = () => <StoreHome",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"police\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-storehome--studio": {
+          "id": "components-storehome--studio",
+          "name": "Studio",
+          "snippet": "const Studio = () => <StoreHome variant=\"studio\" />;",
+          "template": [
+            "const Studio = () => <StoreHome",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"studio\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-storehome--storefront-with-balance": {
+          "id": "components-storehome--storefront-with-balance",
+          "name": "Storefront With Balance",
+          "snippet": "const StorefrontWithBalance = () => (\n  <StoreHome variant=\"storefront\" balance=\"125 400 $\" />\n);",
+          "template": [
+            "const StorefrontWithBalance = () => (\n  <StoreHome",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"storefront\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "balance",
+              "text": " balance=\"125 400 $\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "balance"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-storehome--org-custom-role": {
+          "id": "components-storehome--org-custom-role",
+          "name": "Org Custom Role",
+          "snippet": "const OrgCustomRole = () => (\n  <StoreHome\n    variant=\"medical\"\n    roleLabel=\"Роль · Старший врач\"\n    balance=\"41 200 $\"\n  />\n);",
+          "template": [
+            "const OrgCustomRole = () => (\n  <StoreHome",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"medical\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "roleLabel",
+              "text": "\n    roleLabel=\"Роль · Старший врач\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "balance",
+              "text": "\n    balance=\"41 200 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "roleLabel",
+                "balance"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

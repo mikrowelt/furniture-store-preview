@@ -1,0 +1,331 @@
+{
+  "components": {
+    "components-orderhistoryitem": {
+      "id": "components-orderhistoryitem",
+      "path": "./src/components/order-history-item/OrderHistoryItem.stories.tsx",
+      "name": "OrderHistoryItem",
+      "description": "BEM block: `.k-order-history-item`\nElements `__head` / `__main` / `__photo` / `__info` / `__title` / `__subtitle` /\n`__cost` / `__price` / `__chevron` / `__details`. Modifier `--expanded`.\n1144×84 collapsible row from Kit/08 («KULT Home / History»).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "OrderHistoryItem",
+        "exportName": "OrderHistoryItem",
+        "filePath": "src/components/order-history-item/OrderHistoryItem.tsx",
+        "props": {
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Order title, e.g. «Кресло «Манго»».",
+            "defaultValue": null,
+            "parent": {
+              "name": "OrderHistoryItemProps",
+              "fileName": "src/components/order-history-item/OrderHistoryItem.tsx"
+            },
+            "declarations": [
+              {
+                "name": "OrderHistoryItemProps",
+                "fileName": "src/components/order-history-item/OrderHistoryItem.tsx"
+              }
+            ]
+          },
+          "subtitle": {
+            "name": "subtitle",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Meta line, e.g. «22 дек. 2026, 16:20  ·  За игровые $».",
+            "defaultValue": null,
+            "parent": {
+              "name": "OrderHistoryItemProps",
+              "fileName": "src/components/order-history-item/OrderHistoryItem.tsx"
+            },
+            "declarations": [
+              {
+                "name": "OrderHistoryItemProps",
+                "fileName": "src/components/order-history-item/OrderHistoryItem.tsx"
+              }
+            ]
+          },
+          "price": {
+            "name": "price",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Formatted price, e.g. «1 450 $».",
+            "defaultValue": null,
+            "parent": {
+              "name": "OrderHistoryItemProps",
+              "fileName": "src/components/order-history-item/OrderHistoryItem.tsx"
+            },
+            "declarations": [
+              {
+                "name": "OrderHistoryItemProps",
+                "fileName": "src/components/order-history-item/OrderHistoryItem.tsx"
+              }
+            ]
+          },
+          "image": {
+            "name": "image",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "64×48 thumbnail URL.",
+            "defaultValue": null,
+            "parent": {
+              "name": "OrderHistoryItemProps",
+              "fileName": "src/components/order-history-item/OrderHistoryItem.tsx"
+            },
+            "declarations": [
+              {
+                "name": "OrderHistoryItemProps",
+                "fileName": "src/components/order-history-item/OrderHistoryItem.tsx"
+              }
+            ]
+          },
+          "imageAlt": {
+            "name": "imageAlt",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "OrderHistoryItemProps",
+              "fileName": "src/components/order-history-item/OrderHistoryItem.tsx"
+            },
+            "declarations": [
+              {
+                "name": "OrderHistoryItemProps",
+                "fileName": "src/components/order-history-item/OrderHistoryItem.tsx"
+              }
+            ]
+          },
+          "expanded": {
+            "name": "expanded",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Controlled opened state of the detail drawer.",
+            "defaultValue": null,
+            "parent": {
+              "name": "OrderHistoryItemProps",
+              "fileName": "src/components/order-history-item/OrderHistoryItem.tsx"
+            },
+            "declarations": [
+              {
+                "name": "OrderHistoryItemProps",
+                "fileName": "src/components/order-history-item/OrderHistoryItem.tsx"
+              }
+            ]
+          },
+          "defaultExpanded": {
+            "name": "defaultExpanded",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Initial opened state when uncontrolled.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "OrderHistoryItemProps",
+              "fileName": "src/components/order-history-item/OrderHistoryItem.tsx"
+            },
+            "declarations": [
+              {
+                "name": "OrderHistoryItemProps",
+                "fileName": "src/components/order-history-item/OrderHistoryItem.tsx"
+              }
+            ]
+          },
+          "onToggle": {
+            "name": "onToggle",
+            "required": false,
+            "type": {
+              "name": "(expanded: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "OrderHistoryItemProps",
+              "fileName": "src/components/order-history-item/OrderHistoryItem.tsx"
+            },
+            "declarations": [
+              {
+                "name": "OrderHistoryItemProps",
+                "fileName": "src/components/order-history-item/OrderHistoryItem.tsx"
+              }
+            ]
+          },
+          "details": {
+            "name": "details",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Receipt / composition content revealed when expanded.",
+            "defaultValue": null,
+            "parent": {
+              "name": "OrderHistoryItemProps",
+              "fileName": "src/components/order-history-item/OrderHistoryItem.tsx"
+            },
+            "declarations": [
+              {
+                "name": "OrderHistoryItemProps",
+                "fileName": "src/components/order-history-item/OrderHistoryItem.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes"
+            ],
+            "count": 276
+          }
+        ]
+      },
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "description": "Order title, e.g. «Кресло «Манго»».",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "subtitle": {
+          "name": "subtitle",
+          "description": "Meta line, e.g. «22 дек. 2026, 16:20  ·  За игровые $».",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "price": {
+          "name": "price",
+          "description": "Formatted price, e.g. «1 450 $».",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "image": {
+          "name": "image",
+          "description": "64×48 thumbnail URL.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "imageAlt": {
+          "name": "imageAlt",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "expanded": {
+          "name": "expanded",
+          "description": "Controlled opened state of the detail drawer.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "defaultExpanded": {
+          "name": "defaultExpanded",
+          "description": "Initial opened state when uncontrolled.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onToggle": {
+          "name": "onToggle",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(expanded: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(expanded: boolean) => void"
+            }
+          }
+        },
+        "details": {
+          "name": "details",
+          "description": "Receipt / composition content revealed when expanded.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

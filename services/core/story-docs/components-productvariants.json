@@ -1,0 +1,225 @@
+{
+  "components": {
+    "components-productvariants": {
+      "id": "components-productvariants",
+      "name": "ProductVariants",
+      "path": "./src/components/product-variants/ProductVariants.stories.tsx",
+      "import": "import { ProductVariants } from './ProductVariants';\nimport { PRODUCT_PHOTOS } from '../product-detail-card/assets';",
+      "stories": {
+        "components-productvariants--default": {
+          "id": "components-productvariants--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <ProductVariants\n    options={[\n      { id: 'mango', image: PRODUCT_PHOTOS.armchairMango, label: 'Кресло «Манго»' },\n      { id: 'zaliv', image: PRODUCT_PHOTOS.armchairZaliv, label: 'Кресло «Залив»' },\n      { id: 'iris', image: PRODUCT_PHOTOS.armchairIris, label: 'Кресло «Ирис»' },\n    ]}\n    defaultSelectedId=\"mango\"\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <ProductVariants",
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { id: 'mango', image: PRODUCT_PHOTOS.armchairMango, label: 'Кресло «Манго»' },\n      { id: 'zaliv', image: PRODUCT_PHOTOS.armchairZaliv, label: 'Кресло «Залив»' },\n      { id: 'iris', image: PRODUCT_PHOTOS.armchairIris, label: 'Кресло «Ирис»' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultSelectedId",
+              "text": "\n    defaultSelectedId=\"mango\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "options",
+                "defaultSelectedId"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "First variant selected (lime outline)."
+        },
+        "components-productvariants--middle-selected": {
+          "id": "components-productvariants--middle-selected",
+          "name": "Middle Selected",
+          "snippet": "const MiddleSelected = () => (\n  <ProductVariants\n    options={[\n      { id: 'mango', image: PRODUCT_PHOTOS.armchairMango, label: 'Кресло «Манго»' },\n      { id: 'zaliv', image: PRODUCT_PHOTOS.armchairZaliv, label: 'Кресло «Залив»' },\n      { id: 'iris', image: PRODUCT_PHOTOS.armchairIris, label: 'Кресло «Ирис»' },\n    ]}\n    defaultSelectedId=\"zaliv\"\n  />\n);",
+          "template": [
+            "const MiddleSelected = () => (\n  <ProductVariants",
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { id: 'mango', image: PRODUCT_PHOTOS.armchairMango, label: 'Кресло «Манго»' },\n      { id: 'zaliv', image: PRODUCT_PHOTOS.armchairZaliv, label: 'Кресло «Залив»' },\n      { id: 'iris', image: PRODUCT_PHOTOS.armchairIris, label: 'Кресло «Ирис»' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultSelectedId",
+              "text": "\n    defaultSelectedId=\"zaliv\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "options",
+                "defaultSelectedId"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Middle variant selected."
+        },
+        "components-productvariants--last-selected": {
+          "id": "components-productvariants--last-selected",
+          "name": "Last Selected",
+          "snippet": "const LastSelected = () => (\n  <ProductVariants\n    options={[\n      { id: 'mango', image: PRODUCT_PHOTOS.armchairMango, label: 'Кресло «Манго»' },\n      { id: 'zaliv', image: PRODUCT_PHOTOS.armchairZaliv, label: 'Кресло «Залив»' },\n      { id: 'iris', image: PRODUCT_PHOTOS.armchairIris, label: 'Кресло «Ирис»' },\n    ]}\n    defaultSelectedId=\"iris\"\n  />\n);",
+          "template": [
+            "const LastSelected = () => (\n  <ProductVariants",
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { id: 'mango', image: PRODUCT_PHOTOS.armchairMango, label: 'Кресло «Манго»' },\n      { id: 'zaliv', image: PRODUCT_PHOTOS.armchairZaliv, label: 'Кресло «Залив»' },\n      { id: 'iris', image: PRODUCT_PHOTOS.armchairIris, label: 'Кресло «Ирис»' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultSelectedId",
+              "text": "\n    defaultSelectedId=\"iris\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "options",
+                "defaultSelectedId"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Last variant selected."
+        },
+        "components-productvariants--two-options": {
+          "id": "components-productvariants--two-options",
+          "name": "Two Options",
+          "snippet": "const TwoOptions = () => (\n  <ProductVariants\n    options={[\n      { id: 'alt', image: PRODUCT_PHOTOS.lampUvAlt, label: 'Другой вариант' },\n      { id: 'uv', image: PRODUCT_PHOTOS.lampUv, label: 'Лампа «Ультрафиолет»' },\n    ]}\n    defaultSelectedId=\"uv\"\n  />\n);",
+          "template": [
+            "const TwoOptions = () => (\n  <ProductVariants",
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { id: 'alt', image: PRODUCT_PHOTOS.lampUvAlt, label: 'Другой вариант' },\n      { id: 'uv', image: PRODUCT_PHOTOS.lampUv, label: 'Лампа «Ультрафиолет»' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultSelectedId",
+              "text": "\n    defaultSelectedId=\"uv\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "options",
+                "defaultSelectedId"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Two options, second selected — as on the lamp cards."
+        },
+        "components-productvariants--none-selected": {
+          "id": "components-productvariants--none-selected",
+          "name": "None Selected",
+          "snippet": "const NoneSelected = () => (\n  <ProductVariants\n    options={[\n      { id: 'mango', image: PRODUCT_PHOTOS.armchairMango, label: 'Кресло «Манго»' },\n      { id: 'zaliv', image: PRODUCT_PHOTOS.armchairZaliv, label: 'Кресло «Залив»' },\n      { id: 'iris', image: PRODUCT_PHOTOS.armchairIris, label: 'Кресло «Ирис»' },\n    ]}\n    defaultSelectedId={undefined}\n    selectedId=\"\"\n  />\n);",
+          "template": [
+            "const NoneSelected = () => (\n  <ProductVariants",
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { id: 'mango', image: PRODUCT_PHOTOS.armchairMango, label: 'Кресло «Манго»' },\n      { id: 'zaliv', image: PRODUCT_PHOTOS.armchairZaliv, label: 'Кресло «Залив»' },\n      { id: 'iris', image: PRODUCT_PHOTOS.armchairIris, label: 'Кресло «Ирис»' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultSelectedId",
+              "text": "\n    defaultSelectedId={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "selectedId",
+              "text": "\n    selectedId=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "options",
+                "defaultSelectedId",
+                "selectedId"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "No option selected (controlled empty value)."
+        },
+        "components-productvariants--no-label": {
+          "id": "components-productvariants--no-label",
+          "name": "No Label",
+          "snippet": "const NoLabel = () => (\n  <ProductVariants\n    options={[\n      { id: 'mango', image: PRODUCT_PHOTOS.armchairMango, label: 'Кресло «Манго»' },\n      { id: 'zaliv', image: PRODUCT_PHOTOS.armchairZaliv, label: 'Кресло «Залив»' },\n      { id: 'iris', image: PRODUCT_PHOTOS.armchairIris, label: 'Кресло «Ирис»' },\n    ]}\n    defaultSelectedId=\"mango\"\n    label=\"\"\n  />\n);",
+          "template": [
+            "const NoLabel = () => (\n  <ProductVariants",
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { id: 'mango', image: PRODUCT_PHOTOS.armchairMango, label: 'Кресло «Манго»' },\n      { id: 'zaliv', image: PRODUCT_PHOTOS.armchairZaliv, label: 'Кресло «Залив»' },\n      { id: 'iris', image: PRODUCT_PHOTOS.armchairIris, label: 'Кресло «Ирис»' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultSelectedId",
+              "text": "\n    defaultSelectedId=\"mango\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "options",
+                "defaultSelectedId",
+                "label"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Caption hidden when the surrounding layout already explains the row."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

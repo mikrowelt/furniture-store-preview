@@ -1,0 +1,136 @@
+{
+  "components": {
+    "components-categorygrid": {
+      "id": "components-categorygrid",
+      "path": "./src/components/category-grid/CategoryGrid.stories.tsx",
+      "name": "CategoryGrid",
+      "description": "BEM block `.k-category-grid` — 3-column grid of `CategoryRow` tiles (Kit/03).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CategoryGrid",
+        "exportName": "CategoryGrid",
+        "filePath": "src/components/category-grid/CategoryGrid.tsx",
+        "props": {
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "CategoryNavItem[]",
+              "element": {
+                "name": "CategoryNavItem"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CategoryGridProps",
+              "fileName": "src/components/category-grid/CategoryGrid.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CategoryGridProps",
+                "fileName": "src/components/category-grid/CategoryGrid.tsx"
+              }
+            ]
+          },
+          "activeId": {
+            "name": "activeId",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CategoryGridProps",
+              "fileName": "src/components/category-grid/CategoryGrid.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CategoryGridProps",
+                "fileName": "src/components/category-grid/CategoryGrid.tsx"
+              }
+            ]
+          },
+          "onSelect": {
+            "name": "onSelect",
+            "required": false,
+            "type": {
+              "name": "(id: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CategoryGridProps",
+              "fileName": "src/components/category-grid/CategoryGrid.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CategoryGridProps",
+                "fileName": "src/components/category-grid/CategoryGrid.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes"
+            ],
+            "count": 277
+          }
+        ]
+      },
+      "argTypes": {
+        "items": {
+          "name": "items",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "CategoryNavItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "CategoryNavItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "CategoryNavItem[]"
+            }
+          }
+        },
+        "activeId": {
+          "name": "activeId",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onSelect": {
+          "name": "onSelect",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(id: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(id: string) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

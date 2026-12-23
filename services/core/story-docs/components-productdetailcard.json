@@ -1,0 +1,454 @@
+{
+  "components": {
+    "components-productdetailcard": {
+      "id": "components-productdetailcard",
+      "name": "ProductDetailCard",
+      "path": "./src/components/product-detail-card/ProductDetailCard.stories.tsx",
+      "import": "import { CompositionList } from '../composition-list/CompositionList';\nimport { PriceRow } from '../price-row/PriceRow';\nimport { ProductDetailCard, ProductDetailDivider, ProductDetailLink } from './ProductDetailCard';\nimport { ProductVariants } from '../product-variants/ProductVariants';\nimport { PurchaseOption } from '../purchase-option/PurchaseOption';\nimport { PRODUCT_PHOTOS } from './assets';",
+      "stories": {
+        "components-productdetailcard--item-buy": {
+          "id": "components-productdetailcard--item-buy",
+          "name": "Item Buy",
+          "snippet": "const ItemBuy = () => <ProductDetailCard\n  breadcrumbs={['Гостиная', 'Кресла']}\n  title=\"Кресло «Манго»\"\n  description=\"Круглая спинка, низкая посадка и фактурная обивка цвета мандарина.\"\n  image={PRODUCT_PHOTOS.armchairMango}\n  art=\"photo\"\n>\n  <BuyItemBody />\n</ProductDetailCard>;",
+          "template": [
+            "const ItemBuy = () => <ProductDetailCard",
+            {
+              "kind": "attr",
+              "arg": "breadcrumbs",
+              "text": "\n  breadcrumbs={['Гостиная', 'Кресла']}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Кресло «Манго»\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n  description=\"Круглая спинка, низкая посадка и фактурная обивка цвета мандарина.\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n  image={PRODUCT_PHOTOS.armchairMango}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "art",
+              "text": "\n  art=\"photo\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "breadcrumbs",
+                "title",
+                "description",
+                "image",
+                "art",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <BuyItemBody />\n</ProductDetailCard>;"
+          ]
+        },
+        "components-productdetailcard--item-favorited": {
+          "id": "components-productdetailcard--item-favorited",
+          "name": "Item Favorited",
+          "snippet": "const ItemFavorited = () => <ProductDetailCard\n  breadcrumbs={['Гостиная', 'Кресла']}\n  title=\"Кресло «Манго»\"\n  description=\"Круглая спинка, низкая посадка и фактурная обивка цвета мандарина.\"\n  image={PRODUCT_PHOTOS.armchairMango}\n  art=\"photo\"\n  defaultFavorite\n>\n  <BuyItemBody />\n</ProductDetailCard>;",
+          "template": [
+            "const ItemFavorited = () => <ProductDetailCard",
+            {
+              "kind": "attr",
+              "arg": "breadcrumbs",
+              "text": "\n  breadcrumbs={['Гостиная', 'Кресла']}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Кресло «Манго»\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n  description=\"Круглая спинка, низкая посадка и фактурная обивка цвета мандарина.\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n  image={PRODUCT_PHOTOS.armchairMango}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "art",
+              "text": "\n  art=\"photo\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultFavorite",
+              "text": "\n  defaultFavorite",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "breadcrumbs",
+                "title",
+                "description",
+                "image",
+                "art",
+                "defaultFavorite",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <BuyItemBody />\n</ProductDetailCard>;"
+          ],
+          "description": "Single item with the heart toggled to its active (favourited) state."
+        },
+        "components-productdetailcard--premium-item": {
+          "id": "components-productdetailcard--premium-item",
+          "name": "Premium Item",
+          "snippet": "const PremiumItem = () => <ProductDetailCard\n  breadcrumbs={['Премиум', 'Настольные лампы']}\n  title=\"Лампа «Ультрафиолет»\"\n  description=\"Лиловая настольная лампа для вечернего света.\"\n  image={PRODUCT_PHOTOS.lampUv}\n  art=\"photo\"\n>\n  <ProductDetailDivider />\n  <PriceRow variant=\"summary\" label=\"Размер, Ш × Г\" value=\"≈ 35 × 35 см\" />\n  <PriceRow variant=\"summary\" label=\"В собственности\" value=\"0\" />\n  <ProductVariants\n    defaultSelectedId=\"uv\"\n    options={[\n      { id: 'alt', image: PRODUCT_PHOTOS.lampUvAlt, label: 'Другой вариант' },\n      { id: 'uv', image: PRODUCT_PHOTOS.lampUv, label: 'Лампа «Ультрафиолет»' },\n    ]}\n  />\n  <ProductDetailLink>{'В наборе «Маленькие радости»   →'}</ProductDetailLink>\n  <ProductDetailDivider />\n  <PurchaseOption\n    variant=\"premium\"\n    price=\"240 ₽ / шт.\"\n    actionLabel=\"Оформить · демо\"\n    note=\"Один предмет для персонажа. Только внешний вид. В демо деньги не списываются.\"\n  />\n</ProductDetailCard>;",
+          "template": [
+            "const PremiumItem = () => <ProductDetailCard",
+            {
+              "kind": "attr",
+              "arg": "breadcrumbs",
+              "text": "\n  breadcrumbs={['Премиум', 'Настольные лампы']}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Лампа «Ультрафиолет»\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n  description=\"Лиловая настольная лампа для вечернего света.\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n  image={PRODUCT_PHOTOS.lampUv}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "art",
+              "text": "\n  art=\"photo\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "breadcrumbs",
+                "title",
+                "description",
+                "image",
+                "art",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <ProductDetailDivider />\n  <PriceRow variant=\"summary\" label=\"Размер, Ш × Г\" value=\"≈ 35 × 35 см\" />\n  <PriceRow variant=\"summary\" label=\"В собственности\" value=\"0\" />\n  <ProductVariants\n    defaultSelectedId=\"uv\"\n    options={[\n      { id: 'alt', image: PRODUCT_PHOTOS.lampUvAlt, label: 'Другой вариант' },\n      { id: 'uv', image: PRODUCT_PHOTOS.lampUv, label: 'Лампа «Ультрафиолет»' },\n    ]}\n  />\n  <ProductDetailLink>{'В наборе «Маленькие радости»   →'}</ProductDetailLink>\n  <ProductDetailDivider />\n  <PurchaseOption\n    variant=\"premium\"\n    price=\"240 ₽ / шт.\"\n    actionLabel=\"Оформить · демо\"\n    note=\"Один предмет для персонажа. Только внешний вид. В демо деньги не списываются.\"\n  />\n</ProductDetailCard>;"
+          ]
+        },
+        "components-productdetailcard--owned-variant": {
+          "id": "components-productdetailcard--owned-variant",
+          "name": "Owned Variant",
+          "snippet": "const OwnedVariant = () => <ProductDetailCard\n  breadcrumbs={['Премиум', 'Настольные лампы']}\n  title=\"Лампа «Ультрафиолет»\"\n  description=\"Лиловая настольная лампа для вечернего света.\"\n  image={PRODUCT_PHOTOS.lampUv}\n  art=\"photo\"\n>\n  <ProductDetailDivider />\n  <PriceRow variant=\"summary\" label=\"Размер, Ш × Г\" value=\"≈ 35 × 35 см\" />\n  <PriceRow variant=\"summary\" label=\"В собственности\" value=\"1\" />\n  <ProductVariants\n    defaultSelectedId=\"uv\"\n    options={[\n      { id: 'alt', image: PRODUCT_PHOTOS.lampUvAlt, label: 'Другой вариант' },\n      { id: 'uv', image: PRODUCT_PHOTOS.lampUv, label: 'Лампа «Ультрафиолет»' },\n    ]}\n  />\n  <ProductDetailLink>{'В наборе «Маленькие радости»   →'}</ProductDetailLink>\n  <ProductDetailDivider />\n  <PurchaseOption\n    variant=\"owned\"\n    actionLabel=\"Моя мебель\"\n    note=\"Этот вариант уже куплен. Он остаётся у персонажа.\"\n  />\n</ProductDetailCard>;",
+          "template": [
+            "const OwnedVariant = () => <ProductDetailCard",
+            {
+              "kind": "attr",
+              "arg": "breadcrumbs",
+              "text": "\n  breadcrumbs={['Премиум', 'Настольные лампы']}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Лампа «Ультрафиолет»\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n  description=\"Лиловая настольная лампа для вечернего света.\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n  image={PRODUCT_PHOTOS.lampUv}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "art",
+              "text": "\n  art=\"photo\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "breadcrumbs",
+                "title",
+                "description",
+                "image",
+                "art",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <ProductDetailDivider />\n  <PriceRow variant=\"summary\" label=\"Размер, Ш × Г\" value=\"≈ 35 × 35 см\" />\n  <PriceRow variant=\"summary\" label=\"В собственности\" value=\"1\" />\n  <ProductVariants\n    defaultSelectedId=\"uv\"\n    options={[\n      { id: 'alt', image: PRODUCT_PHOTOS.lampUvAlt, label: 'Другой вариант' },\n      { id: 'uv', image: PRODUCT_PHOTOS.lampUv, label: 'Лампа «Ультрафиолет»' },\n    ]}\n  />\n  <ProductDetailLink>{'В наборе «Маленькие радости»   →'}</ProductDetailLink>\n  <ProductDetailDivider />\n  <PurchaseOption\n    variant=\"owned\"\n    actionLabel=\"Моя мебель\"\n    note=\"Этот вариант уже куплен. Он остаётся у персонажа.\"\n  />\n</ProductDetailCard>;"
+          ]
+        },
+        "components-productdetailcard--set-buy": {
+          "id": "components-productdetailcard--set-buy",
+          "name": "Set Buy",
+          "snippet": "const SetBuy = () => <ProductDetailCard\n  breadcrumbs={['Гостиная', '10 предм.']}\n  title=\"Тёплый модерн\"\n  description=\"Гостиная в оттенках песка и терракоты.\"\n  image={PRODUCT_PHOTOS.roomModern}\n  art=\"scene\"\n>\n  <CompositionList\n    selectable\n    summaryLabel=\"Предметы в наборе\"\n    summaryValue=\"10 из 10\"\n    items={[\n      {\n        id: 'sofa-sand',\n        name: 'Диван «Санд» × 1',\n        image: PRODUCT_PHOTOS.sofaSand,\n        meta: '3 200 $',\n        checked: true,\n      },\n      {\n        id: 'armchair-mango',\n        name: 'Кресло «Манго» × 1',\n        image: PRODUCT_PHOTOS.armchairMango,\n        meta: '1 450 $',\n        checked: true,\n      },\n      {\n        id: 'table-rhythm',\n        name: 'Столик «Ритм» × 1',\n        image: PRODUCT_PHOTOS.tableRhythm,\n        meta: '980 $',\n        checked: true,\n      },\n      {\n        id: 'armchair-iris',\n        name: 'Кресло «Ирис» × 1',\n        image: PRODUCT_PHOTOS.armchairIris,\n        meta: '690 $',\n        checked: true,\n      },\n    ]}\n  />\n  <ProductDetailDivider />\n  <PurchaseOption\n    variant=\"set\"\n    totalLabel=\"Со скидкой 10%\"\n    price=\"7 749 $\"\n    note=\"Скидка 10% действует на весь набор.\"\n    actionLabel=\"Купить набор\"\n  />\n</ProductDetailCard>;",
+          "template": [
+            "const SetBuy = () => <ProductDetailCard",
+            {
+              "kind": "attr",
+              "arg": "breadcrumbs",
+              "text": "\n  breadcrumbs={['Гостиная', '10 предм.']}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Тёплый модерн\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n  description=\"Гостиная в оттенках песка и терракоты.\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n  image={PRODUCT_PHOTOS.roomModern}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "art",
+              "text": "\n  art=\"scene\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "breadcrumbs",
+                "title",
+                "description",
+                "image",
+                "art",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <CompositionList\n    selectable\n    summaryLabel=\"Предметы в наборе\"\n    summaryValue=\"10 из 10\"\n    items={[\n      {\n        id: 'sofa-sand',\n        name: 'Диван «Санд» × 1',\n        image: PRODUCT_PHOTOS.sofaSand,\n        meta: '3 200 $',\n        checked: true,\n      },\n      {\n        id: 'armchair-mango',\n        name: 'Кресло «Манго» × 1',\n        image: PRODUCT_PHOTOS.armchairMango,\n        meta: '1 450 $',\n        checked: true,\n      },\n      {\n        id: 'table-rhythm',\n        name: 'Столик «Ритм» × 1',\n        image: PRODUCT_PHOTOS.tableRhythm,\n        meta: '980 $',\n        checked: true,\n      },\n      {\n        id: 'armchair-iris',\n        name: 'Кресло «Ирис» × 1',\n        image: PRODUCT_PHOTOS.armchairIris,\n        meta: '690 $',\n        checked: true,\n      },\n    ]}\n  />\n  <ProductDetailDivider />\n  <PurchaseOption\n    variant=\"set\"\n    totalLabel=\"Со скидкой 10%\"\n    price=\"7 749 $\"\n    note=\"Скидка 10% действует на весь набор.\"\n    actionLabel=\"Купить набор\"\n  />\n</ProductDetailCard>;"
+          ]
+        },
+        "components-productdetailcard--set-partial": {
+          "id": "components-productdetailcard--set-partial",
+          "name": "Set Partial",
+          "snippet": "const SetPartial = () => <ProductDetailCard\n  breadcrumbs={['Гостиная', '10 предм.']}\n  title=\"Тёплый модерн\"\n  description=\"Гостиная в оттенках песка и терракоты.\"\n  image={PRODUCT_PHOTOS.roomModern}\n  art=\"scene\"\n>\n  <CompositionList\n    selectable\n    summaryLabel=\"Предметы в наборе\"\n    summaryValue=\"2 из 10\"\n    items={[\n      {\n        id: 'sofa-sand',\n        name: 'Диван «Санд» × 1',\n        image: PRODUCT_PHOTOS.sofaSand,\n        meta: '3 200 $',\n        checked: true,\n      },\n      {\n        id: 'armchair-mango',\n        name: 'Кресло «Манго» × 1',\n        image: PRODUCT_PHOTOS.armchairMango,\n        meta: '1 450 $',\n        checked: true,\n      },\n      {\n        id: 'table-rhythm',\n        name: 'Столик «Ритм» × 1',\n        image: PRODUCT_PHOTOS.tableRhythm,\n        meta: '980 $',\n        checked: false,\n      },\n      {\n        id: 'armchair-iris',\n        name: 'Кресло «Ирис» × 1',\n        image: PRODUCT_PHOTOS.armchairIris,\n        meta: '690 $',\n        checked: false,\n      },\n    ]}\n  />\n  <ProductDetailDivider />\n  <PurchaseOption\n    variant=\"set\"\n    totalLabel=\"Итого\"\n    price=\"4 650 $\"\n    note=\"Скидка 10% действует только на весь набор.\"\n    actionLabel=\"Купить выбранное\"\n  />\n</ProductDetailCard>;",
+          "template": [
+            "const SetPartial = () => <ProductDetailCard",
+            {
+              "kind": "attr",
+              "arg": "breadcrumbs",
+              "text": "\n  breadcrumbs={['Гостиная', '10 предм.']}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Тёплый модерн\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n  description=\"Гостиная в оттенках песка и терракоты.\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n  image={PRODUCT_PHOTOS.roomModern}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "art",
+              "text": "\n  art=\"scene\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "breadcrumbs",
+                "title",
+                "description",
+                "image",
+                "art",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <CompositionList\n    selectable\n    summaryLabel=\"Предметы в наборе\"\n    summaryValue=\"2 из 10\"\n    items={[\n      {\n        id: 'sofa-sand',\n        name: 'Диван «Санд» × 1',\n        image: PRODUCT_PHOTOS.sofaSand,\n        meta: '3 200 $',\n        checked: true,\n      },\n      {\n        id: 'armchair-mango',\n        name: 'Кресло «Манго» × 1',\n        image: PRODUCT_PHOTOS.armchairMango,\n        meta: '1 450 $',\n        checked: true,\n      },\n      {\n        id: 'table-rhythm',\n        name: 'Столик «Ритм» × 1',\n        image: PRODUCT_PHOTOS.tableRhythm,\n        meta: '980 $',\n        checked: false,\n      },\n      {\n        id: 'armchair-iris',\n        name: 'Кресло «Ирис» × 1',\n        image: PRODUCT_PHOTOS.armchairIris,\n        meta: '690 $',\n        checked: false,\n      },\n    ]}\n  />\n  <ProductDetailDivider />\n  <PurchaseOption\n    variant=\"set\"\n    totalLabel=\"Итого\"\n    price=\"4 650 $\"\n    note=\"Скидка 10% действует только на весь набор.\"\n    actionLabel=\"Купить выбранное\"\n  />\n</ProductDetailCard>;"
+          ]
+        },
+        "components-productdetailcard--set-premium": {
+          "id": "components-productdetailcard--set-premium",
+          "name": "Set Premium",
+          "snippet": "const SetPremium = () => <ProductDetailCard\n  breadcrumbs={['Премиум', '6 предм.']}\n  title=\"После полуночи\"\n  description=\"Бархатная мебель и графика в лиловых тонах.\"\n  image={PRODUCT_PHOTOS.roomLilac}\n  art=\"scene\"\n>\n  <CompositionList\n    summaryLabel=\"Состав набора\"\n    summaryValue=\"6 из 6\"\n    items={[\n      {\n        id: 'sofa-drain',\n        name: 'Диван «Слива» × 1',\n        image: PRODUCT_PHOTOS.sofaDrain,\n        meta: '690 ₽',\n      },\n      {\n        id: 'armchair-iris',\n        name: 'Кресло «Ирис» × 1',\n        image: PRODUCT_PHOTOS.armchairIris,\n        meta: '390 ₽',\n      },\n      {\n        id: 'table-vinyl',\n        name: 'Столик «Винил» × 1',\n        image: PRODUCT_PHOTOS.tableVinyl,\n        meta: '320 ₽',\n      },\n      {\n        id: 'lamp-uv',\n        name: 'Лампа «Ультрафиолет» × 1',\n        image: PRODUCT_PHOTOS.lampUv,\n        meta: '180 ₽',\n      },\n    ]}\n  />\n  <ProductDetailDivider />\n  <PurchaseOption\n    variant=\"set\"\n    totalLabel=\"Со скидкой 20%\"\n    price=\"1 488 ₽\"\n    priceTone=\"premium\"\n    actionTone=\"premium\"\n    note=\"Скидка 20% на все недостающие вещи. Демо без оплаты.\"\n    actionLabel=\"Оформить · демо\"\n  />\n</ProductDetailCard>;",
+          "template": [
+            "const SetPremium = () => <ProductDetailCard",
+            {
+              "kind": "attr",
+              "arg": "breadcrumbs",
+              "text": "\n  breadcrumbs={['Премиум', '6 предм.']}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"После полуночи\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n  description=\"Бархатная мебель и графика в лиловых тонах.\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n  image={PRODUCT_PHOTOS.roomLilac}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "art",
+              "text": "\n  art=\"scene\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "breadcrumbs",
+                "title",
+                "description",
+                "image",
+                "art",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <CompositionList\n    summaryLabel=\"Состав набора\"\n    summaryValue=\"6 из 6\"\n    items={[\n      {\n        id: 'sofa-drain',\n        name: 'Диван «Слива» × 1',\n        image: PRODUCT_PHOTOS.sofaDrain,\n        meta: '690 ₽',\n      },\n      {\n        id: 'armchair-iris',\n        name: 'Кресло «Ирис» × 1',\n        image: PRODUCT_PHOTOS.armchairIris,\n        meta: '390 ₽',\n      },\n      {\n        id: 'table-vinyl',\n        name: 'Столик «Винил» × 1',\n        image: PRODUCT_PHOTOS.tableVinyl,\n        meta: '320 ₽',\n      },\n      {\n        id: 'lamp-uv',\n        name: 'Лампа «Ультрафиолет» × 1',\n        image: PRODUCT_PHOTOS.lampUv,\n        meta: '180 ₽',\n      },\n    ]}\n  />\n  <ProductDetailDivider />\n  <PurchaseOption\n    variant=\"set\"\n    totalLabel=\"Со скидкой 20%\"\n    price=\"1 488 ₽\"\n    priceTone=\"premium\"\n    actionTone=\"premium\"\n    note=\"Скидка 20% на все недостающие вещи. Демо без оплаты.\"\n    actionLabel=\"Оформить · демо\"\n  />\n</ProductDetailCard>;"
+          ],
+          "description": "Premium set for demo money — non-selectable composition, violet total and CTA."
+        },
+        "components-productdetailcard--rent": {
+          "id": "components-productdetailcard--rent",
+          "name": "Rent",
+          "snippet": "const Rent = () => <ProductDetailCard\n  breadcrumbs={['Аренда на сутки', '10 предм.']}\n  title=\"Открытый микрофон\"\n  description=\"Сцена для стендапа, вокального вечера или кастинга.\"\n  image={PRODUCT_PHOTOS.roomStage}\n  art=\"scene\"\n>\n  <CompositionList\n    summaryLabel=\"В аренду входят\"\n    summaryValue=\"10 из 10\"\n    items={[\n      {\n        id: 'microphone',\n        name: 'Микрофон «Эфир» × 1',\n        image: PRODUCT_PHOTOS.microphone,\n      },\n      {\n        id: 'speaker',\n        name: 'Колонка «Бас» × 2',\n        image: PRODUCT_PHOTOS.speaker,\n      },\n      {\n        id: 'spotlight',\n        name: 'Прожектор «Луч» × 2',\n        image: PRODUCT_PHOTOS.spotlight,\n      },\n      {\n        id: 'speaker-2',\n        name: 'Колонка «Бас» × 1',\n        image: PRODUCT_PHOTOS.speaker,\n      },\n    ]}\n  />\n  <PurchaseOption\n    variant=\"rent\"\n    price=\"1 250 $\"\n    totalLabel=\"За 24 часа\"\n    platformLabel=\"Площадка\"\n    platforms={['Сцена кампуса', 'Главная сцена', 'Летняя веранда']}\n    defaultPlatform=\"Сцена кампуса\"\n    note=\"Через 24 часа все вещи из проката вернутся в магазин. Поставить их можно только на выбранной площадке.\"\n    actionLabel=\"Арендовать\"\n  />\n</ProductDetailCard>;",
+          "template": [
+            "const Rent = () => <ProductDetailCard",
+            {
+              "kind": "attr",
+              "arg": "breadcrumbs",
+              "text": "\n  breadcrumbs={['Аренда на сутки', '10 предм.']}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Открытый микрофон\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n  description=\"Сцена для стендапа, вокального вечера или кастинга.\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n  image={PRODUCT_PHOTOS.roomStage}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "art",
+              "text": "\n  art=\"scene\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "breadcrumbs",
+                "title",
+                "description",
+                "image",
+                "art",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <CompositionList\n    summaryLabel=\"В аренду входят\"\n    summaryValue=\"10 из 10\"\n    items={[\n      {\n        id: 'microphone',\n        name: 'Микрофон «Эфир» × 1',\n        image: PRODUCT_PHOTOS.microphone,\n      },\n      {\n        id: 'speaker',\n        name: 'Колонка «Бас» × 2',\n        image: PRODUCT_PHOTOS.speaker,\n      },\n      {\n        id: 'spotlight',\n        name: 'Прожектор «Луч» × 2',\n        image: PRODUCT_PHOTOS.spotlight,\n      },\n      {\n        id: 'speaker-2',\n        name: 'Колонка «Бас» × 1',\n        image: PRODUCT_PHOTOS.speaker,\n      },\n    ]}\n  />\n  <PurchaseOption\n    variant=\"rent\"\n    price=\"1 250 $\"\n    totalLabel=\"За 24 часа\"\n    platformLabel=\"Площадка\"\n    platforms={['Сцена кампуса', 'Главная сцена', 'Летняя веранда']}\n    defaultPlatform=\"Сцена кампуса\"\n    note=\"Через 24 часа все вещи из проката вернутся в магазин. Поставить их можно только на выбранной площадке.\"\n    actionLabel=\"Арендовать\"\n  />\n</ProductDetailCard>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,166 @@
+{
+  "components": {
+    "components-receipt": {
+      "id": "components-receipt",
+      "name": "Receipt",
+      "path": "./src/components/receipt/Receipt.stories.tsx",
+      "import": "import { Receipt } from './Receipt';",
+      "stories": {
+        "components-receipt--set": {
+          "id": "components-receipt--set",
+          "name": "Set",
+          "snippet": "const Set = () => (\n  <Receipt\n    subtitle=\"Тёплый модерн · 10 предметов\"\n    items={[\n      { id: 'sofa', image: sofa, alt: 'Диван' },\n      { id: 'chair', image: chair, alt: 'Кресло «Манго»' },\n      { id: 'table', image: table, alt: 'Журнальный столик' },\n      { id: 'lamp', image: lamp, alt: 'Торшер' },\n      { id: 'palm', image: palm, alt: 'Пальма в горшке' },\n    ]}\n  />\n);",
+          "template": [
+            "const Set = () => (\n  <Receipt",
+            {
+              "kind": "attr",
+              "arg": "subtitle",
+              "text": "\n    subtitle=\"Тёплый модерн · 10 предметов\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { id: 'sofa', image: sofa, alt: 'Диван' },\n      { id: 'chair', image: chair, alt: 'Кресло «Манго»' },\n      { id: 'table', image: table, alt: 'Журнальный столик' },\n      { id: 'lamp', image: lamp, alt: 'Торшер' },\n      { id: 'palm', image: palm, alt: 'Пальма в горшке' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "subtitle",
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `sofa`, `chair`, `table`, `lamp`, `palm` could not be resolved statically."
+        },
+        "components-receipt--single-item": {
+          "id": "components-receipt--single-item",
+          "name": "Single Item",
+          "snippet": "const SingleItem = () => (\n  <Receipt\n    subtitle=\"Кресло «Манго» · 1 предмет\"\n    items={[{ id: 'chair', image: chair, alt: 'Кресло «Манго»' }]}\n  />\n);",
+          "template": [
+            "const SingleItem = () => (\n  <Receipt",
+            {
+              "kind": "attr",
+              "arg": "subtitle",
+              "text": "\n    subtitle=\"Кресло «Манго» · 1 предмет\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[{ id: 'chair', image: chair, alt: 'Кресло «Манго»' }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "subtitle",
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `chair` could not be resolved statically."
+        },
+        "components-receipt--without-hint": {
+          "id": "components-receipt--without-hint",
+          "name": "Without Hint",
+          "snippet": "const WithoutHint = () => (\n  <Receipt\n    subtitle=\"Кресло «Манго» · 1 предмет\"\n    items={[{ id: 'chair', image: chair, alt: 'Кресло «Манго»' }]}\n    hint={null}\n  />\n);",
+          "template": [
+            "const WithoutHint = () => (\n  <Receipt",
+            {
+              "kind": "attr",
+              "arg": "subtitle",
+              "text": "\n    subtitle=\"Кресло «Манго» · 1 предмет\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[{ id: 'chair', image: chair, alt: 'Кресло «Манго»' }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": "\n    hint={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "subtitle",
+                "items",
+                "hint"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `chair` could not be resolved statically."
+        },
+        "components-receipt--custom-actions": {
+          "id": "components-receipt--custom-actions",
+          "name": "Custom Actions",
+          "snippet": "const CustomActions = () => (\n  <Receipt\n    subtitle=\"Тёплый модерн · 10 предметов\"\n    items={[\n      { id: 'sofa', image: sofa, alt: 'Диван' },\n      { id: 'chair', image: chair, alt: 'Кресло «Манго»' },\n      { id: 'table', image: table, alt: 'Журнальный столик' },\n      { id: 'lamp', image: lamp, alt: 'Торшер' },\n      { id: 'palm', image: palm, alt: 'Пальма в горшке' },\n    ]}\n    primaryLabel=\"Открыть инвентарь\"\n    secondaryLabel=\"Продолжить покупки\"\n  />\n);",
+          "template": [
+            "const CustomActions = () => (\n  <Receipt",
+            {
+              "kind": "attr",
+              "arg": "subtitle",
+              "text": "\n    subtitle=\"Тёплый модерн · 10 предметов\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { id: 'sofa', image: sofa, alt: 'Диван' },\n      { id: 'chair', image: chair, alt: 'Кресло «Манго»' },\n      { id: 'table', image: table, alt: 'Журнальный столик' },\n      { id: 'lamp', image: lamp, alt: 'Торшер' },\n      { id: 'palm', image: palm, alt: 'Пальма в горшке' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "primaryLabel",
+              "text": "\n    primaryLabel=\"Открыть инвентарь\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "secondaryLabel",
+              "text": "\n    secondaryLabel=\"Продолжить покупки\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "subtitle",
+                "items",
+                "primaryLabel",
+                "secondaryLabel"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `sofa`, `chair`, `table`, `lamp`, `palm` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,1 @@
+import{j as r}from"./jsx-runtime-u17CrQMm.js";import{F as m}from"./FurnitureListItem-CSDY4xpb.js";function p({items:s,empty:l,children:t,className:o="",...u}){const i=["k-furniture-list",o].filter(Boolean).join(" "),a=t!=null&&t!==!1,e=s!=null&&s.length>0;return r.jsx("div",{className:i,...u,children:a?t:e?s.map((n,f)=>r.jsx(m,{...n},n.id??f)):l??null})}export{p as F};

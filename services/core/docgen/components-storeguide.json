@@ -1,0 +1,350 @@
+{
+  "components": {
+    "components-storeguide": {
+      "id": "components-storeguide",
+      "path": "./src/components/store-guide/StoreGuide.stories.tsx",
+      "name": "StoreGuide",
+      "description": "BEM block `.k-store-guide` — the Kit / 14 «Как устроен магазин» info window,\ncomposed on `.k-service-window`. Elements `__section`, `__section-title`,\n`__section-body`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "StoreGuide",
+        "exportName": "StoreGuide",
+        "filePath": "src/components/store-guide/StoreGuide.tsx",
+        "props": {
+          "eyebrow": {
+            "name": "eyebrow",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'KULT HOME · ДЕМО'"
+            },
+            "parent": {
+              "name": "StoreGuideProps",
+              "fileName": "src/components/store-guide/StoreGuide.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StoreGuideProps",
+                "fileName": "src/components/store-guide/StoreGuide.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StoreGuideProps",
+              "fileName": "src/components/store-guide/StoreGuide.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StoreGuideProps",
+                "fileName": "src/components/store-guide/StoreGuide.tsx"
+              }
+            ]
+          },
+          "sections": {
+            "name": "sections",
+            "required": true,
+            "type": {
+              "name": "StoreGuideSection[]",
+              "element": {
+                "name": "StoreGuideSection"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StoreGuideProps",
+              "fileName": "src/components/store-guide/StoreGuide.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StoreGuideProps",
+                "fileName": "src/components/store-guide/StoreGuide.tsx"
+              }
+            ]
+          },
+          "footnote": {
+            "name": "footnote",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StoreGuideProps",
+              "fileName": "src/components/store-guide/StoreGuide.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StoreGuideProps",
+                "fileName": "src/components/store-guide/StoreGuide.tsx"
+              }
+            ]
+          },
+          "actionLabel": {
+            "name": "actionLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'Понятно'"
+            },
+            "parent": {
+              "name": "StoreGuideProps",
+              "fileName": "src/components/store-guide/StoreGuide.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StoreGuideProps",
+                "fileName": "src/components/store-guide/StoreGuide.tsx"
+              }
+            ]
+          },
+          "onAction": {
+            "name": "onAction",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StoreGuideProps",
+              "fileName": "src/components/store-guide/StoreGuide.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StoreGuideProps",
+                "fileName": "src/components/store-guide/StoreGuide.tsx"
+              }
+            ]
+          },
+          "showClose": {
+            "name": "showClose",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "StoreGuideProps",
+              "fileName": "src/components/store-guide/StoreGuide.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StoreGuideProps",
+                "fileName": "src/components/store-guide/StoreGuide.tsx"
+              }
+            ]
+          },
+          "closeLabel": {
+            "name": "closeLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'Закрыть'"
+            },
+            "parent": {
+              "name": "StoreGuideProps",
+              "fileName": "src/components/store-guide/StoreGuide.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StoreGuideProps",
+                "fileName": "src/components/store-guide/StoreGuide.tsx"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StoreGuideProps",
+              "fileName": "src/components/store-guide/StoreGuide.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StoreGuideProps",
+                "fileName": "src/components/store-guide/StoreGuide.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes"
+            ],
+            "count": 277
+          }
+        ]
+      },
+      "argTypes": {
+        "eyebrow": {
+          "name": "eyebrow",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'KULT HOME · ДЕМО'"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "sections": {
+          "name": "sections",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "StoreGuideSection[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "StoreGuideSection"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "StoreGuideSection[]"
+            }
+          }
+        },
+        "footnote": {
+          "name": "footnote",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "actionLabel": {
+          "name": "actionLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Понятно'"
+            }
+          }
+        },
+        "onAction": {
+          "name": "onAction",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "showClose": {
+          "name": "showClose",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "closeLabel": {
+          "name": "closeLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Закрыть'"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

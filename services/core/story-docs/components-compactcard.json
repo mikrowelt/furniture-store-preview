@@ -1,0 +1,281 @@
+{
+  "components": {
+    "components-compactcard": {
+      "id": "components-compactcard",
+      "name": "CompactCard",
+      "path": "./src/components/compact-card/CompactCard.stories.tsx",
+      "import": "import { CompactCard } from './CompactCard';",
+      "stories": {
+        "components-compactcard--default": {
+          "id": "components-compactcard--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <CompactCard\n    image={new URL('./assets/chair.jpg', import.meta.url).href}\n    imageAlt=\"Кресло «Манго»\"\n    category=\"Кресла\"\n    title=\"Кресло «Манго»\"\n    price=\"1 450 $\"\n    badge=\"Новинка\"\n    favorite={false}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <CompactCard",
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={new URL('./assets/chair.jpg', import.meta.url).href}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "imageAlt",
+              "text": "\n    imageAlt=\"Кресло «Манго»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "category",
+              "text": "\n    category=\"Кресла\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Кресло «Манго»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price=\"1 450 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "badge",
+              "text": "\n    badge=\"Новинка\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "favorite",
+              "text": "\n    favorite={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "image",
+                "imageAlt",
+                "category",
+                "title",
+                "price",
+                "badge",
+                "favorite"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-compactcard--favorite": {
+          "id": "components-compactcard--favorite",
+          "name": "Favorite",
+          "snippet": "const Favorite = () => (\n  <CompactCard\n    image={new URL('./assets/chair.jpg', import.meta.url).href}\n    imageAlt=\"Кресло «Манго»\"\n    category=\"Кресла\"\n    title=\"Кресло «Манго»\"\n    price=\"1 450 $\"\n    badge=\"Новинка\"\n    favorite\n  />\n);",
+          "template": [
+            "const Favorite = () => (\n  <CompactCard",
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={new URL('./assets/chair.jpg', import.meta.url).href}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "imageAlt",
+              "text": "\n    imageAlt=\"Кресло «Манго»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "category",
+              "text": "\n    category=\"Кресла\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Кресло «Манго»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price=\"1 450 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "badge",
+              "text": "\n    badge=\"Новинка\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "favorite",
+              "text": "\n    favorite",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "image",
+                "imageAlt",
+                "category",
+                "title",
+                "price",
+                "badge",
+                "favorite"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-compactcard--without-badge": {
+          "id": "components-compactcard--without-badge",
+          "name": "Without Badge",
+          "snippet": "const WithoutBadge = () => (\n  <CompactCard\n    image={new URL('./assets/chair.jpg', import.meta.url).href}\n    imageAlt=\"Кресло «Манго»\"\n    category=\"Кресла\"\n    title=\"Кресло «Манго»\"\n    price=\"1 450 $\"\n    badge={null}\n    favorite={false}\n  />\n);",
+          "template": [
+            "const WithoutBadge = () => (\n  <CompactCard",
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={new URL('./assets/chair.jpg', import.meta.url).href}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "imageAlt",
+              "text": "\n    imageAlt=\"Кресло «Манго»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "category",
+              "text": "\n    category=\"Кресла\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Кресло «Манго»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price=\"1 450 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "badge",
+              "text": "\n    badge={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "favorite",
+              "text": "\n    favorite={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "image",
+                "imageAlt",
+                "category",
+                "title",
+                "price",
+                "badge",
+                "favorite"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-compactcard--long-title": {
+          "id": "components-compactcard--long-title",
+          "name": "Long Title",
+          "snippet": "const LongTitle = () => (\n  <CompactCard\n    image={new URL('./assets/chair.jpg', import.meta.url).href}\n    imageAlt=\"Кресло «Манго»\"\n    category=\"Кресла\"\n    title=\"Кресло «Манго» велюр\"\n    price=\"12 450 $\"\n    badge=\"Новинка\"\n    favorite={false}\n  />\n);",
+          "template": [
+            "const LongTitle = () => (\n  <CompactCard",
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={new URL('./assets/chair.jpg', import.meta.url).href}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "imageAlt",
+              "text": "\n    imageAlt=\"Кресло «Манго»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "category",
+              "text": "\n    category=\"Кресла\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Кресло «Манго» велюр\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price=\"12 450 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "badge",
+              "text": "\n    badge=\"Новинка\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "favorite",
+              "text": "\n    favorite={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "image",
+                "imageAlt",
+                "category",
+                "title",
+                "price",
+                "badge",
+                "favorite"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

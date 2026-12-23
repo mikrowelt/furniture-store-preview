@@ -1,0 +1,479 @@
+{
+  "components": {
+    "components-cartline": {
+      "id": "components-cartline",
+      "path": "./src/components/cart-line/CartLine.stories.tsx",
+      "name": "CartLine",
+      "description": "BEM block `.k-cart-line`; elements `__row`, `__info`, `__photo`, `__text`,\n`__title`, `__subtitle`, `__stepper`, `__price`, `__remove`,\n`__remove-icon`, `__divider`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CartLine",
+        "exportName": "CartLine",
+        "filePath": "src/components/cart-line/CartLine.tsx",
+        "props": {
+          "image": {
+            "name": "image",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Product photo (64×48rem thumbnail).",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartLineProps",
+              "fileName": "src/components/cart-line/CartLine.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartLineProps",
+                "fileName": "src/components/cart-line/CartLine.tsx"
+              }
+            ]
+          },
+          "imageAlt": {
+            "name": "imageAlt",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "CartLineProps",
+              "fileName": "src/components/cart-line/CartLine.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartLineProps",
+                "fileName": "src/components/cart-line/CartLine.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartLineProps",
+              "fileName": "src/components/cart-line/CartLine.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartLineProps",
+                "fileName": "src/components/cart-line/CartLine.tsx"
+              }
+            ]
+          },
+          "subtitle": {
+            "name": "subtitle",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Secondary line, e.g. `Кресла  ·  2 шт.`",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartLineProps",
+              "fileName": "src/components/cart-line/CartLine.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartLineProps",
+                "fileName": "src/components/cart-line/CartLine.tsx"
+              }
+            ]
+          },
+          "quantity": {
+            "name": "quantity",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartLineProps",
+              "fileName": "src/components/cart-line/CartLine.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartLineProps",
+                "fileName": "src/components/cart-line/CartLine.tsx"
+              }
+            ]
+          },
+          "price": {
+            "name": "price",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartLineProps",
+              "fileName": "src/components/cart-line/CartLine.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartLineProps",
+                "fileName": "src/components/cart-line/CartLine.tsx"
+              }
+            ]
+          },
+          "min": {
+            "name": "min",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "1"
+            },
+            "parent": {
+              "name": "CartLineProps",
+              "fileName": "src/components/cart-line/CartLine.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartLineProps",
+                "fileName": "src/components/cart-line/CartLine.tsx"
+              }
+            ]
+          },
+          "max": {
+            "name": "max",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "99"
+            },
+            "parent": {
+              "name": "CartLineProps",
+              "fileName": "src/components/cart-line/CartLine.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartLineProps",
+                "fileName": "src/components/cart-line/CartLine.tsx"
+              }
+            ]
+          },
+          "onQuantityChange": {
+            "name": "onQuantityChange",
+            "required": false,
+            "type": {
+              "name": "(quantity: number) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartLineProps",
+              "fileName": "src/components/cart-line/CartLine.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartLineProps",
+                "fileName": "src/components/cart-line/CartLine.tsx"
+              }
+            ]
+          },
+          "onRemove": {
+            "name": "onRemove",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CartLineProps",
+              "fileName": "src/components/cart-line/CartLine.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartLineProps",
+                "fileName": "src/components/cart-line/CartLine.tsx"
+              }
+            ]
+          },
+          "removeLabel": {
+            "name": "removeLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'Удалить товар'"
+            },
+            "parent": {
+              "name": "CartLineProps",
+              "fileName": "src/components/cart-line/CartLine.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartLineProps",
+                "fileName": "src/components/cart-line/CartLine.tsx"
+              }
+            ]
+          },
+          "showRemove": {
+            "name": "showRemove",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Show the trash action (default true, as in the Figma cart row).",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "CartLineProps",
+              "fileName": "src/components/cart-line/CartLine.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartLineProps",
+                "fileName": "src/components/cart-line/CartLine.tsx"
+              }
+            ]
+          },
+          "divider": {
+            "name": "divider",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Draw the hairline divider underneath the row (as in the cart list).",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "CartLineProps",
+              "fileName": "src/components/cart-line/CartLine.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CartLineProps",
+                "fileName": "src/components/cart-line/CartLine.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes"
+            ],
+            "count": 277
+          }
+        ]
+      },
+      "argTypes": {
+        "image": {
+          "name": "image",
+          "description": "Product photo (64×48rem thumbnail).",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "imageAlt": {
+          "name": "imageAlt",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "subtitle": {
+          "name": "subtitle",
+          "description": "Secondary line, e.g. `Кресла  ·  2 шт.`",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "quantity": {
+          "name": "quantity",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "price": {
+          "name": "price",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "min": {
+          "name": "min",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "1"
+            }
+          }
+        },
+        "max": {
+          "name": "max",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "99"
+            }
+          }
+        },
+        "onQuantityChange": {
+          "name": "onQuantityChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(quantity: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(quantity: number) => void"
+            }
+          }
+        },
+        "onRemove": {
+          "name": "onRemove",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "removeLabel": {
+          "name": "removeLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Удалить товар'"
+            }
+          }
+        },
+        "showRemove": {
+          "name": "showRemove",
+          "description": "Show the trash action (default true, as in the Figma cart row).",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "divider": {
+          "name": "divider",
+          "description": "Draw the hairline divider underneath the row (as in the cart list).",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

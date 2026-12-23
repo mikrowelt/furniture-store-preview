@@ -1,0 +1,239 @@
+{
+  "components": {
+    "components-phototile": {
+      "id": "components-phototile",
+      "path": "./src/components/photo-tile/PhotoTile.stories.tsx",
+      "name": "PhotoTile",
+      "description": "BEM block `.k-photo-tile`, element `__frame` (wraps `ImageFrame`).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PhotoTile",
+        "exportName": "PhotoTile",
+        "filePath": "src/components/photo-tile/PhotoTile.tsx",
+        "props": {
+          "src": {
+            "name": "src",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PhotoTileProps",
+              "fileName": "src/components/photo-tile/PhotoTile.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PhotoTileProps",
+                "fileName": "src/components/photo-tile/PhotoTile.tsx"
+              }
+            ]
+          },
+          "alt": {
+            "name": "alt",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PhotoTileProps",
+              "fileName": "src/components/photo-tile/PhotoTile.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PhotoTileProps",
+                "fileName": "src/components/photo-tile/PhotoTile.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Photo height in rem units (1rem === 1 design unit at the 1440×960 base).",
+            "defaultValue": {
+              "value": "816"
+            },
+            "parent": {
+              "name": "PhotoTileProps",
+              "fileName": "src/components/photo-tile/PhotoTile.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PhotoTileProps",
+                "fileName": "src/components/photo-tile/PhotoTile.tsx"
+              }
+            ]
+          },
+          "showClose": {
+            "name": "showClose",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "PhotoTileProps",
+              "fileName": "src/components/photo-tile/PhotoTile.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PhotoTileProps",
+                "fileName": "src/components/photo-tile/PhotoTile.tsx"
+              }
+            ]
+          },
+          "closeLabel": {
+            "name": "closeLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'Закрыть'"
+            },
+            "parent": {
+              "name": "PhotoTileProps",
+              "fileName": "src/components/photo-tile/PhotoTile.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PhotoTileProps",
+                "fileName": "src/components/photo-tile/PhotoTile.tsx"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PhotoTileProps",
+              "fileName": "src/components/photo-tile/PhotoTile.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PhotoTileProps",
+                "fileName": "src/components/photo-tile/PhotoTile.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes"
+            ],
+            "count": 278
+          }
+        ]
+      },
+      "argTypes": {
+        "src": {
+          "name": "src",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "alt": {
+          "name": "alt",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "Photo height in rem units (1rem === 1 design unit at the 1440×960 base).",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "816"
+            }
+          }
+        },
+        "showClose": {
+          "name": "showClose",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "closeLabel": {
+          "name": "closeLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Закрыть'"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

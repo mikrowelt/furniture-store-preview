@@ -1,0 +1,90 @@
+{
+  "components": {
+    "components-receiptline": {
+      "id": "components-receiptline",
+      "name": "ReceiptLine",
+      "path": "./src/components/receipt-line/ReceiptLine.stories.tsx",
+      "import": "import { ReceiptLine } from './ReceiptLine';",
+      "stories": {
+        "components-receiptline--set": {
+          "id": "components-receiptline--set",
+          "name": "Set",
+          "snippet": "const Set = () => (\n  <ReceiptLine\n    items={[\n      { id: 'sofa', image: sofa, alt: 'Диван' },\n      { id: 'chair', image: chair, alt: 'Кресло «Манго»' },\n      { id: 'table', image: table, alt: 'Журнальный столик' },\n      { id: 'lamp', image: lamp, alt: 'Торшер' },\n      { id: 'palm', image: palm, alt: 'Пальма в горшке' },\n    ]}\n  />\n);",
+          "template": [
+            "const Set = () => (\n  <ReceiptLine",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { id: 'sofa', image: sofa, alt: 'Диван' },\n      { id: 'chair', image: chair, alt: 'Кресло «Манго»' },\n      { id: 'table', image: table, alt: 'Журнальный столик' },\n      { id: 'lamp', image: lamp, alt: 'Торшер' },\n      { id: 'palm', image: palm, alt: 'Пальма в горшке' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `sofa`, `chair`, `table`, `lamp`, `palm` could not be resolved statically."
+        },
+        "components-receiptline--single": {
+          "id": "components-receiptline--single",
+          "name": "Single",
+          "snippet": "const Single = () => (\n  <ReceiptLine items={[{ id: 'chair', image: chair, alt: 'Кресло «Манго»' }]} />\n);",
+          "template": [
+            "const Single = () => (\n  <ReceiptLine",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": " items={[{ id: 'chair', image: chair, alt: 'Кресло «Манго»' }]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `chair` could not be resolved statically."
+        },
+        "components-receiptline--empty": {
+          "id": "components-receiptline--empty",
+          "name": "Empty",
+          "snippet": "const Empty = () => <ReceiptLine items={[]} />;",
+          "template": [
+            "const Empty = () => <ReceiptLine",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": " items={[]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

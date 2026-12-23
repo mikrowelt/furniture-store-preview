@@ -1,0 +1,300 @@
+{
+  "components": {
+    "components-cartline": {
+      "id": "components-cartline",
+      "name": "CartLine",
+      "path": "./src/components/cart-line/CartLine.stories.tsx",
+      "import": "import { CartLine } from './CartLine';\nimport mango from '../store-home/assets/photo-mango.png';\nimport floorLamp from '../store-home/assets/photo-floor-lamp.png';",
+      "stories": {
+        "components-cartline--default": {
+          "id": "components-cartline--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <CartLine\n    image={mango}\n    title=\"Кресло «Манго»\"\n    subtitle=\"Кресла  ·  2 шт.\"\n    quantity={2}\n    price=\"2 900 $\"\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <CartLine",
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={mango}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Кресло «Манго»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "subtitle",
+              "text": "\n    subtitle=\"Кресла  ·  2 шт.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "quantity",
+              "text": "\n    quantity={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price=\"2 900 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "image",
+                "title",
+                "subtitle",
+                "quantity",
+                "price"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-cartline--with-divider": {
+          "id": "components-cartline--with-divider",
+          "name": "With Divider",
+          "snippet": "const WithDivider = () => (\n  <CartLine\n    image={mango}\n    title=\"Кресло «Манго»\"\n    subtitle=\"Кресла  ·  2 шт.\"\n    quantity={2}\n    price=\"2 900 $\"\n    divider\n  />\n);",
+          "template": [
+            "const WithDivider = () => (\n  <CartLine",
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={mango}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Кресло «Манго»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "subtitle",
+              "text": "\n    subtitle=\"Кресла  ·  2 шт.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "quantity",
+              "text": "\n    quantity={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price=\"2 900 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "divider",
+              "text": "\n    divider",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "image",
+                "title",
+                "subtitle",
+                "quantity",
+                "price",
+                "divider"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-cartline--without-subtitle": {
+          "id": "components-cartline--without-subtitle",
+          "name": "Without Subtitle",
+          "snippet": "const WithoutSubtitle = () => (\n  <CartLine\n    image={mango}\n    title=\"Кресло «Манго»\"\n    subtitle={undefined}\n    quantity={1}\n    price=\"1 450 $\"\n  />\n);",
+          "template": [
+            "const WithoutSubtitle = () => (\n  <CartLine",
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={mango}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Кресло «Манго»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "subtitle",
+              "text": "\n    subtitle={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "quantity",
+              "text": "\n    quantity={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price=\"1 450 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "image",
+                "title",
+                "subtitle",
+                "quantity",
+                "price"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-cartline--second-item": {
+          "id": "components-cartline--second-item",
+          "name": "Second Item",
+          "snippet": "const SecondItem = () => (\n  <CartLine\n    image={floorLamp}\n    title=\"Торшер «Луна»\"\n    subtitle=\"Торшеры  ·  1 шт.\"\n    quantity={1}\n    price=\"740 $\"\n  />\n);",
+          "template": [
+            "const SecondItem = () => (\n  <CartLine",
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={floorLamp}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Торшер «Луна»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "subtitle",
+              "text": "\n    subtitle=\"Торшеры  ·  1 шт.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "quantity",
+              "text": "\n    quantity={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price=\"740 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "image",
+                "title",
+                "subtitle",
+                "quantity",
+                "price"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-cartline--without-remove": {
+          "id": "components-cartline--without-remove",
+          "name": "Without Remove",
+          "snippet": "const WithoutRemove = () => (\n  <CartLine\n    image={mango}\n    title=\"Кресло «Манго»\"\n    subtitle=\"Кресла  ·  2 шт.\"\n    quantity={2}\n    price=\"2 900 $\"\n    showRemove={false}\n  />\n);",
+          "template": [
+            "const WithoutRemove = () => (\n  <CartLine",
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={mango}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Кресло «Манго»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "subtitle",
+              "text": "\n    subtitle=\"Кресла  ·  2 шт.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "quantity",
+              "text": "\n    quantity={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price=\"2 900 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showRemove",
+              "text": "\n    showRemove={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "image",
+                "title",
+                "subtitle",
+                "quantity",
+                "price",
+                "showRemove"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-cartline--interactive": {
+          "id": "components-cartline--interactive",
+          "name": "Interactive",
+          "snippet": "const Interactive = () => <InteractiveCartLine />;",
+          "template": [
+            "const Interactive = () => <InteractiveCartLine />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

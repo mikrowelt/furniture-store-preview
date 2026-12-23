@@ -1,0 +1,351 @@
+{
+  "components": {
+    "components-dialogshell": {
+      "id": "components-dialogshell",
+      "path": "./src/components/dialog-shell/DialogShell.stories.tsx",
+      "name": "DialogShell",
+      "description": "Thin compatibility alias for the former standalone dialog surface. All\ndialog surfaces now render through the canonical `ServiceWindow`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "DialogShell",
+        "exportName": "DialogShell",
+        "filePath": "src/components/dialog-shell/DialogShell.tsx",
+        "props": {
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"wide\" | \"compact\"",
+              "value": [
+                {
+                  "value": "\"wide\""
+                },
+                {
+                  "value": "\"compact\""
+                }
+              ]
+            },
+            "description": "`wide` = 686rem (cart), `compact` = 558rem (checkout).",
+            "defaultValue": {
+              "value": "'wide'"
+            },
+            "parent": {
+              "name": "DialogShellProps",
+              "fileName": "src/components/dialog-shell/DialogShell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogShellProps",
+                "fileName": "src/components/dialog-shell/DialogShell.tsx"
+              }
+            ]
+          },
+          "eyebrow": {
+            "name": "eyebrow",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Small uppercase label above the title (payment method, category…).",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogShellProps",
+              "fileName": "src/components/dialog-shell/DialogShell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogShellProps",
+                "fileName": "src/components/dialog-shell/DialogShell.tsx"
+              }
+            ]
+          },
+          "eyebrowTone": {
+            "name": "eyebrowTone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\" | \"premium\" | \"rental\" | \"reward\" | \"neutral\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"premium\""
+                },
+                {
+                  "value": "\"rental\""
+                },
+                {
+                  "value": "\"reward\""
+                },
+                {
+                  "value": "\"neutral\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'primary'"
+            },
+            "parent": {
+              "name": "DialogShellProps",
+              "fileName": "src/components/dialog-shell/DialogShell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogShellProps",
+                "fileName": "src/components/dialog-shell/DialogShell.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogShellProps",
+              "fileName": "src/components/dialog-shell/DialogShell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogShellProps",
+                "fileName": "src/components/dialog-shell/DialogShell.tsx"
+              }
+            ]
+          },
+          "subtitle": {
+            "name": "subtitle",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogShellProps",
+              "fileName": "src/components/dialog-shell/DialogShell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogShellProps",
+                "fileName": "src/components/dialog-shell/DialogShell.tsx"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogShellProps",
+              "fileName": "src/components/dialog-shell/DialogShell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogShellProps",
+                "fileName": "src/components/dialog-shell/DialogShell.tsx"
+              }
+            ]
+          },
+          "closeLabel": {
+            "name": "closeLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'Закрыть'"
+            },
+            "parent": {
+              "name": "DialogShellProps",
+              "fileName": "src/components/dialog-shell/DialogShell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogShellProps",
+                "fileName": "src/components/dialog-shell/DialogShell.tsx"
+              }
+            ]
+          },
+          "showClose": {
+            "name": "showClose",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "DialogShellProps",
+              "fileName": "src/components/dialog-shell/DialogShell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogShellProps",
+                "fileName": "src/components/dialog-shell/DialogShell.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes"
+            ],
+            "count": 277
+          }
+        ]
+      },
+      "argTypes": {
+        "width": {
+          "name": "width",
+          "description": "`wide` = 686rem (cart), `compact` = 558rem (checkout).",
+          "type": {
+            "required": false,
+            "raw": "\"wide\" | \"compact\"",
+            "name": "enum",
+            "value": [
+              "wide",
+              "compact"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"wide\" | \"compact\""
+            },
+            "defaultValue": {
+              "summary": "'wide'"
+            }
+          }
+        },
+        "eyebrow": {
+          "name": "eyebrow",
+          "description": "Small uppercase label above the title (payment method, category…).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "eyebrowTone": {
+          "name": "eyebrowTone",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"primary\" | \"premium\" | \"rental\" | \"reward\" | \"neutral\"",
+            "name": "enum",
+            "value": [
+              "primary",
+              "premium",
+              "rental",
+              "reward",
+              "neutral"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\" | \"premium\" | \"rental\" | \"reward\" | \"neutral\""
+            },
+            "defaultValue": {
+              "summary": "'primary'"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "subtitle": {
+          "name": "subtitle",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "closeLabel": {
+          "name": "closeLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Закрыть'"
+            }
+          }
+        },
+        "showClose": {
+          "name": "showClose",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        }
+      }
+    }
+  }
+}

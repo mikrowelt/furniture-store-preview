@@ -1,0 +1,160 @@
+{
+  "components": {
+    "components-furniturelist": {
+      "id": "components-furniturelist",
+      "name": "FurnitureList",
+      "path": "./src/components/furniture-list/FurnitureList.stories.tsx",
+      "import": "import { EmptyState } from '../empty-state/EmptyState';\nimport { FurnitureList } from './FurnitureList';",
+      "stories": {
+        "components-furniturelist--inventory": {
+          "id": "components-furniturelist--inventory",
+          "name": "Inventory",
+          "snippet": "const Inventory = () => (\n  <FurnitureList\n    items={[\n      { title: 'Кресло «Манго»', subtitle: '1 из 1 в инвентаре', image: photos.mango },\n      { title: 'Диван «Санд»', subtitle: '1 из 1 в инвентаре', image: photos.sand },\n      { title: 'Лампа «Ультрафиолет»', subtitle: '1 из 1 в инвентаре', image: photos.uvLamp },\n      { title: 'Стрелиция', subtitle: '1 из 1 в инвентаре', image: photos.strelitzia },\n    ]}\n  />\n);",
+          "template": [
+            "const Inventory = () => (\n  <FurnitureList",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { title: 'Кресло «Манго»', subtitle: '1 из 1 в инвентаре', image: photos.mango },\n      { title: 'Диван «Санд»', subtitle: '1 из 1 в инвентаре', image: photos.sand },\n      { title: 'Лампа «Ультрафиолет»', subtitle: '1 из 1 в инвентаре', image: photos.uvLamp },\n      { title: 'Стрелиция', subtitle: '1 из 1 в инвентаре', image: photos.strelitzia },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "«В инвентаре»: four owned items.",
+          "warning": "Incomplete snippet: `photos` could not be resolved statically."
+        },
+        "components-furniturelist--rental": {
+          "id": "components-furniturelist--rental",
+          "name": "Rental",
+          "snippet": "const Rental = () => (\n  <FurnitureList\n    items={[\n      { title: 'Микрофон «Эфир»', subtitle: '1 из 1 в инвентаре', image: photos.microphone },\n      { title: 'Колонка «Бас»', subtitle: '2 из 2 в инвентаре', image: photos.speaker },\n      { title: 'Прожектор «Луч»', subtitle: '2 из 2 в инвентаре', image: photos.spotlight },\n      { title: 'Красная дорожка', subtitle: '1 из 1 в инвентаре', image: photos.redCarpet },\n      { title: 'Бархатный канат', subtitle: '2 из 2 в инвентаре', image: photos.velvetRope },\n      { title: 'Неон «Трио»', subtitle: '1 из 1 в инвентаре', image: photos.neonTrio },\n      { title: 'Пуф «Бит»', subtitle: '1 из 1 в инвентаре', image: photos.pouf },\n    ]}\n  />\n);",
+          "template": [
+            "const Rental = () => (\n  <FurnitureList",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { title: 'Микрофон «Эфир»', subtitle: '1 из 1 в инвентаре', image: photos.microphone },\n      { title: 'Колонка «Бас»', subtitle: '2 из 2 в инвентаре', image: photos.speaker },\n      { title: 'Прожектор «Луч»', subtitle: '2 из 2 в инвентаре', image: photos.spotlight },\n      { title: 'Красная дорожка', subtitle: '1 из 1 в инвентаре', image: photos.redCarpet },\n      { title: 'Бархатный канат', subtitle: '2 из 2 в инвентаре', image: photos.velvetRope },\n      { title: 'Неон «Трио»', subtitle: '1 из 1 в инвентаре', image: photos.neonTrio },\n      { title: 'Пуф «Бит»', subtitle: '1 из 1 в инвентаре', image: photos.pouf },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "«Прокат»: seven rented items under the event group.",
+          "warning": "Incomplete snippet: `photos` could not be resolved statically."
+        },
+        "components-furniturelist--empty": {
+          "id": "components-furniturelist--empty",
+          "name": "Empty",
+          "snippet": "const Empty = () => (\n  <FurnitureList\n    items={[]}\n    empty={<EmptyState\n      title=\"В инвентаре пусто\"\n      description=\"После покупки здесь появятся вещи для квартиры.\"\n      actionLabel=\"В каталог\"\n    />}\n  />\n);",
+          "template": [
+            "const Empty = () => (\n  <FurnitureList",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "empty",
+              "text": "\n    empty={<EmptyState\n      title=\"В инвентаре пусто\"\n      description=\"После покупки здесь появятся вещи для квартиры.\"\n      actionLabel=\"В каталог\"\n    />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "empty"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "«В инвентаре · Пусто»: the empty state slot replaces the rows."
+        },
+        "components-furniturelist--empty-history": {
+          "id": "components-furniturelist--empty-history",
+          "name": "Empty History",
+          "snippet": "const EmptyHistory = () => (\n  <FurnitureList\n    items={[]}\n    empty={<EmptyState\n      title=\"Покупок ещё нет\"\n      description=\"Здесь сохранятся состав, время и сумма каждого заказа.\"\n      actionLabel=\"К наборам\"\n    />}\n  />\n);",
+          "template": [
+            "const EmptyHistory = () => (\n  <FurnitureList",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "empty",
+              "text": "\n    empty={<EmptyState\n      title=\"Покупок ещё нет\"\n      description=\"Здесь сохранятся состав, время и сумма каждого заказа.\"\n      actionLabel=\"К наборам\"\n    />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "empty"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "«История · Пусто»: copy override for the history tab."
+        },
+        "components-furniturelist--with-children": {
+          "id": "components-furniturelist--with-children",
+          "name": "With Children",
+          "snippet": "const WithChildren = () => <FurnitureList items={undefined}>\n  <div style={{ color: '#9ba7b6', fontSize: '14rem' }}>Custom row slot</div>\n</FurnitureList>;",
+          "template": [
+            "const WithChildren = () => <FurnitureList",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": " items={undefined}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <div style={{ color: '#9ba7b6', fontSize: '14rem' }}>Custom row slot</div>\n</FurnitureList>;"
+          ],
+          "description": "Children take precedence over `items` for mixed row types (e.g. history)."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

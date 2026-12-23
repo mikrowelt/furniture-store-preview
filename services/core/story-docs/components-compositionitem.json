@@ -1,0 +1,233 @@
+{
+  "components": {
+    "components-compositionitem": {
+      "id": "components-compositionitem",
+      "name": "CompositionItem",
+      "path": "./src/components/composition-item/CompositionItem.stories.tsx",
+      "import": "import { CompositionItem } from './CompositionItem';\nimport sofaPhoto from './assets/sofa.jpg';",
+      "stories": {
+        "components-compositionitem--checked": {
+          "id": "components-compositionitem--checked",
+          "name": "Checked",
+          "snippet": "const Checked = () => <div style={{ width: '620rem' }}>\n  <CompositionItem\n    name=\"Диван «Санд»\"\n    price=\"3 200 $\"\n    imageSrc={sofaPhoto}\n    imageAlt=\"Диван «Санд»\"\n    checked\n  />\n</div>;",
+          "template": [
+            "const Checked = () => <div style={{ width: '620rem' }}>\n  <CompositionItem",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Диван «Санд»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price=\"3 200 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "imageSrc",
+              "text": "\n    imageSrc={sofaPhoto}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "imageAlt",
+              "text": "\n    imageAlt=\"Диван «Санд»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "checked",
+              "text": "\n    checked",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "price",
+                "imageSrc",
+                "imageAlt",
+                "checked"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "components-compositionitem--unchecked": {
+          "id": "components-compositionitem--unchecked",
+          "name": "Unchecked",
+          "snippet": "const Unchecked = () => <div style={{ width: '620rem' }}>\n  <CompositionItem\n    name=\"Диван «Санд»\"\n    price=\"3 200 $\"\n    imageSrc={sofaPhoto}\n    imageAlt=\"Диван «Санд»\"\n    checked={false}\n  />\n</div>;",
+          "template": [
+            "const Unchecked = () => <div style={{ width: '620rem' }}>\n  <CompositionItem",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Диван «Санд»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price=\"3 200 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "imageSrc",
+              "text": "\n    imageSrc={sofaPhoto}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "imageAlt",
+              "text": "\n    imageAlt=\"Диван «Санд»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "checked",
+              "text": "\n    checked={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "price",
+                "imageSrc",
+                "imageAlt",
+                "checked"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "components-compositionitem--without-price": {
+          "id": "components-compositionitem--without-price",
+          "name": "Without Price",
+          "snippet": "const WithoutPrice = () => <div style={{ width: '620rem' }}>\n  <CompositionItem\n    name=\"Диван «Санд»\"\n    price={undefined}\n    imageSrc={sofaPhoto}\n    imageAlt=\"Диван «Санд»\"\n    checked\n  />\n</div>;",
+          "template": [
+            "const WithoutPrice = () => <div style={{ width: '620rem' }}>\n  <CompositionItem",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Диван «Санд»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "imageSrc",
+              "text": "\n    imageSrc={sofaPhoto}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "imageAlt",
+              "text": "\n    imageAlt=\"Диван «Санд»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "checked",
+              "text": "\n    checked",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "price",
+                "imageSrc",
+                "imageAlt",
+                "checked"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "components-compositionitem--without-photo": {
+          "id": "components-compositionitem--without-photo",
+          "name": "Without Photo",
+          "snippet": "const WithoutPhoto = () => <div style={{ width: '620rem' }}>\n  <CompositionItem\n    name=\"Альбомы по искусству\"\n    price=\"140 $\"\n    imageSrc={undefined}\n    imageAlt=\"Диван «Санд»\"\n    checked\n  />\n</div>;",
+          "template": [
+            "const WithoutPhoto = () => <div style={{ width: '620rem' }}>\n  <CompositionItem",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Альбомы по искусству\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price=\"140 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "imageSrc",
+              "text": "\n    imageSrc={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "imageAlt",
+              "text": "\n    imageAlt=\"Диван «Санд»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "checked",
+              "text": "\n    checked",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "price",
+                "imageSrc",
+                "imageAlt",
+                "checked"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "components-compositionitem--list": {
+          "id": "components-compositionitem--list",
+          "name": "List",
+          "snippet": "const List = () => (\n  <div\n    style={{\n      display: 'flex',\n      flexDirection: 'column',\n      gap: '4rem',\n      width: '620rem',\n    }}\n  >\n    <CompositionItem\n      name=\"Диван «Санд»\"\n      price=\"3 200 $\"\n      imageSrc={sofaPhoto}\n      imageAlt=\"Диван «Санд»\"\n      checked\n    />\n    <CompositionItem\n      name=\"Кресло «Манго»\"\n      price=\"1 450 $\"\n      imageSrc={armchairPhoto}\n      imageAlt=\"Кресло «Манго»\"\n      checked\n    />\n    <CompositionItem\n      name=\"Столик «Ритм»\"\n      price=\"980 $\"\n      imageSrc={tablePhoto}\n      imageAlt=\"Столик «Ритм»\"\n      checked={false}\n    />\n  </div>\n);",
+          "template": [
+            "const List = () => (\n  <div\n    style={{\n      display: 'flex',\n      flexDirection: 'column',\n      gap: '4rem',\n      width: '620rem',\n    }}\n  >\n    <CompositionItem\n      name=\"Диван «Санд»\"\n      price=\"3 200 $\"\n      imageSrc={sofaPhoto}\n      imageAlt=\"Диван «Санд»\"\n      checked\n    />\n    <CompositionItem\n      name=\"Кресло «Манго»\"\n      price=\"1 450 $\"\n      imageSrc={armchairPhoto}\n      imageAlt=\"Кресло «Манго»\"\n      checked\n    />\n    <CompositionItem\n      name=\"Столик «Ритм»\"\n      price=\"980 $\"\n      imageSrc={tablePhoto}\n      imageAlt=\"Столик «Ритм»\"\n      checked={false}\n    />\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

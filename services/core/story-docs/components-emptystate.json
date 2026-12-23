@@ -1,0 +1,352 @@
+{
+  "components": {
+    "components-emptystate": {
+      "id": "components-emptystate",
+      "name": "EmptyState",
+      "path": "./src/components/empty-state/EmptyState.stories.tsx",
+      "import": "import { EmptyState } from './EmptyState';",
+      "stories": {
+        "components-emptystate--default": {
+          "id": "components-emptystate--default",
+          "name": "Default",
+          "snippet": "const Default = () => <EmptyState />;",
+          "template": [
+            "const Default = () => <EmptyState",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Kit/07 empty state with the default copy and the box glyph."
+        },
+        "components-emptystate--custom-copy": {
+          "id": "components-emptystate--custom-copy",
+          "name": "Custom Copy",
+          "snippet": "const CustomCopy = () => (\n  <EmptyState\n    title=\"В коллекции пока пусто\"\n    description=\"Добавь первый предмет, и он появится здесь.\"\n    actionLabel=\"Открыть каталог\"\n  />\n);",
+          "template": [
+            "const CustomCopy = () => (\n  <EmptyState",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"В коллекции пока пусто\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Добавь первый предмет, и он появится здесь.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actionLabel",
+              "text": "\n    actionLabel=\"Открыть каталог\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "description",
+                "actionLabel"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-emptystate--without-action": {
+          "id": "components-emptystate--without-action",
+          "name": "Without Action",
+          "snippet": "const WithoutAction = () => (\n  <EmptyState\n    title=\"Здесь будут любимые вещи\"\n    description=\"Нажми на сердце рядом с предметом или набором.\"\n    actionLabel=\"\"\n  />\n);",
+          "template": [
+            "const WithoutAction = () => (\n  <EmptyState",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Здесь будут любимые вещи\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Нажми на сердце рядом с предметом или набором.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actionLabel",
+              "text": "\n    actionLabel=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "description",
+                "actionLabel"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "No action button — pass an empty `actionLabel`."
+        },
+        "components-emptystate--title-only": {
+          "id": "components-emptystate--title-only",
+          "name": "Title Only",
+          "snippet": "const TitleOnly = () => (\n  <EmptyState\n    title=\"Ничего не найдено\"\n    description={null}\n    actionLabel=\"Сбросить фильтры\"\n  />\n);",
+          "template": [
+            "const TitleOnly = () => (\n  <EmptyState",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Ничего не найдено\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actionLabel",
+              "text": "\n    actionLabel=\"Сбросить фильтры\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "description",
+                "actionLabel"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "No description line."
+        },
+        "components-emptystate--custom-icon": {
+          "id": "components-emptystate--custom-icon",
+          "name": "Custom Icon",
+          "snippet": "const CustomIcon = () => (\n  <EmptyState\n    icon={<svg viewBox=\"0 0 36 36\" fill=\"none\" aria-hidden=\"true\">\n      <circle cx=\"18\" cy=\"18\" r=\"13\" stroke=\"currentColor\" strokeWidth=\"2.625\" />\n    </svg>}\n  />\n);",
+          "template": [
+            "const CustomIcon = () => (\n  <EmptyState",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon={<svg viewBox=\"0 0 36 36\" fill=\"none\" aria-hidden=\"true\">\n      <circle cx=\"18\" cy=\"18\" r=\"13\" stroke=\"currentColor\" strokeWidth=\"2.625\" />\n    </svg>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Custom glyph instead of the default box icon."
+        },
+        "components-emptystate--inventory-empty": {
+          "id": "components-emptystate--inventory-empty",
+          "name": "Inventory Empty",
+          "snippet": "const InventoryEmpty = () => <EmptyState variant=\"inventory\" />;",
+          "template": [
+            "const InventoryEmpty = () => <EmptyState",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"inventory\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Kit/08 «В инвентаре · Пусто»."
+        },
+        "components-emptystate--rental-empty": {
+          "id": "components-emptystate--rental-empty",
+          "name": "Rental Empty",
+          "snippet": "const RentalEmpty = () => <EmptyState variant=\"rental\" />;",
+          "template": [
+            "const RentalEmpty = () => <EmptyState",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"rental\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Kit/08 «Прокат · Пусто»."
+        },
+        "components-emptystate--history-empty": {
+          "id": "components-emptystate--history-empty",
+          "name": "History Empty",
+          "snippet": "const HistoryEmpty = () => <EmptyState variant=\"history\" />;",
+          "template": [
+            "const HistoryEmpty = () => <EmptyState",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"history\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Kit/08 «История · Пусто»."
+        },
+        "components-emptystate--installed-empty": {
+          "id": "components-emptystate--installed-empty",
+          "name": "Installed Empty",
+          "snippet": "const InstalledEmpty = () => <EmptyState variant=\"installed\" />;",
+          "template": [
+            "const InstalledEmpty = () => <EmptyState",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"installed\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Kit/08 «Установлено · Пусто»."
+        },
+        "components-emptystate--inline": {
+          "id": "components-emptystate--inline",
+          "name": "Inline",
+          "snippet": "const Inline = () => <EmptyState variant=\"inline\" />;",
+          "template": [
+            "const Inline = () => <EmptyState",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"inline\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Compact inline variant — cart empty state (Kit/12)."
+        },
+        "components-emptystate--inline-custom-copy": {
+          "id": "components-emptystate--inline-custom-copy",
+          "name": "Inline Custom Copy",
+          "snippet": "const InlineCustomCopy = () => (\n  <EmptyState\n    variant=\"inline\"\n    title=\"В избранном пусто\"\n    description=\"Добавляйте предметы, чтобы вернуться к ним позже.\"\n    actionLabel=\"Открыть каталог\"\n  />\n);",
+          "template": [
+            "const InlineCustomCopy = () => (\n  <EmptyState",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"inline\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"В избранном пусто\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Добавляйте предметы, чтобы вернуться к ним позже.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actionLabel",
+              "text": "\n    actionLabel=\"Открыть каталог\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "title",
+                "description",
+                "actionLabel"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

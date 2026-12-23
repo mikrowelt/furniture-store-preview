@@ -1,0 +1,337 @@
+{
+  "components": {
+    "components-compactcard": {
+      "id": "components-compactcard",
+      "path": "./src/components/compact-card/CompactCard.stories.tsx",
+      "name": "CompactCard",
+      "description": "BEM block: `.k-compact-card` (Kit 18 · 175rem compact product card).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CompactCard",
+        "exportName": "CompactCard",
+        "filePath": "src/components/compact-card/CompactCard.tsx",
+        "props": {
+          "image": {
+            "name": "image",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Product photo URL.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CompactCardProps",
+              "fileName": "src/components/compact-card/CompactCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CompactCardProps",
+                "fileName": "src/components/compact-card/CompactCard.tsx"
+              }
+            ]
+          },
+          "imageAlt": {
+            "name": "imageAlt",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "CompactCardProps",
+              "fileName": "src/components/compact-card/CompactCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CompactCardProps",
+                "fileName": "src/components/compact-card/CompactCard.tsx"
+              }
+            ]
+          },
+          "badge": {
+            "name": "badge",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Corner badge text (e.g. «Новинка»). Pass `null` to hide.",
+            "defaultValue": {
+              "value": "'Новинка'"
+            },
+            "parent": {
+              "name": "CompactCardProps",
+              "fileName": "src/components/compact-card/CompactCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CompactCardProps",
+                "fileName": "src/components/compact-card/CompactCard.tsx"
+              }
+            ]
+          },
+          "category": {
+            "name": "category",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Category / subtitle line.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CompactCardProps",
+              "fileName": "src/components/compact-card/CompactCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CompactCardProps",
+                "fileName": "src/components/compact-card/CompactCard.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Product name.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CompactCardProps",
+              "fileName": "src/components/compact-card/CompactCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CompactCardProps",
+                "fileName": "src/components/compact-card/CompactCard.tsx"
+              }
+            ]
+          },
+          "price": {
+            "name": "price",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Formatted price.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CompactCardProps",
+              "fileName": "src/components/compact-card/CompactCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CompactCardProps",
+                "fileName": "src/components/compact-card/CompactCard.tsx"
+              }
+            ]
+          },
+          "favorite": {
+            "name": "favorite",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Controlled favourite state.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "CompactCardProps",
+              "fileName": "src/components/compact-card/CompactCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CompactCardProps",
+                "fileName": "src/components/compact-card/CompactCard.tsx"
+              }
+            ]
+          },
+          "onFavoriteToggle": {
+            "name": "onFavoriteToggle",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CompactCardProps",
+              "fileName": "src/components/compact-card/CompactCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CompactCardProps",
+                "fileName": "src/components/compact-card/CompactCard.tsx"
+              }
+            ]
+          },
+          "onAddToCart": {
+            "name": "onAddToCart",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CompactCardProps",
+              "fileName": "src/components/compact-card/CompactCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CompactCardProps",
+                "fileName": "src/components/compact-card/CompactCard.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes"
+            ],
+            "count": 277
+          }
+        ]
+      },
+      "argTypes": {
+        "image": {
+          "name": "image",
+          "description": "Product photo URL.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "imageAlt": {
+          "name": "imageAlt",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "badge": {
+          "name": "badge",
+          "description": "Corner badge text (e.g. «Новинка»). Pass `null` to hide.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            },
+            "defaultValue": {
+              "summary": "'Новинка'"
+            }
+          }
+        },
+        "category": {
+          "name": "category",
+          "description": "Category / subtitle line.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "Product name.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "price": {
+          "name": "price",
+          "description": "Formatted price.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "favorite": {
+          "name": "favorite",
+          "description": "Controlled favourite state.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onFavoriteToggle": {
+          "name": "onFavoriteToggle",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onAddToCart": {
+          "name": "onAddToCart",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

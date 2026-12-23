@@ -1,0 +1,105 @@
+{
+  "components": {
+    "components-appheader": {
+      "id": "components-appheader",
+      "name": "AppHeader",
+      "path": "./src/components/app-header/AppHeader.stories.tsx",
+      "import": "import { AppHeader } from './AppHeader';",
+      "stories": {
+        "components-appheader--default": {
+          "id": "components-appheader--default",
+          "name": "Default",
+          "snippet": "const Default = () => <AppHeader />;",
+          "template": [
+            "const Default = () => <AppHeader",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-appheader--search-query": {
+          "id": "components-appheader--search-query",
+          "name": "Search Query",
+          "snippet": "const SearchQuery = () => <AppHeader defaultSearch=\"Диван\" />;",
+          "template": [
+            "const SearchQuery = () => <AppHeader",
+            {
+              "kind": "attr",
+              "arg": "defaultSearch",
+              "text": " defaultSearch=\"Диван\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "defaultSearch"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-appheader--without-balance": {
+          "id": "components-appheader--without-balance",
+          "name": "Without Balance",
+          "snippet": "const WithoutBalance = () => <AppHeader balance=\"\" />;",
+          "template": [
+            "const WithoutBalance = () => <AppHeader",
+            {
+              "kind": "attr",
+              "arg": "balance",
+              "text": " balance=\"\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "balance"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-appheader--long-role": {
+          "id": "components-appheader--long-role",
+          "name": "Long Role",
+          "snippet": "const LongRole = () => <AppHeader roleLabel=\"Роль · Администратор\" />;",
+          "template": [
+            "const LongRole = () => <AppHeader",
+            {
+              "kind": "attr",
+              "arg": "roleLabel",
+              "text": " roleLabel=\"Роль · Администратор\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "roleLabel"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

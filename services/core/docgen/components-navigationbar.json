@@ -1,0 +1,218 @@
+{
+  "components": {
+    "components-navigationbar": {
+      "id": "components-navigationbar",
+      "path": "./src/components/navigation-bar/NavigationBar.stories.tsx",
+      "name": "NavigationBar",
+      "description": "BEM block `.k-navigation-bar` — Kit/03 side rail: sections, nav items, pinned footer links.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "NavigationBar",
+        "exportName": "NavigationBar",
+        "filePath": "src/components/navigation-bar/NavigationBar.tsx",
+        "props": {
+          "sections": {
+            "name": "sections",
+            "required": true,
+            "type": {
+              "name": "NavigationSection[]",
+              "element": {
+                "name": "NavigationSection"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NavigationBarProps",
+              "fileName": "src/components/navigation-bar/NavigationBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavigationBarProps",
+                "fileName": "src/components/navigation-bar/NavigationBar.tsx"
+              }
+            ]
+          },
+          "footerItems": {
+            "name": "footerItems",
+            "required": false,
+            "type": {
+              "name": "NavigationItem[]",
+              "element": {
+                "name": "NavigationItem"
+              }
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "NavigationBarProps",
+              "fileName": "src/components/navigation-bar/NavigationBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavigationBarProps",
+                "fileName": "src/components/navigation-bar/NavigationBar.tsx"
+              }
+            ]
+          },
+          "activeId": {
+            "name": "activeId",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NavigationBarProps",
+              "fileName": "src/components/navigation-bar/NavigationBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavigationBarProps",
+                "fileName": "src/components/navigation-bar/NavigationBar.tsx"
+              }
+            ]
+          },
+          "onSelect": {
+            "name": "onSelect",
+            "required": false,
+            "type": {
+              "name": "(id: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NavigationBarProps",
+              "fileName": "src/components/navigation-bar/NavigationBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavigationBarProps",
+                "fileName": "src/components/navigation-bar/NavigationBar.tsx"
+              }
+            ]
+          },
+          "ariaLabel": {
+            "name": "ariaLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'Навигация'"
+            },
+            "parent": {
+              "name": "NavigationBarProps",
+              "fileName": "src/components/navigation-bar/NavigationBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavigationBarProps",
+                "fileName": "src/components/navigation-bar/NavigationBar.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes"
+            ],
+            "count": 277
+          }
+        ]
+      },
+      "argTypes": {
+        "sections": {
+          "name": "sections",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "NavigationSection[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "NavigationSection"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "NavigationSection[]"
+            }
+          }
+        },
+        "footerItems": {
+          "name": "footerItems",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "NavigationItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "NavigationItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "NavigationItem[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "activeId": {
+          "name": "activeId",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onSelect": {
+          "name": "onSelect",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(id: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(id: string) => void"
+            }
+          }
+        },
+        "ariaLabel": {
+          "name": "ariaLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Навигация'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

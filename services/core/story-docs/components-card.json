@@ -1,0 +1,761 @@
+{
+  "components": {
+    "components-card": {
+      "id": "components-card",
+      "name": "Card",
+      "path": "./src/components/card/Card.stories.tsx",
+      "import": "import { Card } from './Card';",
+      "stories": {
+        "components-card--product": {
+          "id": "components-card--product",
+          "name": "Product",
+          "snippet": "const Product = () => (\n  <Card\n    image={new URL('./assets/chair-mango.png', import.meta.url).href}\n    imageAlt=\"Кресло «Манго»\"\n    meta=\"Кресла\"\n    title=\"Кресло «Манго»\"\n    price=\"1 450 $\"\n    badge={{ label: 'Новинка', tone: 'new' }}\n    actionIcon=\"cart\"\n  />\n);",
+          "template": [
+            "const Product = () => (\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={new URL('./assets/chair-mango.png', import.meta.url).href}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "imageAlt",
+              "text": "\n    imageAlt=\"Кресло «Манго»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"Кресла\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Кресло «Манго»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price=\"1 450 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "badge",
+              "text": "\n    badge={{ label: 'Новинка', tone: 'new' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actionIcon",
+              "text": "\n    actionIcon=\"cart\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "image",
+                "imageAlt",
+                "meta",
+                "title",
+                "price",
+                "badge",
+                "actionIcon"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-card--sale": {
+          "id": "components-card--sale",
+          "name": "Sale",
+          "snippet": "const Sale = () => (\n  <Card\n    image={new URL('./assets/chair-mango.png', import.meta.url).href}\n    imageAlt=\"Кресло «Манго»\"\n    meta=\"Кресла\"\n    title=\"Кресло «Манго»\"\n    price=\"1 450 $\"\n    badge={{ label: '−10%', tone: 'sale' }}\n    actionIcon=\"cart\"\n  />\n);",
+          "template": [
+            "const Sale = () => (\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={new URL('./assets/chair-mango.png', import.meta.url).href}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "imageAlt",
+              "text": "\n    imageAlt=\"Кресло «Манго»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"Кресла\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Кресло «Манго»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price=\"1 450 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "badge",
+              "text": "\n    badge={{ label: '−10%', tone: 'sale' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actionIcon",
+              "text": "\n    actionIcon=\"cart\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "image",
+                "imageAlt",
+                "meta",
+                "title",
+                "price",
+                "badge",
+                "actionIcon"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-card--set": {
+          "id": "components-card--set",
+          "name": "Set",
+          "snippet": "const Set = () => (\n  <Card\n    image={new URL('./assets/warm-modern.png', import.meta.url).href}\n    imageAlt=\"Тёплый модерн\"\n    meta=\"Гостиная · 10 предм.\"\n    title=\"Тёплый модерн\"\n    price=\"7 749 $\"\n    badge={{ label: '−10%', tone: 'sale' }}\n    actionIcon={undefined}\n    variant=\"set\"\n  />\n);",
+          "template": [
+            "const Set = () => (\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={new URL('./assets/warm-modern.png', import.meta.url).href}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "imageAlt",
+              "text": "\n    imageAlt=\"Тёплый модерн\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"Гостиная · 10 предм.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Тёплый модерн\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price=\"7 749 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "badge",
+              "text": "\n    badge={{ label: '−10%', tone: 'sale' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actionIcon",
+              "text": "\n    actionIcon={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"set\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "image",
+                "imageAlt",
+                "meta",
+                "title",
+                "price",
+                "badge",
+                "actionIcon",
+                "variant"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-card--org": {
+          "id": "components-card--org",
+          "name": "Org",
+          "snippet": "const Org = () => (\n  <Card\n    image={new URL('./assets/table-sessiya.png', import.meta.url).href}\n    imageAlt=\"Стол «Сессия»\"\n    meta=\"Приёмная\"\n    title=\"Стол «Сессия»\"\n    price=\"Служебный предмет\"\n    badge={undefined}\n    actionIcon=\"chevron\"\n    variant=\"org\"\n    likeable={false}\n    priceTone=\"primary\"\n  />\n);",
+          "template": [
+            "const Org = () => (\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={new URL('./assets/table-sessiya.png', import.meta.url).href}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "imageAlt",
+              "text": "\n    imageAlt=\"Стол «Сессия»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"Приёмная\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Стол «Сессия»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price=\"Служебный предмет\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "badge",
+              "text": "\n    badge={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actionIcon",
+              "text": "\n    actionIcon=\"chevron\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"org\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "likeable",
+              "text": "\n    likeable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "priceTone",
+              "text": "\n    priceTone=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "image",
+                "imageAlt",
+                "meta",
+                "title",
+                "price",
+                "badge",
+                "actionIcon",
+                "variant",
+                "likeable",
+                "priceTone"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-card--premium": {
+          "id": "components-card--premium",
+          "name": "Premium",
+          "snippet": "const Premium = () => (\n  <Card\n    image={new URL('./assets/lamp-ultraviolet.png', import.meta.url).href}\n    imageAlt=\"Лампа «Ультрафиолет»\"\n    meta=\"Настольные лампы\"\n    title=\"Лампа «Ультрафиолет»\"\n    price=\"240 ₽\"\n    badge={{ label: 'Премиум', tone: 'premium', icon: 'pro' }}\n    actionIcon=\"diagonal\"\n    priceTone=\"premium\"\n  />\n);",
+          "template": [
+            "const Premium = () => (\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={new URL('./assets/lamp-ultraviolet.png', import.meta.url).href}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "imageAlt",
+              "text": "\n    imageAlt=\"Лампа «Ультрафиолет»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"Настольные лампы\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Лампа «Ультрафиолет»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price=\"240 ₽\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "badge",
+              "text": "\n    badge={{ label: 'Премиум', tone: 'premium', icon: 'pro' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actionIcon",
+              "text": "\n    actionIcon=\"diagonal\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "priceTone",
+              "text": "\n    priceTone=\"premium\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "image",
+                "imageAlt",
+                "meta",
+                "title",
+                "price",
+                "badge",
+                "actionIcon",
+                "priceTone"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-card--reward": {
+          "id": "components-card--reward",
+          "name": "Reward",
+          "snippet": "const Reward = () => (\n  <Card\n    image={new URL('./assets/cup-university.png', import.meta.url).href}\n    imageAlt=\"Кубок университета\"\n    meta=\"Трофеи\"\n    title=\"Кубок университета\"\n    price=\"Как получить\"\n    badge={{ label: 'Награда', tone: 'reward', icon: 'lock' }}\n    actionIcon=\"chevron\"\n    priceTone=\"reward\"\n  />\n);",
+          "template": [
+            "const Reward = () => (\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={new URL('./assets/cup-university.png', import.meta.url).href}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "imageAlt",
+              "text": "\n    imageAlt=\"Кубок университета\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"Трофеи\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Кубок университета\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price=\"Как получить\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "badge",
+              "text": "\n    badge={{ label: 'Награда', tone: 'reward', icon: 'lock' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actionIcon",
+              "text": "\n    actionIcon=\"chevron\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "priceTone",
+              "text": "\n    priceTone=\"reward\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "image",
+                "imageAlt",
+                "meta",
+                "title",
+                "price",
+                "badge",
+                "actionIcon",
+                "priceTone"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-card--liked": {
+          "id": "components-card--liked",
+          "name": "Liked",
+          "snippet": "const Liked = () => (\n  <Card\n    image={new URL('./assets/sofa-sand.png', import.meta.url).href}\n    imageAlt=\"Диван «Санд»\"\n    meta=\"Диваны\"\n    title=\"Диван «Санд»\"\n    price=\"3 200 $\"\n    badge={undefined}\n    actionIcon=\"cart\"\n    liked\n  />\n);",
+          "template": [
+            "const Liked = () => (\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={new URL('./assets/sofa-sand.png', import.meta.url).href}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "imageAlt",
+              "text": "\n    imageAlt=\"Диван «Санд»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"Диваны\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Диван «Санд»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price=\"3 200 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "badge",
+              "text": "\n    badge={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actionIcon",
+              "text": "\n    actionIcon=\"cart\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "liked",
+              "text": "\n    liked",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "image",
+                "imageAlt",
+                "meta",
+                "title",
+                "price",
+                "badge",
+                "actionIcon",
+                "liked"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-card--rental-set": {
+          "id": "components-card--rental-set",
+          "name": "Rental Set",
+          "snippet": "const RentalSet = () => (\n  <Card\n    image={new URL('./assets/open-mic.png', import.meta.url).href}\n    imageAlt=\"Открытый микрофон\"\n    meta=\"Студия и медиа · 10 предм.\"\n    title=\"Открытый микрофон\"\n    price=\"1 250 $ / сутки\"\n    badge={{ label: 'Аренда', tone: 'rental', icon: 'clock' }}\n    actionIcon={undefined}\n    variant=\"set\"\n    priceTone=\"rental\"\n  />\n);",
+          "template": [
+            "const RentalSet = () => (\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={new URL('./assets/open-mic.png', import.meta.url).href}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "imageAlt",
+              "text": "\n    imageAlt=\"Открытый микрофон\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"Студия и медиа · 10 предм.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Открытый микрофон\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price=\"1 250 $ / сутки\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "badge",
+              "text": "\n    badge={{ label: 'Аренда', tone: 'rental', icon: 'clock' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actionIcon",
+              "text": "\n    actionIcon={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"set\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "priceTone",
+              "text": "\n    priceTone=\"rental\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "image",
+                "imageAlt",
+                "meta",
+                "title",
+                "price",
+                "badge",
+                "actionIcon",
+                "variant",
+                "priceTone"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-card--no-badge": {
+          "id": "components-card--no-badge",
+          "name": "No Badge",
+          "snippet": "const NoBadge = () => (\n  <Card\n    image={new URL('./assets/chair-mango.png', import.meta.url).href}\n    imageAlt=\"Кресло «Манго»\"\n    meta=\"Кресла\"\n    title=\"Кресло «Манго»\"\n    price=\"1 450 $\"\n    badge={undefined}\n    actionIcon=\"cart\"\n  />\n);",
+          "template": [
+            "const NoBadge = () => (\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={new URL('./assets/chair-mango.png', import.meta.url).href}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "imageAlt",
+              "text": "\n    imageAlt=\"Кресло «Манго»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"Кресла\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Кресло «Манго»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price=\"1 450 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "badge",
+              "text": "\n    badge={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actionIcon",
+              "text": "\n    actionIcon=\"cart\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "image",
+                "imageAlt",
+                "meta",
+                "title",
+                "price",
+                "badge",
+                "actionIcon"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-card--disabled-action": {
+          "id": "components-card--disabled-action",
+          "name": "Disabled Action",
+          "snippet": "const DisabledAction = () => (\n  <Card\n    image={new URL('./assets/chair-mango.png', import.meta.url).href}\n    imageAlt=\"Кресло «Манго»\"\n    meta=\"Кресла\"\n    title=\"Кресло «Манго»\"\n    price=\"1 450 $\"\n    badge={{ label: 'Новинка', tone: 'new' }}\n    actionIcon=\"cart\"\n    actionDisabled\n  />\n);",
+          "template": [
+            "const DisabledAction = () => (\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={new URL('./assets/chair-mango.png', import.meta.url).href}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "imageAlt",
+              "text": "\n    imageAlt=\"Кресло «Манго»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"Кресла\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Кресло «Манго»\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price=\"1 450 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "badge",
+              "text": "\n    badge={{ label: 'Новинка', tone: 'new' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actionIcon",
+              "text": "\n    actionIcon=\"cart\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actionDisabled",
+              "text": "\n    actionDisabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "image",
+                "imageAlt",
+                "meta",
+                "title",
+                "price",
+                "badge",
+                "actionIcon",
+                "actionDisabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-card--gallery": {
+          "id": "components-card--gallery",
+          "name": "Gallery",
+          "snippet": "const Gallery = () => (\n  <div style={{ display: 'flex', gap: '18rem', alignItems: 'center' }}>\n    <Card\n      image={imgChair}\n      imageAlt=\"Кресло «Манго»\"\n      badge={{ label: 'Новинка', tone: 'new' }}\n      meta=\"Кресла\"\n      title=\"Кресло «Манго»\"\n      price=\"1 450 $\"\n      actionIcon=\"cart\"\n    />\n    <Card\n      variant=\"set\"\n      image={imgSet}\n      imageAlt=\"Тёплый модерн\"\n      badge={{ label: '−10%', tone: 'sale' }}\n      meta=\"Гостиная · 10 предм.\"\n      title=\"Тёплый модерн\"\n      price=\"7 749 $\"\n    />\n    <Card\n      variant=\"org\"\n      image={imgTable}\n      imageAlt=\"Стол «Сессия»\"\n      likeable={false}\n      meta=\"Приёмная\"\n      title=\"Стол «Сессия»\"\n      price=\"Служебный предмет\"\n      priceTone=\"primary\"\n      actionIcon=\"chevron\"\n    />\n  </div>\n);",
+          "template": [
+            "const Gallery = () => (\n  <div style={{ display: 'flex', gap: '18rem', alignItems: 'center' }}>\n    <Card\n      image={imgChair}\n      imageAlt=\"Кресло «Манго»\"\n      badge={{ label: 'Новинка', tone: 'new' }}\n      meta=\"Кресла\"\n      title=\"Кресло «Манго»\"\n      price=\"1 450 $\"\n      actionIcon=\"cart\"\n    />\n    <Card\n      variant=\"set\"\n      image={imgSet}\n      imageAlt=\"Тёплый модерн\"\n      badge={{ label: '−10%', tone: 'sale' }}\n      meta=\"Гостиная · 10 предм.\"\n      title=\"Тёплый модерн\"\n      price=\"7 749 $\"\n    />\n    <Card\n      variant=\"org\"\n      image={imgTable}\n      imageAlt=\"Стол «Сессия»\"\n      likeable={false}\n      meta=\"Приёмная\"\n      title=\"Стол «Сессия»\"\n      price=\"Служебный предмет\"\n      priceTone=\"primary\"\n      actionIcon=\"chevron\"\n    />\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

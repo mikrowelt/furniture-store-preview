@@ -1,0 +1,232 @@
+{
+  "components": {
+    "components-roleaccess": {
+      "id": "components-roleaccess",
+      "name": "RoleAccess",
+      "path": "./src/components/role-access/RoleAccess.stories.tsx",
+      "import": "import { RoleAccess } from './RoleAccess';",
+      "stories": {
+        "components-roleaccess--default": {
+          "id": "components-roleaccess--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <RoleAccess\n    eyebrow=\"KULT HOME · ДЕМОРОЛЬ\"\n    title=\"Проверить доступ по роли\"\n    description=\"Это переключатель для макета. В игре роль и право расстановки задаёт сервер. Просмотр открывает служебный каталог. Расстановка дополнительно даёт право менять план своей площадки.\"\n    roles={[\n      { id: 'medics', title: 'Медики', subtitle: 'Больница' },\n      { id: 'police', title: 'Полиция', subtitle: 'Полицейский участок' },\n      { id: 'studio', title: 'Киностудия', subtitle: 'Павильон киностудии' },\n    ]}\n    footerLabel=\"Обычный игрок\"\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <RoleAccess",
+            {
+              "kind": "attr",
+              "arg": "eyebrow",
+              "text": "\n    eyebrow=\"KULT HOME · ДЕМОРОЛЬ\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Проверить доступ по роли\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Это переключатель для макета. В игре роль и право расстановки задаёт сервер. Просмотр открывает служебный каталог. Расстановка дополнительно даёт право менять план своей площадки.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "roles",
+              "text": "\n    roles={[\n      { id: 'medics', title: 'Медики', subtitle: 'Больница' },\n      { id: 'police', title: 'Полиция', subtitle: 'Полицейский участок' },\n      { id: 'studio', title: 'Киностудия', subtitle: 'Павильон киностудии' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footerLabel",
+              "text": "\n    footerLabel=\"Обычный игрок\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "eyebrow",
+                "title",
+                "description",
+                "roles",
+                "footerLabel"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-roleaccess--disabled": {
+          "id": "components-roleaccess--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <RoleAccess\n    eyebrow=\"KULT HOME · ДЕМОРОЛЬ\"\n    title=\"Проверить доступ по роли\"\n    description=\"Это переключатель для макета. В игре роль и право расстановки задаёт сервер. Просмотр открывает служебный каталог. Расстановка дополнительно даёт право менять план своей площадки.\"\n    roles={[\n      {\n        id: 'medics',\n        title: 'Медики',\n        subtitle: 'Больница',\n        actions: [\n          { label: 'Просмотр', disabled: true },\n          { label: 'Расстановка', disabled: true },\n        ],\n      },\n      {\n        id: 'police',\n        title: 'Полиция',\n        subtitle: 'Полицейский участок',\n        actions: [{ label: 'Просмотр' }, { label: 'Расстановка', disabled: true }],\n      },\n      { id: 'studio', title: 'Киностудия', subtitle: 'Павильон киностудии' },\n    ]}\n    footerLabel=\"Обычный игрок\"\n    footerDisabled\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <RoleAccess",
+            {
+              "kind": "attr",
+              "arg": "eyebrow",
+              "text": "\n    eyebrow=\"KULT HOME · ДЕМОРОЛЬ\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Проверить доступ по роли\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Это переключатель для макета. В игре роль и право расстановки задаёт сервер. Просмотр открывает служебный каталог. Расстановка дополнительно даёт право менять план своей площадки.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "roles",
+              "text": "\n    roles={[\n      {\n        id: 'medics',\n        title: 'Медики',\n        subtitle: 'Больница',\n        actions: [\n          { label: 'Просмотр', disabled: true },\n          { label: 'Расстановка', disabled: true },\n        ],\n      },\n      {\n        id: 'police',\n        title: 'Полиция',\n        subtitle: 'Полицейский участок',\n        actions: [{ label: 'Просмотр' }, { label: 'Расстановка', disabled: true }],\n      },\n      { id: 'studio', title: 'Киностудия', subtitle: 'Павильон киностудии' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footerLabel",
+              "text": "\n    footerLabel=\"Обычный игрок\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footerDisabled",
+              "text": "\n    footerDisabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "eyebrow",
+                "title",
+                "description",
+                "roles",
+                "footerLabel",
+                "footerDisabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-roleaccess--without-footer": {
+          "id": "components-roleaccess--without-footer",
+          "name": "Without Footer",
+          "snippet": "const WithoutFooter = () => (\n  <RoleAccess\n    eyebrow=\"KULT HOME · ДЕМОРОЛЬ\"\n    title=\"Проверить доступ по роли\"\n    description=\"Это переключатель для макета. В игре роль и право расстановки задаёт сервер. Просмотр открывает служебный каталог. Расстановка дополнительно даёт право менять план своей площадки.\"\n    roles={[\n      { id: 'medics', title: 'Медики', subtitle: 'Больница' },\n      { id: 'police', title: 'Полиция', subtitle: 'Полицейский участок' },\n      { id: 'studio', title: 'Киностудия', subtitle: 'Павильон киностудии' },\n    ]}\n    footerLabel={undefined}\n  />\n);",
+          "template": [
+            "const WithoutFooter = () => (\n  <RoleAccess",
+            {
+              "kind": "attr",
+              "arg": "eyebrow",
+              "text": "\n    eyebrow=\"KULT HOME · ДЕМОРОЛЬ\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Проверить доступ по роли\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Это переключатель для макета. В игре роль и право расстановки задаёт сервер. Просмотр открывает служебный каталог. Расстановка дополнительно даёт право менять план своей площадки.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "roles",
+              "text": "\n    roles={[\n      { id: 'medics', title: 'Медики', subtitle: 'Больница' },\n      { id: 'police', title: 'Полиция', subtitle: 'Полицейский участок' },\n      { id: 'studio', title: 'Киностудия', subtitle: 'Павильон киностудии' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footerLabel",
+              "text": "\n    footerLabel={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "eyebrow",
+                "title",
+                "description",
+                "roles",
+                "footerLabel"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-roleaccess--single-role": {
+          "id": "components-roleaccess--single-role",
+          "name": "Single Role",
+          "snippet": "const SingleRole = () => (\n  <RoleAccess\n    eyebrow=\"KULT HOME · ДЕМОРОЛЬ\"\n    title=\"Проверить доступ по роли\"\n    description=\"Это переключатель для макета. В игре роль и право расстановки задаёт сервер. Просмотр открывает служебный каталог. Расстановка дополнительно даёт право менять план своей площадки.\"\n    roles={[\n      {\n        id: 'custom',\n        title: 'Организатор',\n        subtitle: 'Сцена кампуса',\n        actions: [{ label: 'Просмотр' }, { label: 'Расстановка' }, { label: 'Шоу', disabled: true }],\n      },\n    ]}\n    footerLabel=\"Обычный игрок\"\n  />\n);",
+          "template": [
+            "const SingleRole = () => (\n  <RoleAccess",
+            {
+              "kind": "attr",
+              "arg": "eyebrow",
+              "text": "\n    eyebrow=\"KULT HOME · ДЕМОРОЛЬ\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Проверить доступ по роли\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Это переключатель для макета. В игре роль и право расстановки задаёт сервер. Просмотр открывает служебный каталог. Расстановка дополнительно даёт право менять план своей площадки.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "roles",
+              "text": "\n    roles={[\n      {\n        id: 'custom',\n        title: 'Организатор',\n        subtitle: 'Сцена кампуса',\n        actions: [{ label: 'Просмотр' }, { label: 'Расстановка' }, { label: 'Шоу', disabled: true }],\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footerLabel",
+              "text": "\n    footerLabel=\"Обычный игрок\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "eyebrow",
+                "title",
+                "description",
+                "roles",
+                "footerLabel"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

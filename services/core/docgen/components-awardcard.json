@@ -1,0 +1,560 @@
+{
+  "components": {
+    "components-awardcard": {
+      "id": "components-awardcard",
+      "path": "./src/components/award-card/AwardCard.stories.tsx",
+      "name": "AwardCard",
+      "description": "BEM block: `.k-award-card`, elements `__media` / `__image` / `__badge` / `__favorite` /\n`__body` / `__kicker` / `__title` / `__progress` / `__progress-value` / `__status` / `__action`,\nmodifiers `--locked` / `--in-progress` / `--claimable` / `--expired`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "AwardCard",
+        "exportName": "AwardCard",
+        "filePath": "src/components/award-card/AwardCard.tsx",
+        "props": {
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Award name, e.g. «Золотая пластинка».",
+            "defaultValue": null,
+            "parent": {
+              "name": "AwardCardProps",
+              "fileName": "src/components/award-card/AwardCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AwardCardProps",
+                "fileName": "src/components/award-card/AwardCard.tsx"
+              }
+            ]
+          },
+          "kicker": {
+            "name": "kicker",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Small secondary line above the title, e.g. «Открытый микрофон».",
+            "defaultValue": null,
+            "parent": {
+              "name": "AwardCardProps",
+              "fileName": "src/components/award-card/AwardCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AwardCardProps",
+                "fileName": "src/components/award-card/AwardCard.tsx"
+              }
+            ]
+          },
+          "image": {
+            "name": "image",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Cover photo URL. `AWARD_ARTWORK` holds the four images from Kit/07.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AwardCardProps",
+              "fileName": "src/components/award-card/AwardCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AwardCardProps",
+                "fileName": "src/components/award-card/AwardCard.tsx"
+              }
+            ]
+          },
+          "imageAlt": {
+            "name": "imageAlt",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Alt text for the cover photo. Decorative (`\"\"`) by default.",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "AwardCardProps",
+              "fileName": "src/components/award-card/AwardCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AwardCardProps",
+                "fileName": "src/components/award-card/AwardCard.tsx"
+              }
+            ]
+          },
+          "progress": {
+            "name": "progress",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Progress from 0 to 1. Takes precedence over `current` / `target`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AwardCardProps",
+              "fileName": "src/components/award-card/AwardCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AwardCardProps",
+                "fileName": "src/components/award-card/AwardCard.tsx"
+              }
+            ]
+          },
+          "current": {
+            "name": "current",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Current counter value, e.g. `1` in «1 / 2».",
+            "defaultValue": null,
+            "parent": {
+              "name": "AwardCardProps",
+              "fileName": "src/components/award-card/AwardCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AwardCardProps",
+                "fileName": "src/components/award-card/AwardCard.tsx"
+              }
+            ]
+          },
+          "target": {
+            "name": "target",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Target counter value, e.g. `2` in «1 / 2».",
+            "defaultValue": null,
+            "parent": {
+              "name": "AwardCardProps",
+              "fileName": "src/components/award-card/AwardCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AwardCardProps",
+                "fileName": "src/components/award-card/AwardCard.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Status line under the progress bar, e.g. «Концерты   3 / 3» or «Сезон завершён».",
+            "defaultValue": null,
+            "parent": {
+              "name": "AwardCardProps",
+              "fileName": "src/components/award-card/AwardCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AwardCardProps",
+                "fileName": "src/components/award-card/AwardCard.tsx"
+              }
+            ]
+          },
+          "state": {
+            "name": "state",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"locked\" | \"in-progress\" | \"claimable\" | \"expired\"",
+              "value": [
+                {
+                  "value": "\"locked\""
+                },
+                {
+                  "value": "\"in-progress\""
+                },
+                {
+                  "value": "\"claimable\""
+                },
+                {
+                  "value": "\"expired\""
+                }
+              ]
+            },
+            "description": "Semantic state of the award. Renders the `--locked|--in-progress|--claimable|--expired` modifier.",
+            "defaultValue": {
+              "value": "'locked'"
+            },
+            "parent": {
+              "name": "AwardCardProps",
+              "fileName": "src/components/award-card/AwardCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AwardCardProps",
+                "fileName": "src/components/award-card/AwardCard.tsx"
+              }
+            ]
+          },
+          "actionLabel": {
+            "name": "actionLabel",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Action button label, e.g. «Забрать награду».",
+            "defaultValue": null,
+            "parent": {
+              "name": "AwardCardProps",
+              "fileName": "src/components/award-card/AwardCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AwardCardProps",
+                "fileName": "src/components/award-card/AwardCard.tsx"
+              }
+            ]
+          },
+          "onAction": {
+            "name": "onAction",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AwardCardProps",
+              "fileName": "src/components/award-card/AwardCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AwardCardProps",
+                "fileName": "src/components/award-card/AwardCard.tsx"
+              }
+            ]
+          },
+          "actionDisabled": {
+            "name": "actionDisabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Disables the action button.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "AwardCardProps",
+              "fileName": "src/components/award-card/AwardCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AwardCardProps",
+                "fileName": "src/components/award-card/AwardCard.tsx"
+              }
+            ]
+          },
+          "favorite": {
+            "name": "favorite",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the award is in favourites.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "AwardCardProps",
+              "fileName": "src/components/award-card/AwardCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AwardCardProps",
+                "fileName": "src/components/award-card/AwardCard.tsx"
+              }
+            ]
+          },
+          "onFavoriteToggle": {
+            "name": "onFavoriteToggle",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AwardCardProps",
+              "fileName": "src/components/award-card/AwardCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AwardCardProps",
+                "fileName": "src/components/award-card/AwardCard.tsx"
+              }
+            ]
+          },
+          "badgeLabel": {
+            "name": "badgeLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Badge label in the top-left corner. Defaults to «Награда».",
+            "defaultValue": {
+              "value": "'Награда'"
+            },
+            "parent": {
+              "name": "AwardCardProps",
+              "fileName": "src/components/award-card/AwardCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AwardCardProps",
+                "fileName": "src/components/award-card/AwardCard.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes"
+            ],
+            "count": 277
+          }
+        ]
+      },
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "description": "Award name, e.g. «Золотая пластинка».",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "kicker": {
+          "name": "kicker",
+          "description": "Small secondary line above the title, e.g. «Открытый микрофон».",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "image": {
+          "name": "image",
+          "description": "Cover photo URL. `AWARD_ARTWORK` holds the four images from Kit/07.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "imageAlt": {
+          "name": "imageAlt",
+          "description": "Alt text for the cover photo. Decorative (`\"\"`) by default.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "progress": {
+          "name": "progress",
+          "description": "Progress from 0 to 1. Takes precedence over `current` / `target`.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "current": {
+          "name": "current",
+          "description": "Current counter value, e.g. `1` in «1 / 2».",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "target": {
+          "name": "target",
+          "description": "Target counter value, e.g. `2` in «1 / 2».",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "Status line under the progress bar, e.g. «Концерты   3 / 3» or «Сезон завершён».",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "state": {
+          "name": "state",
+          "description": "Semantic state of the award. Renders the `--locked|--in-progress|--claimable|--expired` modifier.",
+          "type": {
+            "required": false,
+            "raw": "\"locked\" | \"in-progress\" | \"claimable\" | \"expired\"",
+            "name": "enum",
+            "value": [
+              "locked",
+              "in-progress",
+              "claimable",
+              "expired"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"locked\" | \"in-progress\" | \"claimable\" | \"expired\""
+            },
+            "defaultValue": {
+              "summary": "'locked'"
+            }
+          }
+        },
+        "actionLabel": {
+          "name": "actionLabel",
+          "description": "Action button label, e.g. «Забрать награду».",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onAction": {
+          "name": "onAction",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "actionDisabled": {
+          "name": "actionDisabled",
+          "description": "Disables the action button.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "favorite": {
+          "name": "favorite",
+          "description": "Whether the award is in favourites.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onFavoriteToggle": {
+          "name": "onFavoriteToggle",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "badgeLabel": {
+          "name": "badgeLabel",
+          "description": "Badge label in the top-left corner. Defaults to «Награда».",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Награда'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

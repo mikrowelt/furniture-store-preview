@@ -1,0 +1,529 @@
+{
+  "components": {
+    "components-productdetailcard": {
+      "id": "components-productdetailcard",
+      "path": "./src/components/product-detail-card/ProductDetailCard.stories.tsx",
+      "name": "ProductDetailCard",
+      "description": "BEM block: `.k-product-detail-card`, elements `__art` / `__art-image` / `__photo` / `__expand` /\n`__details` / `__breadcrumbs` / `__crumb` / `__crumb-icon` / `__title-row` / `__title` /\n`__favorite` / `__description` / `__body` / `__divider` / `__link` / `__close`;\nmodifiers `__art--photo` / `__art--scene`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ProductDetailCard",
+        "exportName": "ProductDetailCard",
+        "filePath": "src/components/product-detail-card/ProductDetailCard.tsx",
+        "props": {
+          "breadcrumbs": {
+            "name": "breadcrumbs",
+            "required": true,
+            "type": {
+              "name": "string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "Breadcrumb trail, e.g. `['Гостиная', 'Кресла']`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProductDetailCardProps",
+              "fileName": "src/components/product-detail-card/ProductDetailCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProductDetailCardProps",
+                "fileName": "src/components/product-detail-card/ProductDetailCard.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProductDetailCardProps",
+              "fileName": "src/components/product-detail-card/ProductDetailCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProductDetailCardProps",
+                "fileName": "src/components/product-detail-card/ProductDetailCard.tsx"
+              }
+            ]
+          },
+          "description": {
+            "name": "description",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProductDetailCardProps",
+              "fileName": "src/components/product-detail-card/ProductDetailCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProductDetailCardProps",
+                "fileName": "src/components/product-detail-card/ProductDetailCard.tsx"
+              }
+            ]
+          },
+          "image": {
+            "name": "image",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Artwork image URL.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProductDetailCardProps",
+              "fileName": "src/components/product-detail-card/ProductDetailCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProductDetailCardProps",
+                "fileName": "src/components/product-detail-card/ProductDetailCard.tsx"
+              }
+            ]
+          },
+          "imageAlt": {
+            "name": "imageAlt",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "ProductDetailCardProps",
+              "fileName": "src/components/product-detail-card/ProductDetailCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProductDetailCardProps",
+                "fileName": "src/components/product-detail-card/ProductDetailCard.tsx"
+              }
+            ]
+          },
+          "art": {
+            "name": "art",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"photo\" | \"scene\"",
+              "value": [
+                {
+                  "value": "\"photo\""
+                },
+                {
+                  "value": "\"scene\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'photo'"
+            },
+            "parent": {
+              "name": "ProductDetailCardProps",
+              "fileName": "src/components/product-detail-card/ProductDetailCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProductDetailCardProps",
+                "fileName": "src/components/product-detail-card/ProductDetailCard.tsx"
+              }
+            ]
+          },
+          "favorite": {
+            "name": "favorite",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Controlled favourite state. Omit to let the card toggle it itself.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProductDetailCardProps",
+              "fileName": "src/components/product-detail-card/ProductDetailCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProductDetailCardProps",
+                "fileName": "src/components/product-detail-card/ProductDetailCard.tsx"
+              }
+            ]
+          },
+          "defaultFavorite": {
+            "name": "defaultFavorite",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ProductDetailCardProps",
+              "fileName": "src/components/product-detail-card/ProductDetailCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProductDetailCardProps",
+                "fileName": "src/components/product-detail-card/ProductDetailCard.tsx"
+              }
+            ]
+          },
+          "onFavoriteChange": {
+            "name": "onFavoriteChange",
+            "required": false,
+            "type": {
+              "name": "(favorite: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProductDetailCardProps",
+              "fileName": "src/components/product-detail-card/ProductDetailCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProductDetailCardProps",
+                "fileName": "src/components/product-detail-card/ProductDetailCard.tsx"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProductDetailCardProps",
+              "fileName": "src/components/product-detail-card/ProductDetailCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProductDetailCardProps",
+                "fileName": "src/components/product-detail-card/ProductDetailCard.tsx"
+              }
+            ]
+          },
+          "onExpand": {
+            "name": "onExpand",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProductDetailCardProps",
+              "fileName": "src/components/product-detail-card/ProductDetailCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProductDetailCardProps",
+                "fileName": "src/components/product-detail-card/ProductDetailCard.tsx"
+              }
+            ]
+          },
+          "closeLabel": {
+            "name": "closeLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'Закрыть карточку'"
+            },
+            "parent": {
+              "name": "ProductDetailCardProps",
+              "fileName": "src/components/product-detail-card/ProductDetailCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProductDetailCardProps",
+                "fileName": "src/components/product-detail-card/ProductDetailCard.tsx"
+              }
+            ]
+          },
+          "expandLabel": {
+            "name": "expandLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'Открыть фото'"
+            },
+            "parent": {
+              "name": "ProductDetailCardProps",
+              "fileName": "src/components/product-detail-card/ProductDetailCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProductDetailCardProps",
+                "fileName": "src/components/product-detail-card/ProductDetailCard.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Card body — rows, composition, variants and the purchase option.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProductDetailCardProps",
+              "fileName": "src/components/product-detail-card/ProductDetailCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProductDetailCardProps",
+                "fileName": "src/components/product-detail-card/ProductDetailCard.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes"
+            ],
+            "count": 276
+          }
+        ]
+      },
+      "argTypes": {
+        "breadcrumbs": {
+          "name": "breadcrumbs",
+          "description": "Breadcrumb trail, e.g. `['Гостиная', 'Кресла']`.",
+          "type": {
+            "required": true,
+            "raw": "string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "string[]"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "description": {
+          "name": "description",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "image": {
+          "name": "image",
+          "description": "Artwork image URL.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "imageAlt": {
+          "name": "imageAlt",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "art": {
+          "name": "art",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"photo\" | \"scene\"",
+            "name": "enum",
+            "value": [
+              "photo",
+              "scene"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"photo\" | \"scene\""
+            },
+            "defaultValue": {
+              "summary": "'photo'"
+            }
+          }
+        },
+        "favorite": {
+          "name": "favorite",
+          "description": "Controlled favourite state. Omit to let the card toggle it itself.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "defaultFavorite": {
+          "name": "defaultFavorite",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onFavoriteChange": {
+          "name": "onFavoriteChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(favorite: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(favorite: boolean) => void"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onExpand": {
+          "name": "onExpand",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "closeLabel": {
+          "name": "closeLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Закрыть карточку'"
+            }
+          }
+        },
+        "expandLabel": {
+          "name": "expandLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Открыть фото'"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Card body — rows, composition, variants and the purchase option.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

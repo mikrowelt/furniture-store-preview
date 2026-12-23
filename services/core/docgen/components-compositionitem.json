@@ -1,0 +1,266 @@
+{
+  "components": {
+    "components-compositionitem": {
+      "id": "components-compositionitem",
+      "path": "./src/components/composition-item/CompositionItem.stories.tsx",
+      "name": "CompositionItem",
+      "description": "BEM block `.k-composition-item`, elements `__check`, `__photo`, `__name`, `__price`;\nmodifiers `--checked` / `--unchecked`. The check visual is the shared\n`CheckboxIndicator` from the checkbox component.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CompositionItem",
+        "exportName": "CompositionItem",
+        "filePath": "src/components/composition-item/CompositionItem.tsx",
+        "props": {
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CompositionItemProps",
+              "fileName": "src/components/composition-item/CompositionItem.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CompositionItemProps",
+                "fileName": "src/components/composition-item/CompositionItem.tsx"
+              }
+            ]
+          },
+          "price": {
+            "name": "price",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CompositionItemProps",
+              "fileName": "src/components/composition-item/CompositionItem.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CompositionItemProps",
+                "fileName": "src/components/composition-item/CompositionItem.tsx"
+              }
+            ]
+          },
+          "imageSrc": {
+            "name": "imageSrc",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CompositionItemProps",
+              "fileName": "src/components/composition-item/CompositionItem.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CompositionItemProps",
+                "fileName": "src/components/composition-item/CompositionItem.tsx"
+              }
+            ]
+          },
+          "imageAlt": {
+            "name": "imageAlt",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "CompositionItemProps",
+              "fileName": "src/components/composition-item/CompositionItem.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CompositionItemProps",
+                "fileName": "src/components/composition-item/CompositionItem.tsx"
+              }
+            ]
+          },
+          "checked": {
+            "name": "checked",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "CompositionItemProps",
+              "fileName": "src/components/composition-item/CompositionItem.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CompositionItemProps",
+                "fileName": "src/components/composition-item/CompositionItem.tsx"
+              }
+            ]
+          },
+          "onCheckedChange": {
+            "name": "onCheckedChange",
+            "required": false,
+            "type": {
+              "name": "(checked: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CompositionItemProps",
+              "fileName": "src/components/composition-item/CompositionItem.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CompositionItemProps",
+                "fileName": "src/components/composition-item/CompositionItem.tsx"
+              }
+            ]
+          },
+          "checkLabel": {
+            "name": "checkLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for the check control. Defaults to the item name.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CompositionItemProps",
+              "fileName": "src/components/composition-item/CompositionItem.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CompositionItemProps",
+                "fileName": "src/components/composition-item/CompositionItem.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes"
+            ],
+            "count": 278
+          }
+        ]
+      },
+      "argTypes": {
+        "name": {
+          "name": "name",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "price": {
+          "name": "price",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "imageSrc": {
+          "name": "imageSrc",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "imageAlt": {
+          "name": "imageAlt",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "checked": {
+          "name": "checked",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "onCheckedChange": {
+          "name": "onCheckedChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(checked: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(checked: boolean) => void"
+            }
+          }
+        },
+        "checkLabel": {
+          "name": "checkLabel",
+          "description": "Accessible label for the check control. Defaults to the item name.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,577 @@
+{
+  "components": {
+    "components-awardcard": {
+      "id": "components-awardcard",
+      "name": "AwardCard",
+      "path": "./src/components/award-card/AwardCard.stories.tsx",
+      "import": "import { AwardCard, AWARD_ARTWORK } from './AwardCard';",
+      "stories": {
+        "components-awardcard--locked": {
+          "id": "components-awardcard--locked",
+          "name": "Locked",
+          "snippet": "const Locked = () => (\n  <AwardCard\n    title=\"Кубок университета\"\n    kicker=\"Кубок кампуса\"\n    image={AWARD_ARTWORK.cup}\n    current={0}\n    target={1}\n    status=\"Победы в финале   0 / 1\"\n    state=\"locked\"\n    actionLabel=\"Как получить\"\n    badgeLabel=\"Награда\"\n    favorite={false}\n  />\n);",
+          "template": [
+            "const Locked = () => (\n  <AwardCard",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Кубок университета\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "kicker",
+              "text": "\n    kicker=\"Кубок кампуса\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={AWARD_ARTWORK.cup}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "current",
+              "text": "\n    current={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "target",
+              "text": "\n    target={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"Победы в финале   0 / 1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"locked\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actionLabel",
+              "text": "\n    actionLabel=\"Как получить\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "badgeLabel",
+              "text": "\n    badgeLabel=\"Награда\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "favorite",
+              "text": "\n    favorite={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "kicker",
+                "image",
+                "current",
+                "target",
+                "status",
+                "state",
+                "actionLabel",
+                "badgeLabel",
+                "favorite"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "0 / 1 — the award is still locked."
+        },
+        "components-awardcard--in-progress": {
+          "id": "components-awardcard--in-progress",
+          "name": "In Progress",
+          "snippet": "const InProgress = () => (\n  <AwardCard\n    title=\"Хлопушка режиссёра\"\n    kicker=\"Кинопремьера\"\n    image={AWARD_ARTWORK.clap}\n    current={1}\n    target={2}\n    status=\"Съёмка и премьера   1 / 2\"\n    state=\"in-progress\"\n    actionLabel=\"Как получить\"\n    badgeLabel=\"Награда\"\n    favorite={false}\n  />\n);",
+          "template": [
+            "const InProgress = () => (\n  <AwardCard",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Хлопушка режиссёра\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "kicker",
+              "text": "\n    kicker=\"Кинопремьера\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={AWARD_ARTWORK.clap}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "current",
+              "text": "\n    current={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "target",
+              "text": "\n    target={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"Съёмка и премьера   1 / 2\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"in-progress\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actionLabel",
+              "text": "\n    actionLabel=\"Как получить\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "badgeLabel",
+              "text": "\n    badgeLabel=\"Награда\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "favorite",
+              "text": "\n    favorite={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "kicker",
+                "image",
+                "current",
+                "target",
+                "status",
+                "state",
+                "actionLabel",
+                "badgeLabel",
+                "favorite"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "1 / 2 — progress is halfway, still in progress."
+        },
+        "components-awardcard--claimable": {
+          "id": "components-awardcard--claimable",
+          "name": "Claimable",
+          "snippet": "const Claimable = () => (\n  <AwardCard\n    title=\"Золотая пластинка\"\n    kicker=\"Открытый микрофон\"\n    image={AWARD_ARTWORK.frame}\n    current={3}\n    target={3}\n    status=\"Концерты   3 / 3\"\n    state=\"claimable\"\n    actionLabel=\"Забрать награду\"\n    badgeLabel=\"Награда\"\n    favorite={false}\n  />\n);",
+          "template": [
+            "const Claimable = () => (\n  <AwardCard",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Золотая пластинка\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "kicker",
+              "text": "\n    kicker=\"Открытый микрофон\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={AWARD_ARTWORK.frame}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "current",
+              "text": "\n    current={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "target",
+              "text": "\n    target={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"Концерты   3 / 3\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"claimable\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actionLabel",
+              "text": "\n    actionLabel=\"Забрать награду\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "badgeLabel",
+              "text": "\n    badgeLabel=\"Награда\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "favorite",
+              "text": "\n    favorite={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "kicker",
+                "image",
+                "current",
+                "target",
+                "status",
+                "state",
+                "actionLabel",
+                "badgeLabel",
+                "favorite"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "3 / 3 — the reward is ready to be claimed."
+        },
+        "components-awardcard--expired": {
+          "id": "components-awardcard--expired",
+          "name": "Expired",
+          "snippet": "const Expired = () => (\n  <AwardCard\n    title=\"Снежная звезда\"\n    kicker=\"Зимняя ярмарка\"\n    image={AWARD_ARTWORK.snow}\n    current={3}\n    target={3}\n    status=\"Сезон завершён\"\n    state=\"expired\"\n    actionLabel=\"История награды\"\n    badgeLabel=\"Награда\"\n    favorite={false}\n    progress={0}\n  />\n);",
+          "template": [
+            "const Expired = () => (\n  <AwardCard",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Снежная звезда\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "kicker",
+              "text": "\n    kicker=\"Зимняя ярмарка\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={AWARD_ARTWORK.snow}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "current",
+              "text": "\n    current={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "target",
+              "text": "\n    target={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"Сезон завершён\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"expired\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actionLabel",
+              "text": "\n    actionLabel=\"История награды\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "badgeLabel",
+              "text": "\n    badgeLabel=\"Награда\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "favorite",
+              "text": "\n    favorite={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "progress",
+              "text": "\n    progress={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "kicker",
+                "image",
+                "current",
+                "target",
+                "status",
+                "state",
+                "actionLabel",
+                "badgeLabel",
+                "favorite",
+                "progress"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "The season is over — only the award history is available."
+        },
+        "components-awardcard--favorited": {
+          "id": "components-awardcard--favorited",
+          "name": "Favorited",
+          "snippet": "const Favorited = () => (\n  <AwardCard\n    title=\"Снежная звезда\"\n    kicker=\"Зимняя ярмарка\"\n    image={AWARD_ARTWORK.snow}\n    current={3}\n    target={3}\n    status=\"Сезон завершён\"\n    state=\"expired\"\n    actionLabel=\"История награды\"\n    badgeLabel=\"Награда\"\n    favorite\n    progress={0}\n  />\n);",
+          "template": [
+            "const Favorited = () => (\n  <AwardCard",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Снежная звезда\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "kicker",
+              "text": "\n    kicker=\"Зимняя ярмарка\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={AWARD_ARTWORK.snow}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "current",
+              "text": "\n    current={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "target",
+              "text": "\n    target={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"Сезон завершён\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"expired\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actionLabel",
+              "text": "\n    actionLabel=\"История награды\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "badgeLabel",
+              "text": "\n    badgeLabel=\"Награда\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "favorite",
+              "text": "\n    favorite",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "progress",
+              "text": "\n    progress={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "kicker",
+                "image",
+                "current",
+                "target",
+                "status",
+                "state",
+                "actionLabel",
+                "badgeLabel",
+                "favorite",
+                "progress"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Favourite selected (heart button in its `--active` state)."
+        },
+        "components-awardcard--action-disabled": {
+          "id": "components-awardcard--action-disabled",
+          "name": "Action Disabled",
+          "snippet": "const ActionDisabled = () => (\n  <AwardCard\n    title=\"Золотая пластинка\"\n    kicker=\"Открытый микрофон\"\n    image={AWARD_ARTWORK.frame}\n    current={3}\n    target={3}\n    status=\"Концерты   3 / 3\"\n    state=\"claimable\"\n    actionLabel=\"Забрать награду\"\n    badgeLabel=\"Награда\"\n    favorite={false}\n    actionDisabled\n  />\n);",
+          "template": [
+            "const ActionDisabled = () => (\n  <AwardCard",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Золотая пластинка\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "kicker",
+              "text": "\n    kicker=\"Открытый микрофон\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={AWARD_ARTWORK.frame}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "current",
+              "text": "\n    current={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "target",
+              "text": "\n    target={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"Концерты   3 / 3\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"claimable\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actionLabel",
+              "text": "\n    actionLabel=\"Забрать награду\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "badgeLabel",
+              "text": "\n    badgeLabel=\"Награда\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "favorite",
+              "text": "\n    favorite={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actionDisabled",
+              "text": "\n    actionDisabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "kicker",
+                "image",
+                "current",
+                "target",
+                "status",
+                "state",
+                "actionLabel",
+                "badgeLabel",
+                "favorite",
+                "actionDisabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Action button disabled."
+        },
+        "components-awardcard--gallery": {
+          "id": "components-awardcard--gallery",
+          "name": "Gallery",
+          "snippet": "const Gallery = () => (\n  <div style={{ display: 'flex', gap: '18rem', alignItems: 'flex-start' }}>\n    {GALLERY.map((award) => (\n      <AwardCard key={award.title} {...award} />\n    ))}\n  </div>\n);",
+          "template": [
+            "const Gallery = () => (\n  <div style={{ display: 'flex', gap: '18rem', alignItems: 'flex-start' }}>\n    {GALLERY.map((award) => (\n      <AwardCard key={award.title} {...award} />\n    ))}\n  </div>\n);"
+          ],
+          "description": "All four Kit/07 award states side by side."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

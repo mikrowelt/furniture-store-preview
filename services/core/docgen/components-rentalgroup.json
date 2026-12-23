@@ -1,0 +1,200 @@
+{
+  "components": {
+    "components-rentalgroup": {
+      "id": "components-rentalgroup",
+      "path": "./src/components/rental-group/RentalGroup.stories.tsx",
+      "name": "RentalGroup",
+      "description": "BEM block: `.k-rental-group`\nElements `__head` / `__title` / `__return` / `__return-icon` / `__meta` / `__list`.\nRental set heading + term + list on the «Моя мебель · Прокат» screen (Kit/08).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "RentalGroup",
+        "exportName": "RentalGroup",
+        "filePath": "src/components/rental-group/RentalGroup.tsx",
+        "props": {
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Event / rental set name, e.g. «Открытый микрофон».",
+            "defaultValue": null,
+            "parent": {
+              "name": "RentalGroupProps",
+              "fileName": "src/components/rental-group/RentalGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RentalGroupProps",
+                "fileName": "src/components/rental-group/RentalGroup.tsx"
+              }
+            ]
+          },
+          "meta": {
+            "name": "meta",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Term line, e.g. «Сцена кампуса · до 23 дек. 2026, 16:20».",
+            "defaultValue": null,
+            "parent": {
+              "name": "RentalGroupProps",
+              "fileName": "src/components/rental-group/RentalGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RentalGroupProps",
+                "fileName": "src/components/rental-group/RentalGroup.tsx"
+              }
+            ]
+          },
+          "returnLabel": {
+            "name": "returnLabel",
+            "required": false,
+            "type": {
+              "name": "string | null | undefined"
+            },
+            "description": "Link label on the right of the heading. Pass `null` to hide it.",
+            "defaultValue": {
+              "value": "'Вернуть досрочно'"
+            },
+            "parent": {
+              "name": "RentalGroupProps",
+              "fileName": "src/components/rental-group/RentalGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RentalGroupProps",
+                "fileName": "src/components/rental-group/RentalGroup.tsx"
+              }
+            ]
+          },
+          "onReturn": {
+            "name": "onReturn",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RentalGroupProps",
+              "fileName": "src/components/rental-group/RentalGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RentalGroupProps",
+                "fileName": "src/components/rental-group/RentalGroup.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RentalGroupProps",
+              "fileName": "src/components/rental-group/RentalGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RentalGroupProps",
+                "fileName": "src/components/rental-group/RentalGroup.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes"
+            ],
+            "count": 276
+          }
+        ]
+      },
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "description": "Event / rental set name, e.g. «Открытый микрофон».",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "meta": {
+          "name": "meta",
+          "description": "Term line, e.g. «Сцена кампуса · до 23 дек. 2026, 16:20».",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "returnLabel": {
+          "name": "returnLabel",
+          "description": "Link label on the right of the heading. Pass `null` to hide it.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | null | undefined"
+            },
+            "defaultValue": {
+              "summary": "'Вернуть досрочно'"
+            }
+          }
+        },
+        "onReturn": {
+          "name": "onReturn",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

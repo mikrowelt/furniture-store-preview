@@ -1,0 +1,22 @@
+{
+  "components": {
+    "pages-orderresult": {
+      "id": "pages-orderresult",
+      "name": "OrderResult",
+      "path": "./src/pages/order-result.stories.tsx",
+      "import": "import { OrderResult } from '../components/order-result/OrderResult';",
+      "stories": {
+        "pages-orderresult--kit": {
+          "id": "pages-orderresult--kit",
+          "name": "Kit",
+          "snippet": "const Kit = () => (\n  <div className=\"k-page k-order-result-page\">\n    <p className=\"k-order-result-page__label\">{'13   /   Результат заказа'}</p>\n    <OrderResult\n      variant=\"insufficient\"\n      eyebrow=\"ИГРОВЫЕ ДЕНЬГИ\"\n      title=\"Не хватает денег\"\n      items={insufficientItems}\n      totalLabel=\"Сумма заказа\"\n      totalValue=\"32 000 $\"\n      balanceLabel=\"Сейчас на счету\"\n      balanceValue=\"28 500 $\"\n      note=\"Не хватает 3 500 $. Измени состав заказа или выбери другие предметы. Деньги не списаны.\"\n      actions={[\n        { label: 'Изменить заказ', variant: 'primary' },\n        { label: 'По карману', variant: 'secondary' },\n      ]}\n    />\n    <OrderResult\n      variant=\"confirm\"\n      eyebrow=\"ИГРОВЫЕ ДЕНЬГИ\"\n      title=\"Подтвердить покупку\"\n      subtitle=\"Тёплый модерн · 10 предметов\"\n      items={setItems}\n      discount={{ label: 'Скидка за набор', value: '−861 $' }}\n      totalLabel=\"Итого\"\n      totalValue=\"7 749 $\"\n      balanceLabel=\"Баланс после покупки\"\n      balanceValue=\"20 751 $\"\n      actions={[{ label: 'Купить за 7 749 $', variant: 'primary' }]}\n    />\n    <OrderResult\n      variant=\"confirm\"\n      eyebrow=\"ИГРОВЫЕ ДЕНЬГИ\"\n      title=\"Подтвердить покупку\"\n      items={[chairItem]}\n      totalLabel=\"Итого\"\n      totalValue=\"1 450 $\"\n      balanceLabel=\"Баланс после покупки\"\n      balanceValue=\"27 050 $\"\n      actions={[{ label: 'Купить за 1 450 $', variant: 'primary' }]}\n    />\n  </div>\n);",
+          "template": [
+            "const Kit = () => (\n  <div className=\"k-page k-order-result-page\">\n    <p className=\"k-order-result-page__label\">{'13   /   Результат заказа'}</p>\n    <OrderResult\n      variant=\"insufficient\"\n      eyebrow=\"ИГРОВЫЕ ДЕНЬГИ\"\n      title=\"Не хватает денег\"\n      items={insufficientItems}\n      totalLabel=\"Сумма заказа\"\n      totalValue=\"32 000 $\"\n      balanceLabel=\"Сейчас на счету\"\n      balanceValue=\"28 500 $\"\n      note=\"Не хватает 3 500 $. Измени состав заказа или выбери другие предметы. Деньги не списаны.\"\n      actions={[\n        { label: 'Изменить заказ', variant: 'primary' },\n        { label: 'По карману', variant: 'secondary' },\n      ]}\n    />\n    <OrderResult\n      variant=\"confirm\"\n      eyebrow=\"ИГРОВЫЕ ДЕНЬГИ\"\n      title=\"Подтвердить покупку\"\n      subtitle=\"Тёплый модерн · 10 предметов\"\n      items={setItems}\n      discount={{ label: 'Скидка за набор', value: '−861 $' }}\n      totalLabel=\"Итого\"\n      totalValue=\"7 749 $\"\n      balanceLabel=\"Баланс после покупки\"\n      balanceValue=\"20 751 $\"\n      actions={[{ label: 'Купить за 7 749 $', variant: 'primary' }]}\n    />\n    <OrderResult\n      variant=\"confirm\"\n      eyebrow=\"ИГРОВЫЕ ДЕНЬГИ\"\n      title=\"Подтвердить покупку\"\n      items={[chairItem]}\n      totalLabel=\"Итого\"\n      totalValue=\"1 450 $\"\n      balanceLabel=\"Баланс после покупки\"\n      balanceValue=\"27 050 $\"\n      actions={[{ label: 'Купить за 1 450 $', variant: 'primary' }]}\n    />\n  </div>\n);"
+          ],
+          "description": "Kit 13 · Результат заказа — insufficient funds, set confirmation, single confirmation."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

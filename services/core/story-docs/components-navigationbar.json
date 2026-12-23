@@ -1,0 +1,217 @@
+{
+  "components": {
+    "components-navigationbar": {
+      "id": "components-navigationbar",
+      "name": "NavigationBar",
+      "path": "./src/components/navigation-bar/NavigationBar.stories.tsx",
+      "import": "import { NavigationBar } from './NavigationBar';",
+      "stories": {
+        "components-navigationbar--default": {
+          "id": "components-navigationbar--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <NavigationBar\n    sections={[\n      {\n        id: 'shop',\n        title: 'МАГАЗИН',\n        items: [\n          { id: 'showcase', label: 'Витрина', icon: 'home' },\n          { id: 'catalog', label: 'Каталог', icon: 'grid' },\n          { id: 'sets', label: 'Наборы', icon: 'layers' },\n          { id: 'events', label: 'Ивенты и шоу', icon: 'movie' },\n        ],\n      },\n      {\n        id: 'collections',\n        title: 'ОСОБЫЕ КОЛЛЕКЦИИ',\n        items: [\n          { id: 'premium', label: 'Премиум', icon: 'pro' },\n          { id: 'closed', label: 'Закрытые', icon: 'lock' },\n        ],\n      },\n      {\n        id: 'mine',\n        title: 'МОИ ВЕЩИ',\n        items: [\n          { id: 'favorites', label: 'Избранное', icon: 'heart' },\n          { id: 'furniture', label: 'Моя мебель', icon: 'box' },\n        ],\n      },\n    ]}\n    footerItems={[\n      { id: 'demorole', label: 'Демороль', icon: 'lock' },\n      { id: 'about', label: 'О магазине', icon: 'help' },\n      { id: 'reset', label: 'Сбросить демо', icon: 'redo' },\n    ]}\n    ariaLabel=\"Магазин\"\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <NavigationBar",
+            {
+              "kind": "attr",
+              "arg": "sections",
+              "text": "\n    sections={[\n      {\n        id: 'shop',\n        title: 'МАГАЗИН',\n        items: [\n          { id: 'showcase', label: 'Витрина', icon: 'home' },\n          { id: 'catalog', label: 'Каталог', icon: 'grid' },\n          { id: 'sets', label: 'Наборы', icon: 'layers' },\n          { id: 'events', label: 'Ивенты и шоу', icon: 'movie' },\n        ],\n      },\n      {\n        id: 'collections',\n        title: 'ОСОБЫЕ КОЛЛЕКЦИИ',\n        items: [\n          { id: 'premium', label: 'Премиум', icon: 'pro' },\n          { id: 'closed', label: 'Закрытые', icon: 'lock' },\n        ],\n      },\n      {\n        id: 'mine',\n        title: 'МОИ ВЕЩИ',\n        items: [\n          { id: 'favorites', label: 'Избранное', icon: 'heart' },\n          { id: 'furniture', label: 'Моя мебель', icon: 'box' },\n        ],\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footerItems",
+              "text": "\n    footerItems={[\n      { id: 'demorole', label: 'Демороль', icon: 'lock' },\n      { id: 'about', label: 'О магазине', icon: 'help' },\n      { id: 'reset', label: 'Сбросить демо', icon: 'redo' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "ariaLabel",
+              "text": "\n    ariaLabel=\"Магазин\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "sections",
+                "footerItems",
+                "ariaLabel"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-navigationbar--active-item": {
+          "id": "components-navigationbar--active-item",
+          "name": "Active Item",
+          "snippet": "const ActiveItem = () => (\n  <NavigationBar\n    sections={[\n      {\n        id: 'shop',\n        title: 'МАГАЗИН',\n        items: [\n          { id: 'showcase', label: 'Витрина', icon: 'home' },\n          { id: 'catalog', label: 'Каталог', icon: 'grid' },\n          { id: 'sets', label: 'Наборы', icon: 'layers' },\n          { id: 'events', label: 'Ивенты и шоу', icon: 'movie' },\n        ],\n      },\n      {\n        id: 'collections',\n        title: 'ОСОБЫЕ КОЛЛЕКЦИИ',\n        items: [\n          { id: 'premium', label: 'Премиум', icon: 'pro' },\n          { id: 'closed', label: 'Закрытые', icon: 'lock' },\n        ],\n      },\n      {\n        id: 'mine',\n        title: 'МОИ ВЕЩИ',\n        items: [\n          { id: 'favorites', label: 'Избранное', icon: 'heart' },\n          { id: 'furniture', label: 'Моя мебель', icon: 'box' },\n        ],\n      },\n    ]}\n    footerItems={[\n      { id: 'demorole', label: 'Демороль', icon: 'lock' },\n      { id: 'about', label: 'О магазине', icon: 'help' },\n      { id: 'reset', label: 'Сбросить демо', icon: 'redo' },\n    ]}\n    ariaLabel=\"Магазин\"\n    activeId=\"catalog\"\n  />\n);",
+          "template": [
+            "const ActiveItem = () => (\n  <NavigationBar",
+            {
+              "kind": "attr",
+              "arg": "sections",
+              "text": "\n    sections={[\n      {\n        id: 'shop',\n        title: 'МАГАЗИН',\n        items: [\n          { id: 'showcase', label: 'Витрина', icon: 'home' },\n          { id: 'catalog', label: 'Каталог', icon: 'grid' },\n          { id: 'sets', label: 'Наборы', icon: 'layers' },\n          { id: 'events', label: 'Ивенты и шоу', icon: 'movie' },\n        ],\n      },\n      {\n        id: 'collections',\n        title: 'ОСОБЫЕ КОЛЛЕКЦИИ',\n        items: [\n          { id: 'premium', label: 'Премиум', icon: 'pro' },\n          { id: 'closed', label: 'Закрытые', icon: 'lock' },\n        ],\n      },\n      {\n        id: 'mine',\n        title: 'МОИ ВЕЩИ',\n        items: [\n          { id: 'favorites', label: 'Избранное', icon: 'heart' },\n          { id: 'furniture', label: 'Моя мебель', icon: 'box' },\n        ],\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footerItems",
+              "text": "\n    footerItems={[\n      { id: 'demorole', label: 'Демороль', icon: 'lock' },\n      { id: 'about', label: 'О магазине', icon: 'help' },\n      { id: 'reset', label: 'Сбросить демо', icon: 'redo' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "ariaLabel",
+              "text": "\n    ariaLabel=\"Магазин\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "activeId",
+              "text": "\n    activeId=\"catalog\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "sections",
+                "footerItems",
+                "ariaLabel",
+                "activeId"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-navigationbar--org-items": {
+          "id": "components-navigationbar--org-items",
+          "name": "Org Items",
+          "snippet": "const OrgItems = () => (\n  <NavigationBar\n    sections={SECTIONS.map((section) =>\n      section.id === 'shop' ? { ...section, items: [...section.items, ORG_ITEM] } : section,\n    )}\n    footerItems={[\n      { id: 'demorole', label: 'Демороль', icon: 'lock' },\n      { id: 'about', label: 'О магазине', icon: 'help' },\n      { id: 'reset', label: 'Сбросить демо', icon: 'redo' },\n    ]}\n    ariaLabel=\"Магазин организации\"\n  />\n);",
+          "template": [
+            "const OrgItems = () => (\n  <NavigationBar",
+            {
+              "kind": "attr",
+              "arg": "sections",
+              "text": "\n    sections={SECTIONS.map((section) =>\n      section.id === 'shop' ? { ...section, items: [...section.items, ORG_ITEM] } : section,\n    )}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footerItems",
+              "text": "\n    footerItems={[\n      { id: 'demorole', label: 'Демороль', icon: 'lock' },\n      { id: 'about', label: 'О магазине', icon: 'help' },\n      { id: 'reset', label: 'Сбросить демо', icon: 'redo' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "ariaLabel",
+              "text": "\n    ariaLabel=\"Магазин организации\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "sections",
+                "footerItems",
+                "ariaLabel"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `SECTIONS`, `ORG_ITEM` could not be resolved statically."
+        },
+        "components-navigationbar--without-footer": {
+          "id": "components-navigationbar--without-footer",
+          "name": "Without Footer",
+          "snippet": "const WithoutFooter = () => (\n  <NavigationBar\n    sections={[\n      {\n        id: 'shop',\n        title: 'МАГАЗИН',\n        items: [\n          { id: 'showcase', label: 'Витрина', icon: 'home' },\n          { id: 'catalog', label: 'Каталог', icon: 'grid' },\n          { id: 'sets', label: 'Наборы', icon: 'layers' },\n          { id: 'events', label: 'Ивенты и шоу', icon: 'movie' },\n        ],\n      },\n      {\n        id: 'collections',\n        title: 'ОСОБЫЕ КОЛЛЕКЦИИ',\n        items: [\n          { id: 'premium', label: 'Премиум', icon: 'pro' },\n          { id: 'closed', label: 'Закрытые', icon: 'lock' },\n        ],\n      },\n      {\n        id: 'mine',\n        title: 'МОИ ВЕЩИ',\n        items: [\n          { id: 'favorites', label: 'Избранное', icon: 'heart' },\n          { id: 'furniture', label: 'Моя мебель', icon: 'box' },\n        ],\n      },\n    ]}\n    footerItems={[]}\n    ariaLabel=\"Магазин\"\n  />\n);",
+          "template": [
+            "const WithoutFooter = () => (\n  <NavigationBar",
+            {
+              "kind": "attr",
+              "arg": "sections",
+              "text": "\n    sections={[\n      {\n        id: 'shop',\n        title: 'МАГАЗИН',\n        items: [\n          { id: 'showcase', label: 'Витрина', icon: 'home' },\n          { id: 'catalog', label: 'Каталог', icon: 'grid' },\n          { id: 'sets', label: 'Наборы', icon: 'layers' },\n          { id: 'events', label: 'Ивенты и шоу', icon: 'movie' },\n        ],\n      },\n      {\n        id: 'collections',\n        title: 'ОСОБЫЕ КОЛЛЕКЦИИ',\n        items: [\n          { id: 'premium', label: 'Премиум', icon: 'pro' },\n          { id: 'closed', label: 'Закрытые', icon: 'lock' },\n        ],\n      },\n      {\n        id: 'mine',\n        title: 'МОИ ВЕЩИ',\n        items: [\n          { id: 'favorites', label: 'Избранное', icon: 'heart' },\n          { id: 'furniture', label: 'Моя мебель', icon: 'box' },\n        ],\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footerItems",
+              "text": "\n    footerItems={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "ariaLabel",
+              "text": "\n    ariaLabel=\"Магазин\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "sections",
+                "footerItems",
+                "ariaLabel"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-navigationbar--disabled-item": {
+          "id": "components-navigationbar--disabled-item",
+          "name": "Disabled Item",
+          "snippet": "const DisabledItem = () => (\n  <NavigationBar\n    sections={SECTIONS.map((section) =>\n      section.id === 'collections'\n        ? {\n            ...section,\n            items: section.items.map((item) =>\n              item.id === 'closed' ? { ...item, disabled: true } : item,\n            ),\n          }\n        : section,\n    )}\n    footerItems={[\n      { id: 'demorole', label: 'Демороль', icon: 'lock' },\n      { id: 'about', label: 'О магазине', icon: 'help' },\n      { id: 'reset', label: 'Сбросить демо', icon: 'redo' },\n    ]}\n    ariaLabel=\"Магазин\"\n  />\n);",
+          "template": [
+            "const DisabledItem = () => (\n  <NavigationBar",
+            {
+              "kind": "attr",
+              "arg": "sections",
+              "text": "\n    sections={SECTIONS.map((section) =>\n      section.id === 'collections'\n        ? {\n            ...section,\n            items: section.items.map((item) =>\n              item.id === 'closed' ? { ...item, disabled: true } : item,\n            ),\n          }\n        : section,\n    )}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footerItems",
+              "text": "\n    footerItems={[\n      { id: 'demorole', label: 'Демороль', icon: 'lock' },\n      { id: 'about', label: 'О магазине', icon: 'help' },\n      { id: 'reset', label: 'Сбросить демо', icon: 'redo' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "ariaLabel",
+              "text": "\n    ariaLabel=\"Магазин\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "sections",
+                "footerItems",
+                "ariaLabel"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `SECTIONS` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

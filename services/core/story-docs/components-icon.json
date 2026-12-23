@@ -1,0 +1,359 @@
+{
+  "components": {
+    "components-icon": {
+      "id": "components-icon",
+      "name": "Icon",
+      "path": "./src/components/icon/Icon.stories.tsx",
+      "import": "import { Icon } from './Icon';",
+      "stories": {
+        "components-icon--default": {
+          "id": "components-icon--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Icon name=\"heart\" variant=\"plain\" size=\"xl\" />;",
+          "template": [
+            "const Default = () => <Icon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"heart\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"plain\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"xl\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "variant",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-icon--sizes": {
+          "id": "components-icon--sizes",
+          "name": "Sizes",
+          "snippet": "const Sizes = () => (\n  <div style={{ ...row, gap: '20rem' }}>\n    {(['xs', 'sm', 'md', 'lg', 'xl', 'xxl'] as IconSize[]).map((size) => (\n      <Icon key={size} name=\"heart\" size={size} className=\"k-icon--secondary\" />\n    ))}\n  </div>\n);",
+          "template": [
+            "const Sizes = () => (\n  <div style={{ ...row, gap: '20rem' }}>\n    {(['xs', 'sm', 'md', 'lg', 'xl', 'xxl'] as IconSize[]).map((size) => (\n      <Icon key={size} name=\"heart\" size={size} className=\"k-icon--secondary\" />\n    ))}\n  </div>\n);"
+          ]
+        },
+        "components-icon--gallery": {
+          "id": "components-icon--gallery",
+          "name": "Gallery",
+          "snippet": "const Gallery = () => (\n  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(14, 21rem)', gap: '16rem' }}>\n    {KIT_ICON_NAMES.map((name) => (\n      <Icon key={name} name={name} size=\"xl\" className=\"k-icon--secondary\" />\n    ))}\n  </div>\n);",
+          "template": [
+            "const Gallery = () => (\n  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(14, 21rem)', gap: '16rem' }}>\n    {KIT_ICON_NAMES.map((name) => (\n      <Icon key={name} name={name} size=\"xl\" className=\"k-icon--secondary\" />\n    ))}\n  </div>\n);"
+          ]
+        },
+        "components-icon--control-default": {
+          "id": "components-icon--control-default",
+          "name": "Control Default",
+          "snippet": "const ControlDefault = () => (\n  <Icon name=\"cart\" variant=\"default\" shape=\"square\" aria-label=\"В корзину\" />\n);",
+          "template": [
+            "const ControlDefault = () => (\n  <Icon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"cart\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"default\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "shape",
+              "text": " shape=\"square\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"В корзину\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "variant",
+                "shape",
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-icon--control-circle": {
+          "id": "components-icon--control-circle",
+          "name": "Control Circle",
+          "snippet": "const ControlCircle = () => (\n  <Icon name=\"exit\" variant=\"default\" shape=\"circle\" aria-label=\"Закрыть\" />\n);",
+          "template": [
+            "const ControlCircle = () => (\n  <Icon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"exit\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"default\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "shape",
+              "text": " shape=\"circle\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Закрыть\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "variant",
+                "shape",
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-icon--control-active": {
+          "id": "components-icon--control-active",
+          "name": "Control Active",
+          "snippet": "const ControlActive = () => (\n  <Icon name=\"heart\" variant=\"active\" shape=\"circle\" aria-label=\"В избранное\" />\n);",
+          "template": [
+            "const ControlActive = () => (\n  <Icon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"heart\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"active\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "shape",
+              "text": " shape=\"circle\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"В избранное\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "variant",
+                "shape",
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-icon--control-primary": {
+          "id": "components-icon--control-primary",
+          "name": "Control Primary",
+          "snippet": "const ControlPrimary = () => (\n  <Icon name=\"check\" variant=\"primary\" shape=\"square\" aria-label=\"Выбрано\" />\n);",
+          "template": [
+            "const ControlPrimary = () => (\n  <Icon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"check\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"primary\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "shape",
+              "text": " shape=\"square\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Выбрано\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "variant",
+                "shape",
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-icon--control-ghost": {
+          "id": "components-icon--control-ghost",
+          "name": "Control Ghost",
+          "snippet": "const ControlGhost = () => (\n  <Icon name=\"plus\" variant=\"ghost\" shape=\"square\" aria-label=\"Добавить\" />\n);",
+          "template": [
+            "const ControlGhost = () => (\n  <Icon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"plus\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"ghost\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "shape",
+              "text": " shape=\"square\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Добавить\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "variant",
+                "shape",
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-icon--control-disabled": {
+          "id": "components-icon--control-disabled",
+          "name": "Control Disabled",
+          "snippet": "const ControlDisabled = () => (\n  <Icon\n    name=\"trash\"\n    variant=\"default\"\n    shape=\"square\"\n    aria-label=\"Удалить\"\n    disabled\n  />\n);",
+          "template": [
+            "const ControlDisabled = () => (\n  <Icon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"trash\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"default\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "shape",
+              "text": "\n    shape=\"square\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Удалить\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "variant",
+                "shape",
+                "aria-label",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-icon--controls-row": {
+          "id": "components-icon--controls-row",
+          "name": "Controls Row",
+          "snippet": "const ControlsRow = () => (\n  <div style={{ display: 'flex', gap: '10rem', alignItems: 'center' }}>\n    <Icon variant=\"active\" shape=\"circle\" name=\"heart\" aria-label=\"В избранное\" />\n    <Icon variant=\"default\" name=\"cart\" aria-label=\"В корзину\" />\n    <Icon variant=\"default\" name=\"diag\" aria-label=\"Сравнить\" />\n    <Icon variant=\"default\" name=\"right\" aria-label=\"Далее\" />\n    <Icon variant=\"primary\" name=\"check\" aria-label=\"Выбрано\" />\n    <Icon variant=\"default\" shape=\"circle\" name=\"exit\" aria-label=\"Закрыть\" />\n    <Icon variant=\"default\" name=\"expand\" aria-label=\"Развернуть\" />\n    <Icon variant=\"default\" name=\"left\" aria-label=\"Назад\" />\n    <Icon variant=\"default\" name=\"plus\" aria-label=\"Добавить\" />\n    <Icon variant=\"default\" name=\"trash\" aria-label=\"Удалить\" />\n  </div>\n);",
+          "template": [
+            "const ControlsRow = () => (\n  <div style={{ display: 'flex', gap: '10rem', alignItems: 'center' }}>\n    <Icon variant=\"active\" shape=\"circle\" name=\"heart\" aria-label=\"В избранное\" />\n    <Icon variant=\"default\" name=\"cart\" aria-label=\"В корзину\" />\n    <Icon variant=\"default\" name=\"diag\" aria-label=\"Сравнить\" />\n    <Icon variant=\"default\" name=\"right\" aria-label=\"Далее\" />\n    <Icon variant=\"primary\" name=\"check\" aria-label=\"Выбрано\" />\n    <Icon variant=\"default\" shape=\"circle\" name=\"exit\" aria-label=\"Закрыть\" />\n    <Icon variant=\"default\" name=\"expand\" aria-label=\"Развернуть\" />\n    <Icon variant=\"default\" name=\"left\" aria-label=\"Назад\" />\n    <Icon variant=\"default\" name=\"plus\" aria-label=\"Добавить\" />\n    <Icon variant=\"default\" name=\"trash\" aria-label=\"Удалить\" />\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

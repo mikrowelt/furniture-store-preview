@@ -1,0 +1,31 @@
+{
+  "components": {
+    "pages-purchaseoptions": {
+      "id": "pages-purchaseoptions",
+      "name": "PurchaseOptionsScreen",
+      "path": "./src/pages/purchase-options.stories.tsx",
+      "import": "import { AwardReward } from '../components/award-reward/AwardReward';\nimport { CompositionList } from '../components/composition-list/CompositionList';\nimport { PriceRow } from '../components/price-row/PriceRow';\nimport { ProductDetailCard, ProductDetailDivider } from '../components/product-detail-card/ProductDetailCard';\nimport { ProductVariants } from '../components/product-variants/ProductVariants';\nimport { PurchaseOption } from '../components/purchase-option/PurchaseOption';",
+      "stories": {
+        "pages-purchaseoptions--purchase-options": {
+          "id": "pages-purchaseoptions--purchase-options",
+          "name": "Purchase Options",
+          "snippet": "const PurchaseOptions = () => <PurchaseOption />;",
+          "template": [
+            "const PurchaseOptions = () => <PurchaseOption",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Kit/10 «Награды и варианты покупки» — rewards, rent, sets and item states in one 1440×960 page."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

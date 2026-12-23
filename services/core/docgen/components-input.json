@@ -1,0 +1,456 @@
+{
+  "components": {
+    "components-input": {
+      "id": "components-input",
+      "path": "./src/components/input/Input.stories.tsx",
+      "name": "Input",
+      "description": "HUD V2 / Input Field — white 36rem field (12rem radius, 12rem padding,\n8rem gap, 14/18 text) with label, hint, error, leading icon and clear action.\nBEM block: `.k-input`, elements `__label` / `__field` / `__leading` / `__control` / `__clear` / `__hint` / `__error`,\nmodifiers `--error` / `--disabled`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Input",
+        "exportName": "Input",
+        "filePath": "src/components/input/Input.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/Input.tsx"
+              }
+            ]
+          },
+          "hint": {
+            "name": "hint",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/Input.tsx"
+              }
+            ]
+          },
+          "error": {
+            "name": "error",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/Input.tsx"
+              }
+            ]
+          },
+          "leadingIcon": {
+            "name": "leadingIcon",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ar\" | \"back\" | \"bag\" | \"bath\" | \"bed\" | \"box\" | \"cart\" | \"check\" | \"check-bold\" | \"clock\" | \"desk\" | \"diag\" | \"down\" | \"exit\" | \"expand\" | \"eye\" | \"filter\" | \"fork\" | \"grid\" | \"heart\" | \"heart-filled\" | \"help\" | \"home\" | \"layers\" | \"left\" | \"light\" | \"lock\" | \"menu\" | \"min\" | \"minus\" | \"movie\" | \"pan\" | \"pin\" | \"plant\" | \"plus\" | \"plus-bold\" | \"pro\" | \"redo\" | \"right\" | \"search\" | \"sofa\" | \"star\" | \"trash\" | \"trophy\" | \"tv\" | \"wallet\"",
+              "value": [
+                {
+                  "value": "\"ar\""
+                },
+                {
+                  "value": "\"back\""
+                },
+                {
+                  "value": "\"bag\""
+                },
+                {
+                  "value": "\"bath\""
+                },
+                {
+                  "value": "\"bed\""
+                },
+                {
+                  "value": "\"box\""
+                },
+                {
+                  "value": "\"cart\""
+                },
+                {
+                  "value": "\"check\""
+                },
+                {
+                  "value": "\"check-bold\""
+                },
+                {
+                  "value": "\"clock\""
+                },
+                {
+                  "value": "\"desk\""
+                },
+                {
+                  "value": "\"diag\""
+                },
+                {
+                  "value": "\"down\""
+                },
+                {
+                  "value": "\"exit\""
+                },
+                {
+                  "value": "\"expand\""
+                },
+                {
+                  "value": "\"eye\""
+                },
+                {
+                  "value": "\"filter\""
+                },
+                {
+                  "value": "\"fork\""
+                },
+                {
+                  "value": "\"grid\""
+                },
+                {
+                  "value": "\"heart\""
+                },
+                {
+                  "value": "\"heart-filled\""
+                },
+                {
+                  "value": "\"help\""
+                },
+                {
+                  "value": "\"home\""
+                },
+                {
+                  "value": "\"layers\""
+                },
+                {
+                  "value": "\"left\""
+                },
+                {
+                  "value": "\"light\""
+                },
+                {
+                  "value": "\"lock\""
+                },
+                {
+                  "value": "\"menu\""
+                },
+                {
+                  "value": "\"min\""
+                },
+                {
+                  "value": "\"minus\""
+                },
+                {
+                  "value": "\"movie\""
+                },
+                {
+                  "value": "\"pan\""
+                },
+                {
+                  "value": "\"pin\""
+                },
+                {
+                  "value": "\"plant\""
+                },
+                {
+                  "value": "\"plus\""
+                },
+                {
+                  "value": "\"plus-bold\""
+                },
+                {
+                  "value": "\"pro\""
+                },
+                {
+                  "value": "\"redo\""
+                },
+                {
+                  "value": "\"right\""
+                },
+                {
+                  "value": "\"search\""
+                },
+                {
+                  "value": "\"sofa\""
+                },
+                {
+                  "value": "\"star\""
+                },
+                {
+                  "value": "\"trash\""
+                },
+                {
+                  "value": "\"trophy\""
+                },
+                {
+                  "value": "\"tv\""
+                },
+                {
+                  "value": "\"wallet\""
+                }
+              ]
+            },
+            "description": "Leading 18rem glyph, e.g. `search`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/Input.tsx"
+              }
+            ]
+          },
+          "clearable": {
+            "name": "clearable",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Show a clear button while the field has a value.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/Input.tsx"
+              }
+            ]
+          },
+          "onClear": {
+            "name": "onClear",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/Input.tsx"
+              }
+            ]
+          },
+          "onValueChange": {
+            "name": "onValueChange",
+            "required": false,
+            "type": {
+              "name": "(value: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/Input.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes",
+              "InputHTMLAttributes"
+            ],
+            "count": 308
+          }
+        ]
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "hint": {
+          "name": "hint",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "error": {
+          "name": "error",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "leadingIcon": {
+          "name": "leadingIcon",
+          "description": "Leading 18rem glyph, e.g. `search`.",
+          "type": {
+            "required": false,
+            "raw": "\"ar\" | \"back\" | \"bag\" | \"bath\" | \"bed\" | \"box\" | \"cart\" | \"check\" | \"check-bold\" | \"clock\" | \"desk\" | \"diag\" | \"down\" | \"exit\" | \"expand\" | \"eye\" | \"filter\" | \"fork\" | \"grid\" | \"heart\" | \"heart-filled\" | \"help\" | \"home\" | \"layers\" | \"left\" | \"light\" | \"lock\" | \"menu\" | \"min\" | \"minus\" | \"movie\" | \"pan\" | \"pin\" | \"plant\" | \"plus\" | \"plus-bold\" | \"pro\" | \"redo\" | \"right\" | \"search\" | \"sofa\" | \"star\" | \"trash\" | \"trophy\" | \"tv\" | \"wallet\"",
+            "name": "enum",
+            "value": [
+              "ar",
+              "back",
+              "bag",
+              "bath",
+              "bed",
+              "box",
+              "cart",
+              "check",
+              "check-bold",
+              "clock",
+              "desk",
+              "diag",
+              "down",
+              "exit",
+              "expand",
+              "eye",
+              "filter",
+              "fork",
+              "grid",
+              "heart",
+              "heart-filled",
+              "help",
+              "home",
+              "layers",
+              "left",
+              "light",
+              "lock",
+              "menu",
+              "min",
+              "minus",
+              "movie",
+              "pan",
+              "pin",
+              "plant",
+              "plus",
+              "plus-bold",
+              "pro",
+              "redo",
+              "right",
+              "search",
+              "sofa",
+              "star",
+              "trash",
+              "trophy",
+              "tv",
+              "wallet"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ar\" | \"back\" | \"bag\" | \"bath\" | \"bed\" | \"box\" | \"cart\" | \"check\" | \"check-bold\" | \"clock\" | \"desk\" | \"diag\" | \"down\" | \"exit\" | \"expand\" | \"eye\" | \"filter\" | \"fork\" | \"grid\" | \"heart\" | \"heart-filled\" | \"help\" | \"home\" | \"layers\" | \"left\" | \"light\" | \"lock\" | \"menu\" | \"min\" | \"minus\" | \"movie\" | \"pan\" | \"pin\" | \"plant\" | \"plus\" | \"plus-bold\" | \"pro\" | \"redo\" | \"right\" | \"search\" | \"sofa\" | \"star\" | \"trash\" | \"trophy\" | \"tv\" | \"wallet\""
+            }
+          }
+        },
+        "clearable": {
+          "name": "clearable",
+          "description": "Show a clear button while the field has a value.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onClear": {
+          "name": "onClear",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onValueChange": {
+          "name": "onValueChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: string) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

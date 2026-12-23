@@ -1,0 +1,137 @@
+{
+  "components": {
+    "components-furniturelist": {
+      "id": "components-furniturelist",
+      "path": "./src/components/furniture-list/FurnitureList.stories.tsx",
+      "name": "FurnitureList",
+      "description": "BEM block: `.k-furniture-list`.\nVertical stack of `FurnitureListItem` rows with a 10rem gap (Kit/08 «List»).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "FurnitureList",
+        "exportName": "FurnitureList",
+        "filePath": "src/components/furniture-list/FurnitureList.tsx",
+        "props": {
+          "items": {
+            "name": "items",
+            "required": false,
+            "type": {
+              "name": "FurnitureListItemProps[]",
+              "element": {
+                "name": "FurnitureListItemProps"
+              }
+            },
+            "description": "Owned furniture rows. Ignored when `children` are given.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FurnitureListProps",
+              "fileName": "src/components/furniture-list/FurnitureList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FurnitureListProps",
+                "fileName": "src/components/furniture-list/FurnitureList.tsx"
+              }
+            ]
+          },
+          "empty": {
+            "name": "empty",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Rendered instead of the rows when the list is empty.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FurnitureListProps",
+              "fileName": "src/components/furniture-list/FurnitureList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FurnitureListProps",
+                "fileName": "src/components/furniture-list/FurnitureList.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FurnitureListProps",
+              "fileName": "src/components/furniture-list/FurnitureList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FurnitureListProps",
+                "fileName": "src/components/furniture-list/FurnitureList.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes"
+            ],
+            "count": 277
+          }
+        ]
+      },
+      "argTypes": {
+        "items": {
+          "name": "items",
+          "description": "Owned furniture rows. Ignored when `children` are given.",
+          "type": {
+            "required": false,
+            "raw": "FurnitureListItemProps[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "FurnitureListItemProps"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "FurnitureListItemProps[]"
+            }
+          }
+        },
+        "empty": {
+          "name": "empty",
+          "description": "Rendered instead of the rows when the list is empty.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

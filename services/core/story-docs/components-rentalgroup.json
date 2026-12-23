@@ -1,0 +1,136 @@
+{
+  "components": {
+    "components-rentalgroup": {
+      "id": "components-rentalgroup",
+      "name": "RentalGroup",
+      "path": "./src/components/rental-group/RentalGroup.stories.tsx",
+      "import": "import { FurnitureList } from '../furniture-list/FurnitureList';\nimport { RentalGroup } from './RentalGroup';",
+      "stories": {
+        "components-rentalgroup--default": {
+          "id": "components-rentalgroup--default",
+          "name": "Default",
+          "snippet": "const Default = () => <RentalGroup\n  title=\"Открытый микрофон\"\n  meta=\"Сцена кампуса · до 23 дек. 2026, 16:20\"\n  returnLabel=\"Вернуть досрочно\"\n>\n  <FurnitureList items={rentalItems} />\n</RentalGroup>;",
+          "template": [
+            "const Default = () => <RentalGroup",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Открытый микрофон\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n  meta=\"Сцена кампуса · до 23 дек. 2026, 16:20\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "returnLabel",
+              "text": "\n  returnLabel=\"Вернуть досрочно\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "meta",
+                "returnLabel",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <FurnitureList items={rentalItems} />\n</RentalGroup>;"
+          ],
+          "description": "Active rental set with its seven items."
+        },
+        "components-rentalgroup--without-return": {
+          "id": "components-rentalgroup--without-return",
+          "name": "Without Return",
+          "snippet": "const WithoutReturn = () => <RentalGroup\n  title=\"Открытый микрофон\"\n  meta=\"Сцена кампуса · до 23 дек. 2026, 16:20\"\n  returnLabel={null}\n>\n  <FurnitureList items={rentalItems.slice(0, 2)} />\n</RentalGroup>;",
+          "template": [
+            "const WithoutReturn = () => <RentalGroup",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Открытый микрофон\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n  meta=\"Сцена кампуса · до 23 дек. 2026, 16:20\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "returnLabel",
+              "text": "\n  returnLabel={null}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "meta",
+                "returnLabel",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <FurnitureList items={rentalItems.slice(0, 2)} />\n</RentalGroup>;"
+          ],
+          "description": "Heading and term only — without the early-return link."
+        },
+        "components-rentalgroup--without-meta": {
+          "id": "components-rentalgroup--without-meta",
+          "name": "Without Meta",
+          "snippet": "const WithoutMeta = () => <RentalGroup\n  title=\"Открытый микрофон\"\n  meta={undefined}\n  returnLabel=\"Вернуть досрочно\"\n>\n  <FurnitureList items={rentalItems.slice(0, 1)} />\n</RentalGroup>;",
+          "template": [
+            "const WithoutMeta = () => <RentalGroup",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Открытый микрофон\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n  meta={undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "returnLabel",
+              "text": "\n  returnLabel=\"Вернуть досрочно\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "meta",
+                "returnLabel",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <FurnitureList items={rentalItems.slice(0, 1)} />\n</RentalGroup>;"
+          ],
+          "description": "Heading without the term line."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

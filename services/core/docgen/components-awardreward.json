@@ -1,0 +1,252 @@
+{
+  "components": {
+    "components-awardreward": {
+      "id": "components-awardreward",
+      "path": "./src/components/award-reward/AwardReward.stories.tsx",
+      "name": "AwardReward",
+      "description": "BEM block: `.k-award-reward`, elements `__head` / `__icon` / `__title` / `__description` / `__progress`;\nmodifiers `--progress` / `--complete` / `--archived`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "AwardReward",
+        "exportName": "AwardReward",
+        "filePath": "src/components/award-reward/AwardReward.tsx",
+        "props": {
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Reward title, e.g. «Кубок кампуса».",
+            "defaultValue": null,
+            "parent": {
+              "name": "AwardRewardProps",
+              "fileName": "src/components/award-reward/AwardReward.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AwardRewardProps",
+                "fileName": "src/components/award-reward/AwardReward.tsx"
+              }
+            ]
+          },
+          "description": {
+            "name": "description",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "How the reward is earned.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AwardRewardProps",
+              "fileName": "src/components/award-reward/AwardReward.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AwardRewardProps",
+                "fileName": "src/components/award-reward/AwardReward.tsx"
+              }
+            ]
+          },
+          "progress": {
+            "name": "progress",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Amber progress line, e.g. «Победы в финале · 0 / 1».",
+            "defaultValue": null,
+            "parent": {
+              "name": "AwardRewardProps",
+              "fileName": "src/components/award-reward/AwardReward.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AwardRewardProps",
+                "fileName": "src/components/award-reward/AwardReward.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"progress\" | \"complete\" | \"archived\"",
+              "value": [
+                {
+                  "value": "\"progress\""
+                },
+                {
+                  "value": "\"complete\""
+                },
+                {
+                  "value": "\"archived\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'progress'"
+            },
+            "parent": {
+              "name": "AwardRewardProps",
+              "fileName": "src/components/award-reward/AwardReward.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AwardRewardProps",
+                "fileName": "src/components/award-reward/AwardReward.tsx"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Override the trophy glyph.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AwardRewardProps",
+              "fileName": "src/components/award-reward/AwardReward.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AwardRewardProps",
+                "fileName": "src/components/award-reward/AwardReward.tsx"
+              }
+            ]
+          },
+          "iconSrc": {
+            "name": "iconSrc",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "new URL('./assets/trophy.svg', import.meta.url).href"
+            },
+            "parent": {
+              "name": "AwardRewardProps",
+              "fileName": "src/components/award-reward/AwardReward.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AwardRewardProps",
+                "fileName": "src/components/award-reward/AwardReward.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes"
+            ],
+            "count": 277
+          }
+        ]
+      },
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "description": "Reward title, e.g. «Кубок кампуса».",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "description": {
+          "name": "description",
+          "description": "How the reward is earned.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "progress": {
+          "name": "progress",
+          "description": "Amber progress line, e.g. «Победы в финале · 0 / 1».",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"progress\" | \"complete\" | \"archived\"",
+            "name": "enum",
+            "value": [
+              "progress",
+              "complete",
+              "archived"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"progress\" | \"complete\" | \"archived\""
+            },
+            "defaultValue": {
+              "summary": "'progress'"
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "Override the trophy glyph.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "iconSrc": {
+          "name": "iconSrc",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "new URL('./assets/trophy.svg', import.meta.url).href"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,362 @@
+{
+  "components": {
+    "components-orderresult": {
+      "id": "components-orderresult",
+      "name": "OrderResult",
+      "path": "./src/components/order-result/OrderResult.stories.tsx",
+      "import": "import { OrderResult } from './OrderResult';",
+      "stories": {
+        "components-orderresult--confirm-single": {
+          "id": "components-orderresult--confirm-single",
+          "name": "Confirm Single",
+          "snippet": "const ConfirmSingle = () => (\n  <OrderResult\n    variant=\"confirm\"\n    eyebrow=\"ИГРОВЫЕ ДЕНЬГИ\"\n    title=\"Подтвердить покупку\"\n    items={[CHAIR_ITEM]}\n    totalLabel=\"Итого\"\n    totalValue=\"1 450 $\"\n    balanceLabel=\"Баланс после покупки\"\n    balanceValue=\"27 050 $\"\n    actions={[{ label: 'Купить за 1 450 $', variant: 'primary' }]}\n  />\n);",
+          "template": [
+            "const ConfirmSingle = () => (\n  <OrderResult",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"confirm\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "eyebrow",
+              "text": "\n    eyebrow=\"ИГРОВЫЕ ДЕНЬГИ\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Подтвердить покупку\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[CHAIR_ITEM]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalLabel",
+              "text": "\n    totalLabel=\"Итого\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalValue",
+              "text": "\n    totalValue=\"1 450 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "balanceLabel",
+              "text": "\n    balanceLabel=\"Баланс после покупки\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "balanceValue",
+              "text": "\n    balanceValue=\"27 050 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actions",
+              "text": "\n    actions={[{ label: 'Купить за 1 450 $', variant: 'primary' }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "eyebrow",
+                "title",
+                "items",
+                "totalLabel",
+                "totalValue",
+                "balanceLabel",
+                "balanceValue",
+                "actions"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `CHAIR_ITEM` could not be resolved statically."
+        },
+        "components-orderresult--confirm-set": {
+          "id": "components-orderresult--confirm-set",
+          "name": "Confirm Set",
+          "snippet": "const ConfirmSet = () => (\n  <OrderResult\n    variant=\"confirm\"\n    eyebrow=\"ИГРОВЫЕ ДЕНЬГИ\"\n    title=\"Подтвердить покупку\"\n    items={[\n      { id: 'sofa', image: sofa, imageAlt: 'Диван «Санд»', title: 'Диван «Санд»', meta: 'Диваны · 1 шт.', price: '3 200 $' },\n      { id: 'chair', image: chair, imageAlt: 'Кресло «Манго»', title: 'Кресло «Манго»', meta: 'Кресла · 1 шт.', price: '1 450 $' },\n      { id: 'table', image: coffeeTable, imageAlt: 'Столик «Ритм»', title: 'Столик «Ритм»', meta: 'Журнальные столы · 1 шт.', price: '980 $' },\n      { id: 'lamp', image: floorLamp, imageAlt: 'Торшер «Луна»', title: 'Торшер «Луна»', meta: 'Торшеры · 1 шт.', price: '740 $' },\n      { id: 'rug', image: rug, imageAlt: 'Ковёр «Дюна»', title: 'Ковёр «Дюна»', meta: 'Ковры · 1 шт.', price: '750 $' },\n      { id: 'plant', image: plant, imageAlt: 'Стрелиция', title: 'Стрелиция', meta: 'Комнатные растения · 1 шт.', price: '480 $' },\n      { id: 'poster-dunes', image: posterDunes, imageAlt: 'Постер «Дюны»', title: 'Постер «Дюны»', meta: 'Картины и постеры · 1 шт.', price: '310 $' },\n      { id: 'poster-orbits', image: posterOrbits, imageAlt: 'Постер «Орбиты»', title: 'Постер «Орбиты»', meta: 'Картины и постеры · 1 шт.', price: '310 $' },\n      { id: 'vase', image: vase, imageAlt: 'Ваза «Кольцо»', title: 'Ваза «Кольцо»', meta: 'Вазы · 1 шт.', price: '250 $' },\n      { id: 'book', image: book, imageAlt: 'Альбомы по искусству', title: 'Альбомы по искусству', meta: 'Книги · 1 шт.', price: '140 $' },\n    ]}\n    totalLabel=\"Итого\"\n    totalValue=\"7 749 $\"\n    balanceLabel=\"Баланс после покупки\"\n    balanceValue=\"20 751 $\"\n    actions={[{ label: 'Купить за 7 749 $', variant: 'primary' }]}\n    subtitle=\"Тёплый модерн · 10 предметов\"\n    discount={{ label: 'Скидка за набор', value: '−861 $' }}\n  />\n);",
+          "template": [
+            "const ConfirmSet = () => (\n  <OrderResult",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"confirm\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "eyebrow",
+              "text": "\n    eyebrow=\"ИГРОВЫЕ ДЕНЬГИ\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Подтвердить покупку\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { id: 'sofa', image: sofa, imageAlt: 'Диван «Санд»', title: 'Диван «Санд»', meta: 'Диваны · 1 шт.', price: '3 200 $' },\n      { id: 'chair', image: chair, imageAlt: 'Кресло «Манго»', title: 'Кресло «Манго»', meta: 'Кресла · 1 шт.', price: '1 450 $' },\n      { id: 'table', image: coffeeTable, imageAlt: 'Столик «Ритм»', title: 'Столик «Ритм»', meta: 'Журнальные столы · 1 шт.', price: '980 $' },\n      { id: 'lamp', image: floorLamp, imageAlt: 'Торшер «Луна»', title: 'Торшер «Луна»', meta: 'Торшеры · 1 шт.', price: '740 $' },\n      { id: 'rug', image: rug, imageAlt: 'Ковёр «Дюна»', title: 'Ковёр «Дюна»', meta: 'Ковры · 1 шт.', price: '750 $' },\n      { id: 'plant', image: plant, imageAlt: 'Стрелиция', title: 'Стрелиция', meta: 'Комнатные растения · 1 шт.', price: '480 $' },\n      { id: 'poster-dunes', image: posterDunes, imageAlt: 'Постер «Дюны»', title: 'Постер «Дюны»', meta: 'Картины и постеры · 1 шт.', price: '310 $' },\n      { id: 'poster-orbits', image: posterOrbits, imageAlt: 'Постер «Орбиты»', title: 'Постер «Орбиты»', meta: 'Картины и постеры · 1 шт.', price: '310 $' },\n      { id: 'vase', image: vase, imageAlt: 'Ваза «Кольцо»', title: 'Ваза «Кольцо»', meta: 'Вазы · 1 шт.', price: '250 $' },\n      { id: 'book', image: book, imageAlt: 'Альбомы по искусству', title: 'Альбомы по искусству', meta: 'Книги · 1 шт.', price: '140 $' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalLabel",
+              "text": "\n    totalLabel=\"Итого\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalValue",
+              "text": "\n    totalValue=\"7 749 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "balanceLabel",
+              "text": "\n    balanceLabel=\"Баланс после покупки\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "balanceValue",
+              "text": "\n    balanceValue=\"20 751 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actions",
+              "text": "\n    actions={[{ label: 'Купить за 7 749 $', variant: 'primary' }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "subtitle",
+              "text": "\n    subtitle=\"Тёплый модерн · 10 предметов\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "discount",
+              "text": "\n    discount={{ label: 'Скидка за набор', value: '−861 $' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "eyebrow",
+                "title",
+                "items",
+                "totalLabel",
+                "totalValue",
+                "balanceLabel",
+                "balanceValue",
+                "actions",
+                "subtitle",
+                "discount"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `sofa`, `chair`, `coffeeTable`, `floorLamp`, `rug`, `plant`, `posterDunes`, `posterOrbits`, `vase`, `book` could not be resolved statically."
+        },
+        "components-orderresult--insufficient": {
+          "id": "components-orderresult--insufficient",
+          "name": "Insufficient",
+          "snippet": "const Insufficient = () => (\n  <OrderResult\n    variant=\"insufficient\"\n    eyebrow=\"ИГРОВЫЕ ДЕНЬГИ\"\n    title=\"Не хватает денег\"\n    items={[\n      {\n        id: 'sofa-10',\n        image: sofa,\n        imageAlt: 'Диван «Санд»',\n        title: 'Диван «Санд»',\n        meta: 'Диваны · 10 шт.',\n        price: '32 000 $',\n      },\n    ]}\n    totalLabel=\"Сумма заказа\"\n    totalValue=\"32 000 $\"\n    balanceLabel=\"Сейчас на счету\"\n    balanceValue=\"28 500 $\"\n    actions={[\n      { label: 'Изменить заказ', variant: 'primary' },\n      { label: 'По карману', variant: 'secondary' },\n    ]}\n    note=\"Не хватает 3 500 $. Измени состав заказа или выбери другие предметы. Деньги не списаны.\"\n  />\n);",
+          "template": [
+            "const Insufficient = () => (\n  <OrderResult",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"insufficient\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "eyebrow",
+              "text": "\n    eyebrow=\"ИГРОВЫЕ ДЕНЬГИ\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Не хватает денег\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      {\n        id: 'sofa-10',\n        image: sofa,\n        imageAlt: 'Диван «Санд»',\n        title: 'Диван «Санд»',\n        meta: 'Диваны · 10 шт.',\n        price: '32 000 $',\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalLabel",
+              "text": "\n    totalLabel=\"Сумма заказа\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalValue",
+              "text": "\n    totalValue=\"32 000 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "balanceLabel",
+              "text": "\n    balanceLabel=\"Сейчас на счету\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "balanceValue",
+              "text": "\n    balanceValue=\"28 500 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actions",
+              "text": "\n    actions={[\n      { label: 'Изменить заказ', variant: 'primary' },\n      { label: 'По карману', variant: 'secondary' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "note",
+              "text": "\n    note=\"Не хватает 3 500 $. Измени состав заказа или выбери другие предметы. Деньги не списаны.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "eyebrow",
+                "title",
+                "items",
+                "totalLabel",
+                "totalValue",
+                "balanceLabel",
+                "balanceValue",
+                "actions",
+                "note"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `sofa` could not be resolved statically."
+        },
+        "components-orderresult--confirm-disabled": {
+          "id": "components-orderresult--confirm-disabled",
+          "name": "Confirm Disabled",
+          "snippet": "const ConfirmDisabled = () => (\n  <OrderResult\n    variant=\"confirm\"\n    eyebrow=\"ИГРОВЫЕ ДЕНЬГИ\"\n    title=\"Подтвердить покупку\"\n    items={[CHAIR_ITEM]}\n    totalLabel=\"Итого\"\n    totalValue=\"1 450 $\"\n    balanceLabel=\"Баланс после покупки\"\n    balanceValue=\"27 050 $\"\n    actions={[{ label: 'Купить за 1 450 $', variant: 'primary', disabled: true }]}\n  />\n);",
+          "template": [
+            "const ConfirmDisabled = () => (\n  <OrderResult",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"confirm\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "eyebrow",
+              "text": "\n    eyebrow=\"ИГРОВЫЕ ДЕНЬГИ\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Подтвердить покупку\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[CHAIR_ITEM]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalLabel",
+              "text": "\n    totalLabel=\"Итого\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalValue",
+              "text": "\n    totalValue=\"1 450 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "balanceLabel",
+              "text": "\n    balanceLabel=\"Баланс после покупки\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "balanceValue",
+              "text": "\n    balanceValue=\"27 050 $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actions",
+              "text": "\n    actions={[{ label: 'Купить за 1 450 $', variant: 'primary', disabled: true }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "eyebrow",
+                "title",
+                "items",
+                "totalLabel",
+                "totalValue",
+                "balanceLabel",
+                "balanceValue",
+                "actions"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `CHAIR_ITEM` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

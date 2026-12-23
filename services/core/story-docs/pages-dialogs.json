@@ -1,0 +1,93 @@
+{
+  "components": {
+    "pages-dialogs": {
+      "id": "pages-dialogs",
+      "name": "StoreHome",
+      "path": "./src/pages/dialogs.stories.tsx",
+      "import": "import { CartPanel } from '../components/cart-panel/CartPanel';\nimport { CheckoutPanel } from '../components/checkout-panel/CheckoutPanel';\nimport { DialogBackdrop } from '../components/dialog-backdrop/DialogBackdrop';\nimport { StoreHome } from '../components/store-home/StoreHome';",
+      "stories": {
+        "pages-dialogs--storefront": {
+          "id": "pages-dialogs--storefront",
+          "name": "Storefront",
+          "snippet": "const Storefront = (args) => <DialogsScreen variant={args.variant ?? 'storefront'} />;",
+          "template": [
+            "const Storefront = (args) => <DialogsScreen variant={args.variant ?? 'storefront'} />;"
+          ]
+        },
+        "pages-dialogs--bundles": {
+          "id": "pages-dialogs--bundles",
+          "name": "Bundles",
+          "snippet": "const Bundles = (args) => <DialogsScreen variant={args.variant ?? 'bundles'} />;",
+          "template": [
+            "const Bundles = (args) => <DialogsScreen variant={args.variant ?? 'bundles'} />;"
+          ]
+        },
+        "pages-dialogs--events": {
+          "id": "pages-dialogs--events",
+          "name": "Events",
+          "snippet": "const Events = (args) => <DialogsScreen variant={args.variant ?? 'events'} />;",
+          "template": [
+            "const Events = (args) => <DialogsScreen variant={args.variant ?? 'events'} />;"
+          ]
+        },
+        "pages-dialogs--vip": {
+          "id": "pages-dialogs--vip",
+          "name": "Vip",
+          "snippet": "const Vip = (args) => <DialogsScreen variant={args.variant ?? 'vip'} />;",
+          "template": [
+            "const Vip = (args) => <DialogsScreen variant={args.variant ?? 'vip'} />;"
+          ]
+        },
+        "pages-dialogs--awards": {
+          "id": "pages-dialogs--awards",
+          "name": "Awards",
+          "snippet": "const Awards = (args) => <DialogsScreen variant={args.variant ?? 'awards'} />;",
+          "template": [
+            "const Awards = (args) => <DialogsScreen variant={args.variant ?? 'awards'} />;"
+          ]
+        },
+        "pages-dialogs--medical": {
+          "id": "pages-dialogs--medical",
+          "name": "Medical",
+          "snippet": "const Medical = (args) => <DialogsScreen variant={args.variant ?? 'medical'} />;",
+          "template": [
+            "const Medical = (args) => <DialogsScreen variant={args.variant ?? 'medical'} />;"
+          ]
+        },
+        "pages-dialogs--police": {
+          "id": "pages-dialogs--police",
+          "name": "Police",
+          "snippet": "const Police = (args) => <DialogsScreen variant={args.variant ?? 'police'} />;",
+          "template": [
+            "const Police = (args) => <DialogsScreen variant={args.variant ?? 'police'} />;"
+          ]
+        },
+        "pages-dialogs--studio": {
+          "id": "pages-dialogs--studio",
+          "name": "Studio",
+          "snippet": "const Studio = (args) => <DialogsScreen variant={args.variant ?? 'studio'} />;",
+          "template": [
+            "const Studio = (args) => <DialogsScreen variant={args.variant ?? 'studio'} />;"
+          ]
+        },
+        "pages-dialogs--with-cart-dialog": {
+          "id": "pages-dialogs--with-cart-dialog",
+          "name": "With Cart Dialog",
+          "snippet": "const WithCartDialog = (args) => <DialogsWithCartScreen variant={args.variant ?? 'storefront'} />;",
+          "template": [
+            "const WithCartDialog = (args) => <DialogsWithCartScreen variant={args.variant ?? 'storefront'} />;"
+          ]
+        },
+        "pages-dialogs--with-checkout-dialog": {
+          "id": "pages-dialogs--with-checkout-dialog",
+          "name": "With Checkout Dialog",
+          "snippet": "const WithCheckoutDialog = () => <DialogsWithCheckoutScreen />;",
+          "template": [
+            "const WithCheckoutDialog = () => <DialogsWithCheckoutScreen />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

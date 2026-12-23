@@ -1,0 +1,21 @@
+{
+  "components": {
+    "pages-foundations": {
+      "id": "pages-foundations",
+      "name": "Foundations",
+      "path": "./src/pages/foundations.stories.tsx",
+      "import": "import { Icon } from '../components/icon/Icon';",
+      "stories": {
+        "pages-foundations--foundations": {
+          "id": "pages-foundations--foundations",
+          "name": "Foundations",
+          "snippet": "const Foundations = () => <FoundationsPage />;",
+          "template": [
+            "const Foundations = () => <FoundationsPage />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

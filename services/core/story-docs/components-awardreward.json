@@ -1,0 +1,201 @@
+{
+  "components": {
+    "components-awardreward": {
+      "id": "components-awardreward",
+      "name": "AwardReward",
+      "path": "./src/components/award-reward/AwardReward.stories.tsx",
+      "import": "import { AwardReward } from './AwardReward';",
+      "stories": {
+        "components-awardreward--progress": {
+          "id": "components-awardreward--progress",
+          "name": "Progress",
+          "snippet": "const Progress = () => (\n  <AwardReward\n    title=\"Кубок кампуса\"\n    description=\"Победи в финале межфакультетского турнира. Организатор подтвердит результат.\"\n    progress=\"Победы в финале · 0 / 1\"\n    status=\"progress\"\n  />\n);",
+          "template": [
+            "const Progress = () => (\n  <AwardReward",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Кубок кампуса\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Победи в финале межфакультетского турнира. Организатор подтвердит результат.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "progress",
+              "text": "\n    progress=\"Победы в финале · 0 / 1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"progress\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "description",
+                "progress",
+                "status"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Condition still in progress (0 / 1)."
+        },
+        "components-awardreward--complete": {
+          "id": "components-awardreward--complete",
+          "name": "Complete",
+          "snippet": "const Complete = () => (\n  <AwardReward\n    title=\"Открытый микрофон\"\n    description=\"Проведи три открытых концерта на площадках города. Каждый концерт отмечает куратор.\"\n    progress=\"Концерты · 3 / 3\"\n    status=\"complete\"\n  />\n);",
+          "template": [
+            "const Complete = () => (\n  <AwardReward",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Открытый микрофон\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Проведи три открытых концерта на площадках города. Каждый концерт отмечает куратор.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "progress",
+              "text": "\n    progress=\"Концерты · 3 / 3\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"complete\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "description",
+                "progress",
+                "status"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Condition met — award can be claimed (3 / 3)."
+        },
+        "components-awardreward--archived": {
+          "id": "components-awardreward--archived",
+          "name": "Archived",
+          "snippet": "const Archived = () => (\n  <AwardReward\n    title=\"Зимняя ярмарка\"\n    description=\"Зимняя ярмарка завершена. Трофей остался у участников. Следующий сезон пока не объявлен.\"\n    progress=\"Сезон завершён\"\n    status=\"archived\"\n  />\n);",
+          "template": [
+            "const Archived = () => (\n  <AwardReward",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Зимняя ярмарка\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Зимняя ярмарка завершена. Трофей остался у участников. Следующий сезон пока не объявлен.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "progress",
+              "text": "\n    progress=\"Сезон завершён\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"archived\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "description",
+                "progress",
+                "status"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Season is over — no progress counter, archive state."
+        },
+        "components-awardreward--two-stages": {
+          "id": "components-awardreward--two-stages",
+          "name": "Two Stages",
+          "snippet": "const TwoStages = () => (\n  <AwardReward\n    title=\"Кинопремьера\"\n    description=\"Поучаствуй в съёмке и показе короткометражки. Киностудия отметит оба этапа.\"\n    progress=\"Съёмка и премьера · 1 / 2\"\n    status=\"progress\"\n  />\n);",
+          "template": [
+            "const TwoStages = () => (\n  <AwardReward",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Кинопремьера\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Поучаствуй в съёмке и показе короткометражки. Киностудия отметит оба этапа.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "progress",
+              "text": "\n    progress=\"Съёмка и премьера · 1 / 2\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"progress\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "description",
+                "progress",
+                "status"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Mid-progress reward requiring two stages (1 / 2)."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

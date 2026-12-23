@@ -1,0 +1,751 @@
+{
+  "components": {
+    "components-showcasehero": {
+      "id": "components-showcasehero",
+      "path": "./src/components/showcase-hero/ShowcaseHero.stories.tsx",
+      "name": "ShowcaseHero",
+      "description": "Big feature card for the showcase carousel.\nBEM block: `.k-showcase-hero`, modifiers `--primary` / `--premium` / `--title-lg` / `--title-md`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ShowcaseHero",
+        "exportName": "ShowcaseHero",
+        "filePath": "src/components/showcase-hero/ShowcaseHero.tsx",
+        "props": {
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\" | \"premium\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"premium\""
+                }
+              ]
+            },
+            "description": "Accent + gradient tone: lime (`primary`) or violet (`premium`).",
+            "defaultValue": {
+              "value": "'primary'"
+            },
+            "parent": {
+              "name": "ShowcaseHeroProps",
+              "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShowcaseHeroProps",
+                "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"layers\" | \"pro\" | \"movie\"",
+              "value": [
+                {
+                  "value": "\"layers\""
+                },
+                {
+                  "value": "\"pro\""
+                },
+                {
+                  "value": "\"movie\""
+                }
+              ]
+            },
+            "description": "Category icon shown before the eyebrow.",
+            "defaultValue": {
+              "value": "'layers'"
+            },
+            "parent": {
+              "name": "ShowcaseHeroProps",
+              "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShowcaseHeroProps",
+                "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+              }
+            ]
+          },
+          "eyebrow": {
+            "name": "eyebrow",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Uppercase category label, e.g. «НАБОР ДЛЯ ГОСТИНОЙ».",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShowcaseHeroProps",
+              "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShowcaseHeroProps",
+                "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Big feature title, e.g. «Тёплый модерн».",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShowcaseHeroProps",
+              "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShowcaseHeroProps",
+                "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+              }
+            ]
+          },
+          "meta": {
+            "name": "meta",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Meta line, e.g. «10 предметов    •    Выгода 10%». Rendered with preserved spaces.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShowcaseHeroProps",
+              "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShowcaseHeroProps",
+                "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+              }
+            ]
+          },
+          "price": {
+            "name": "price",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Price label next to the CTA, e.g. «7 749 $».",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShowcaseHeroProps",
+              "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShowcaseHeroProps",
+                "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+              }
+            ]
+          },
+          "ctaLabel": {
+            "name": "ctaLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CTA label.",
+            "defaultValue": {
+              "value": "'Смотреть набор  →'"
+            },
+            "parent": {
+              "name": "ShowcaseHeroProps",
+              "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShowcaseHeroProps",
+                "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+              }
+            ]
+          },
+          "href": {
+            "name": "href",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Render the CTA as a link when provided.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShowcaseHeroProps",
+              "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShowcaseHeroProps",
+                "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+              }
+            ]
+          },
+          "onCtaClick": {
+            "name": "onCtaClick",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "CTA click handler when rendered as a button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShowcaseHeroProps",
+              "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShowcaseHeroProps",
+                "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+              }
+            ]
+          },
+          "image": {
+            "name": "image",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Background photo URL.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShowcaseHeroProps",
+              "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShowcaseHeroProps",
+                "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+              }
+            ]
+          },
+          "imageAlt": {
+            "name": "imageAlt",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Alt text for the background photo. Empty string for decorative use.",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "ShowcaseHeroProps",
+              "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShowcaseHeroProps",
+                "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+              }
+            ]
+          },
+          "hotspots": {
+            "name": "hotspots",
+            "required": false,
+            "type": {
+              "name": "ShowcaseHeroHotspot[]",
+              "element": {
+                "name": "ShowcaseHeroHotspot"
+              }
+            },
+            "description": "Product hotspots placed over the photo.",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "ShowcaseHeroProps",
+              "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShowcaseHeroProps",
+                "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+              }
+            ]
+          },
+          "slides": {
+            "name": "slides",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Total number of slides in the indicator.",
+            "defaultValue": {
+              "value": "4"
+            },
+            "parent": {
+              "name": "ShowcaseHeroProps",
+              "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShowcaseHeroProps",
+                "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+              }
+            ]
+          },
+          "activeSlide": {
+            "name": "activeSlide",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Zero-based index of the active slide.",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "ShowcaseHeroProps",
+              "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShowcaseHeroProps",
+                "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+              }
+            ]
+          },
+          "onSlideSelect": {
+            "name": "onSlideSelect",
+            "required": false,
+            "type": {
+              "name": "(index: number) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShowcaseHeroProps",
+              "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShowcaseHeroProps",
+                "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+              }
+            ]
+          },
+          "onPrev": {
+            "name": "onPrev",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShowcaseHeroProps",
+              "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShowcaseHeroProps",
+                "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+              }
+            ]
+          },
+          "onNext": {
+            "name": "onNext",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShowcaseHeroProps",
+              "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShowcaseHeroProps",
+                "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+              }
+            ]
+          },
+          "titleSize": {
+            "name": "titleSize",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"lg\" | \"md\"",
+              "value": [
+                {
+                  "value": "\"lg\""
+                },
+                {
+                  "value": "\"md\""
+                }
+              ]
+            },
+            "description": "Title scale: 46/54 (`lg`, default) or 34/40 (`md`, used by «Открытый микрофон»).",
+            "defaultValue": {
+              "value": "'lg'"
+            },
+            "parent": {
+              "name": "ShowcaseHeroProps",
+              "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShowcaseHeroProps",
+                "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+              }
+            ]
+          },
+          "backdrop": {
+            "name": "backdrop",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"warm\" | \"cool\"",
+              "value": [
+                {
+                  "value": "\"warm\""
+                },
+                {
+                  "value": "\"cool\""
+                }
+              ]
+            },
+            "description": "Gradient tint over the photo. Defaults to `cool` for premium, `warm` otherwise.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShowcaseHeroProps",
+              "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShowcaseHeroProps",
+                "fileName": "src/components/showcase-hero/ShowcaseHero.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes"
+            ],
+            "count": 277
+          }
+        ]
+      },
+      "argTypes": {
+        "tone": {
+          "name": "tone",
+          "description": "Accent + gradient tone: lime (`primary`) or violet (`premium`).",
+          "type": {
+            "required": false,
+            "raw": "\"primary\" | \"premium\"",
+            "name": "enum",
+            "value": [
+              "primary",
+              "premium"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\" | \"premium\""
+            },
+            "defaultValue": {
+              "summary": "'primary'"
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "Category icon shown before the eyebrow.",
+          "type": {
+            "required": false,
+            "raw": "\"layers\" | \"pro\" | \"movie\"",
+            "name": "enum",
+            "value": [
+              "layers",
+              "pro",
+              "movie"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"layers\" | \"pro\" | \"movie\""
+            },
+            "defaultValue": {
+              "summary": "'layers'"
+            }
+          }
+        },
+        "eyebrow": {
+          "name": "eyebrow",
+          "description": "Uppercase category label, e.g. «НАБОР ДЛЯ ГОСТИНОЙ».",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "Big feature title, e.g. «Тёплый модерн».",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "meta": {
+          "name": "meta",
+          "description": "Meta line, e.g. «10 предметов    •    Выгода 10%». Rendered with preserved spaces.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "price": {
+          "name": "price",
+          "description": "Price label next to the CTA, e.g. «7 749 $».",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "ctaLabel": {
+          "name": "ctaLabel",
+          "description": "CTA label.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Смотреть набор  →'"
+            }
+          }
+        },
+        "href": {
+          "name": "href",
+          "description": "Render the CTA as a link when provided.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onCtaClick": {
+          "name": "onCtaClick",
+          "description": "CTA click handler when rendered as a button.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "image": {
+          "name": "image",
+          "description": "Background photo URL.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "imageAlt": {
+          "name": "imageAlt",
+          "description": "Alt text for the background photo. Empty string for decorative use.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "hotspots": {
+          "name": "hotspots",
+          "description": "Product hotspots placed over the photo.",
+          "type": {
+            "required": false,
+            "raw": "ShowcaseHeroHotspot[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "ShowcaseHeroHotspot"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ShowcaseHeroHotspot[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "slides": {
+          "name": "slides",
+          "description": "Total number of slides in the indicator.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "4"
+            }
+          }
+        },
+        "activeSlide": {
+          "name": "activeSlide",
+          "description": "Zero-based index of the active slide.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "onSlideSelect": {
+          "name": "onSlideSelect",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(index: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(index: number) => void"
+            }
+          }
+        },
+        "onPrev": {
+          "name": "onPrev",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onNext": {
+          "name": "onNext",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "titleSize": {
+          "name": "titleSize",
+          "description": "Title scale: 46/54 (`lg`, default) or 34/40 (`md`, used by «Открытый микрофон»).",
+          "type": {
+            "required": false,
+            "raw": "\"lg\" | \"md\"",
+            "name": "enum",
+            "value": [
+              "lg",
+              "md"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"lg\" | \"md\""
+            },
+            "defaultValue": {
+              "summary": "'lg'"
+            }
+          }
+        },
+        "backdrop": {
+          "name": "backdrop",
+          "description": "Gradient tint over the photo. Defaults to `cool` for premium, `warm` otherwise.",
+          "type": {
+            "required": false,
+            "raw": "\"warm\" | \"cool\"",
+            "name": "enum",
+            "value": [
+              "warm",
+              "cool"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"warm\" | \"cool\""
+            }
+          }
+        }
+      }
+    }
+  }
+}

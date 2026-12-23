@@ -1,0 +1,582 @@
+{
+  "components": {
+    "components-checkoutpanel": {
+      "id": "components-checkoutpanel",
+      "path": "./src/components/checkout-panel/CheckoutPanel.stories.tsx",
+      "name": "CheckoutPanel",
+      "description": "BEM block `.k-checkout-panel`; elements `__list`, `__order`, `__divider`,\n`__note`, `__action`; modifiers `__list--single|double|scroll`,\n`__action--premium`.\nComposes `ServiceWindow` (compact), `CartLine` (compact order row) and `OrderSummary`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CheckoutPanel",
+        "exportName": "CheckoutPanel",
+        "filePath": "src/components/checkout-panel/CheckoutPanel.tsx",
+        "props": {
+          "method": {
+            "name": "method",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"game\" | \"premium\" | \"rental\"",
+              "value": [
+                {
+                  "value": "\"game\""
+                },
+                {
+                  "value": "\"premium\""
+                },
+                {
+                  "value": "\"rental\""
+                }
+              ]
+            },
+            "description": "Payment method drives the eyebrow label, eyebrow tone, total tone and CTA colour.",
+            "defaultValue": {
+              "value": "'game'"
+            },
+            "parent": {
+              "name": "CheckoutPanelProps",
+              "fileName": "src/components/checkout-panel/CheckoutPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckoutPanelProps",
+                "fileName": "src/components/checkout-panel/CheckoutPanel.tsx"
+              }
+            ]
+          },
+          "eyebrow": {
+            "name": "eyebrow",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Custom eyebrow content; defaults to the localised payment method label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckoutPanelProps",
+              "fileName": "src/components/checkout-panel/CheckoutPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckoutPanelProps",
+                "fileName": "src/components/checkout-panel/CheckoutPanel.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckoutPanelProps",
+              "fileName": "src/components/checkout-panel/CheckoutPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckoutPanelProps",
+                "fileName": "src/components/checkout-panel/CheckoutPanel.tsx"
+              }
+            ]
+          },
+          "subtitle": {
+            "name": "subtitle",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckoutPanelProps",
+              "fileName": "src/components/checkout-panel/CheckoutPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckoutPanelProps",
+                "fileName": "src/components/checkout-panel/CheckoutPanel.tsx"
+              }
+            ]
+          },
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "CheckoutPanelItem[]",
+              "element": {
+                "name": "CheckoutPanelItem"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckoutPanelProps",
+              "fileName": "src/components/checkout-panel/CheckoutPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckoutPanelProps",
+                "fileName": "src/components/checkout-panel/CheckoutPanel.tsx"
+              }
+            ]
+          },
+          "listMode": {
+            "name": "listMode",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"single\" | \"double\" | \"scroll\"",
+              "value": [
+                {
+                  "value": "\"single\""
+                },
+                {
+                  "value": "\"double\""
+                },
+                {
+                  "value": "\"scroll\""
+                }
+              ]
+            },
+            "description": "Overrides the auto height of the order list (1 item → single, 2 → double, 3+ → scroll).",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckoutPanelProps",
+              "fileName": "src/components/checkout-panel/CheckoutPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckoutPanelProps",
+                "fileName": "src/components/checkout-panel/CheckoutPanel.tsx"
+              }
+            ]
+          },
+          "totalLabel": {
+            "name": "totalLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'Итого'"
+            },
+            "parent": {
+              "name": "CheckoutPanelProps",
+              "fileName": "src/components/checkout-panel/CheckoutPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckoutPanelProps",
+                "fileName": "src/components/checkout-panel/CheckoutPanel.tsx"
+              }
+            ]
+          },
+          "totalValue": {
+            "name": "totalValue",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckoutPanelProps",
+              "fileName": "src/components/checkout-panel/CheckoutPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckoutPanelProps",
+                "fileName": "src/components/checkout-panel/CheckoutPanel.tsx"
+              }
+            ]
+          },
+          "balanceLabel": {
+            "name": "balanceLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckoutPanelProps",
+              "fileName": "src/components/checkout-panel/CheckoutPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckoutPanelProps",
+                "fileName": "src/components/checkout-panel/CheckoutPanel.tsx"
+              }
+            ]
+          },
+          "balanceValue": {
+            "name": "balanceValue",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckoutPanelProps",
+              "fileName": "src/components/checkout-panel/CheckoutPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckoutPanelProps",
+                "fileName": "src/components/checkout-panel/CheckoutPanel.tsx"
+              }
+            ]
+          },
+          "note": {
+            "name": "note",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckoutPanelProps",
+              "fileName": "src/components/checkout-panel/CheckoutPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckoutPanelProps",
+                "fileName": "src/components/checkout-panel/CheckoutPanel.tsx"
+              }
+            ]
+          },
+          "notePlacement": {
+            "name": "notePlacement",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"before\" | \"after\"",
+              "value": [
+                {
+                  "value": "\"before\""
+                },
+                {
+                  "value": "\"after\""
+                }
+              ]
+            },
+            "description": "Defaults to `before` for rental (Figma) and `after` for the other methods.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckoutPanelProps",
+              "fileName": "src/components/checkout-panel/CheckoutPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckoutPanelProps",
+                "fileName": "src/components/checkout-panel/CheckoutPanel.tsx"
+              }
+            ]
+          },
+          "actionLabel": {
+            "name": "actionLabel",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckoutPanelProps",
+              "fileName": "src/components/checkout-panel/CheckoutPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckoutPanelProps",
+                "fileName": "src/components/checkout-panel/CheckoutPanel.tsx"
+              }
+            ]
+          },
+          "onAction": {
+            "name": "onAction",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckoutPanelProps",
+              "fileName": "src/components/checkout-panel/CheckoutPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckoutPanelProps",
+                "fileName": "src/components/checkout-panel/CheckoutPanel.tsx"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckoutPanelProps",
+              "fileName": "src/components/checkout-panel/CheckoutPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckoutPanelProps",
+                "fileName": "src/components/checkout-panel/CheckoutPanel.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes"
+            ],
+            "count": 277
+          }
+        ]
+      },
+      "argTypes": {
+        "method": {
+          "name": "method",
+          "description": "Payment method drives the eyebrow label, eyebrow tone, total tone and CTA colour.",
+          "type": {
+            "required": false,
+            "raw": "\"game\" | \"premium\" | \"rental\"",
+            "name": "enum",
+            "value": [
+              "game",
+              "premium",
+              "rental"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"game\" | \"premium\" | \"rental\""
+            },
+            "defaultValue": {
+              "summary": "'game'"
+            }
+          }
+        },
+        "eyebrow": {
+          "name": "eyebrow",
+          "description": "Custom eyebrow content; defaults to the localised payment method label.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "subtitle": {
+          "name": "subtitle",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "items": {
+          "name": "items",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "CheckoutPanelItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "CheckoutPanelItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "CheckoutPanelItem[]"
+            }
+          }
+        },
+        "listMode": {
+          "name": "listMode",
+          "description": "Overrides the auto height of the order list (1 item → single, 2 → double, 3+ → scroll).",
+          "type": {
+            "required": false,
+            "raw": "\"single\" | \"double\" | \"scroll\"",
+            "name": "enum",
+            "value": [
+              "single",
+              "double",
+              "scroll"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"single\" | \"double\" | \"scroll\""
+            }
+          }
+        },
+        "totalLabel": {
+          "name": "totalLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Итого'"
+            }
+          }
+        },
+        "totalValue": {
+          "name": "totalValue",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "balanceLabel": {
+          "name": "balanceLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "balanceValue": {
+          "name": "balanceValue",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "note": {
+          "name": "note",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "notePlacement": {
+          "name": "notePlacement",
+          "description": "Defaults to `before` for rental (Figma) and `after` for the other methods.",
+          "type": {
+            "required": false,
+            "raw": "\"before\" | \"after\"",
+            "name": "enum",
+            "value": [
+              "before",
+              "after"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"before\" | \"after\""
+            }
+          }
+        },
+        "actionLabel": {
+          "name": "actionLabel",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onAction": {
+          "name": "onAction",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "components": {
+    "components-imageframe": {
+      "id": "components-imageframe",
+      "path": "./src/components/image-frame/ImageFrame.stories.tsx",
+      "name": "ImageFrame",
+      "description": "BEM block `.k-image-frame`, elements `__img`, `__overlay`, `__close`, `__close-icon`; modifiers `--cover` / `--contain`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ImageFrame",
+        "exportName": "ImageFrame",
+        "filePath": "src/components/image-frame/ImageFrame.tsx",
+        "props": {
+          "src": {
+            "name": "src",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ImageFrameProps",
+              "fileName": "src/components/image-frame/ImageFrame.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ImageFrameProps",
+                "fileName": "src/components/image-frame/ImageFrame.tsx"
+              }
+            ]
+          },
+          "alt": {
+            "name": "alt",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ImageFrameProps",
+              "fileName": "src/components/image-frame/ImageFrame.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ImageFrameProps",
+                "fileName": "src/components/image-frame/ImageFrame.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Height in rem units (1rem === 1 design unit at the 1440×960 base).",
+            "defaultValue": {
+              "value": "604"
+            },
+            "parent": {
+              "name": "ImageFrameProps",
+              "fileName": "src/components/image-frame/ImageFrame.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ImageFrameProps",
+                "fileName": "src/components/image-frame/ImageFrame.tsx"
+              }
+            ]
+          },
+          "fit": {
+            "name": "fit",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"cover\" | \"contain\"",
+              "value": [
+                {
+                  "value": "\"cover\""
+                },
+                {
+                  "value": "\"contain\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'cover'"
+            },
+            "parent": {
+              "name": "ImageFrameProps",
+              "fileName": "src/components/image-frame/ImageFrame.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ImageFrameProps",
+                "fileName": "src/components/image-frame/ImageFrame.tsx"
+              }
+            ]
+          },
+          "showClose": {
+            "name": "showClose",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ImageFrameProps",
+              "fileName": "src/components/image-frame/ImageFrame.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ImageFrameProps",
+                "fileName": "src/components/image-frame/ImageFrame.tsx"
+              }
+            ]
+          },
+          "closeLabel": {
+            "name": "closeLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'Закрыть'"
+            },
+            "parent": {
+              "name": "ImageFrameProps",
+              "fileName": "src/components/image-frame/ImageFrame.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ImageFrameProps",
+                "fileName": "src/components/image-frame/ImageFrame.tsx"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ImageFrameProps",
+              "fileName": "src/components/image-frame/ImageFrame.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ImageFrameProps",
+                "fileName": "src/components/image-frame/ImageFrame.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ImageFrameProps",
+              "fileName": "src/components/image-frame/ImageFrame.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ImageFrameProps",
+                "fileName": "src/components/image-frame/ImageFrame.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes"
+            ],
+            "count": 277
+          }
+        ]
+      },
+      "argTypes": {
+        "src": {
+          "name": "src",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "alt": {
+          "name": "alt",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "Height in rem units (1rem === 1 design unit at the 1440×960 base).",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "604"
+            }
+          }
+        },
+        "fit": {
+          "name": "fit",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"cover\" | \"contain\"",
+            "name": "enum",
+            "value": [
+              "cover",
+              "contain"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"cover\" | \"contain\""
+            },
+            "defaultValue": {
+              "summary": "'cover'"
+            }
+          }
+        },
+        "showClose": {
+          "name": "showClose",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "closeLabel": {
+          "name": "closeLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Закрыть'"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

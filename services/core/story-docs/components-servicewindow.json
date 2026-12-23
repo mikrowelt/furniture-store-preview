@@ -1,0 +1,364 @@
+{
+  "components": {
+    "components-servicewindow": {
+      "id": "components-servicewindow",
+      "name": "ServiceWindow",
+      "path": "./src/components/service-window/ServiceWindow.stories.tsx",
+      "import": "import { ServiceWindow } from './ServiceWindow';",
+      "stories": {
+        "components-servicewindow--default": {
+          "id": "components-servicewindow--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <ServiceWindow\n    title=\"Завершить аренду?\"\n    description=\"Весь набор «Открытый микрофон» исчезнет с площадки и из проката. Оплата за сутки не возвращается.\"\n    actions={[\n      { label: 'Вернуть набор', variant: 'primary' },\n      { label: 'Отмена', variant: 'secondary' },\n    ]}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <ServiceWindow",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Завершить аренду?\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Весь набор «Открытый микрофон» исчезнет с площадки и из проката. Оплата за сутки не возвращается.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actions",
+              "text": "\n    actions={[\n      { label: 'Вернуть набор', variant: 'primary' },\n      { label: 'Отмена', variant: 'secondary' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "description",
+                "actions"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-servicewindow--with-eyebrow-and-content": {
+          "id": "components-servicewindow--with-eyebrow-and-content",
+          "name": "With Eyebrow And Content",
+          "snippet": "const WithEyebrowAndContent = () => (\n  <ServiceWindow\n    title=\"Проверить доступ по роли\"\n    description=\"Это переключатель для макета. В игре роль и право расстановки задаёт сервер. Просмотр открывает служебный каталог. Расстановка дополнительно даёт право менять план своей площадки.\"\n    actions={[\n      { label: 'Просмотр', variant: 'secondary' },\n      { label: 'Расстановка', variant: 'secondary' },\n    ]}\n    size=\"lg\"\n    eyebrow=\"KULT HOME · ДЕМОРОЛЬ\"\n  >\n    <p style={{ fontSize: '16rem', lineHeight: '20rem', fontWeight: 500 }}>\n      Содержимое окна\n    </p>\n  </ServiceWindow>\n);",
+          "template": [
+            "const WithEyebrowAndContent = () => (\n  <ServiceWindow",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Проверить доступ по роли\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Это переключатель для макета. В игре роль и право расстановки задаёт сервер. Просмотр открывает служебный каталог. Расстановка дополнительно даёт право менять план своей площадки.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actions",
+              "text": "\n    actions={[\n      { label: 'Просмотр', variant: 'secondary' },\n      { label: 'Расстановка', variant: 'secondary' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"lg\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "eyebrow",
+              "text": "\n    eyebrow=\"KULT HOME · ДЕМОРОЛЬ\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "description",
+                "actions",
+                "size",
+                "eyebrow",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <p style={{ fontSize: '16rem', lineHeight: '20rem', fontWeight: 500 }}>\n      Содержимое окна\n    </p>",
+              "space": "\n    "
+            },
+            "\n  </ServiceWindow>\n);"
+          ]
+        },
+        "components-servicewindow--single-action": {
+          "id": "components-servicewindow--single-action",
+          "name": "Single Action",
+          "snippet": "const SingleAction = () => (\n  <ServiceWindow\n    title=\"Сбросить демо?\"\n    description=\"Очистятся покупки, расстановка, избранное и корзина в этом прототипе. Баланс вернётся к 28 500 $.\"\n    actions={[{ label: 'Понятно', variant: 'primary' }]}\n    eyebrow=\"KULT HOME · ДЕМО\"\n    footnote=\"Локальный прототип. Данные хранятся только в этой вкладке.\"\n  />\n);",
+          "template": [
+            "const SingleAction = () => (\n  <ServiceWindow",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Сбросить демо?\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Очистятся покупки, расстановка, избранное и корзина в этом прототипе. Баланс вернётся к 28 500 $.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actions",
+              "text": "\n    actions={[{ label: 'Понятно', variant: 'primary' }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "eyebrow",
+              "text": "\n    eyebrow=\"KULT HOME · ДЕМО\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footnote",
+              "text": "\n    footnote=\"Локальный прототип. Данные хранятся только в этой вкладке.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "description",
+                "actions",
+                "eyebrow",
+                "footnote"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-servicewindow--compact-width": {
+          "id": "components-servicewindow--compact-width",
+          "name": "Compact Width",
+          "snippet": "const CompactWidth = () => (\n  <ServiceWindow\n    title=\"Корзина\"\n    description=\"Весь набор «Открытый микрофон» исчезнет с площадки и из проката. Оплата за сутки не возвращается.\"\n    actions={[\n      { label: 'Вернуть набор', variant: 'primary' },\n      { label: 'Отмена', variant: 'secondary' },\n    ]}\n    width=\"compact\"\n    eyebrow=\"Игровые деньги\"\n  />\n);",
+          "template": [
+            "const CompactWidth = () => (\n  <ServiceWindow",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Корзина\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Весь набор «Открытый микрофон» исчезнет с площадки и из проката. Оплата за сутки не возвращается.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actions",
+              "text": "\n    actions={[\n      { label: 'Вернуть набор', variant: 'primary' },\n      { label: 'Отмена', variant: 'secondary' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width=\"compact\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "eyebrow",
+              "text": "\n    eyebrow=\"Игровые деньги\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "description",
+                "actions",
+                "width",
+                "eyebrow"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-servicewindow--wide-tone": {
+          "id": "components-servicewindow--wide-tone",
+          "name": "Wide Tone",
+          "snippet": "const WideTone = () => (\n  <ServiceWindow\n    title=\"Проверить покупку\"\n    description=\"Весь набор «Открытый микрофон» исчезнет с площадки и из проката. Оплата за сутки не возвращается.\"\n    actions={[\n      { label: 'Вернуть набор', variant: 'primary' },\n      { label: 'Отмена', variant: 'secondary' },\n    ]}\n    width=\"wide\"\n    eyebrow=\"Премиум · Демо\"\n    eyebrowTone=\"premium\"\n  />\n);",
+          "template": [
+            "const WideTone = () => (\n  <ServiceWindow",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Проверить покупку\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Весь набор «Открытый микрофон» исчезнет с площадки и из проката. Оплата за сутки не возвращается.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actions",
+              "text": "\n    actions={[\n      { label: 'Вернуть набор', variant: 'primary' },\n      { label: 'Отмена', variant: 'secondary' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width=\"wide\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "eyebrow",
+              "text": "\n    eyebrow=\"Премиум · Демо\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "eyebrowTone",
+              "text": "\n    eyebrowTone=\"premium\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "description",
+                "actions",
+                "width",
+                "eyebrow",
+                "eyebrowTone"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-servicewindow--without-close": {
+          "id": "components-servicewindow--without-close",
+          "name": "Without Close",
+          "snippet": "const WithoutClose = () => (\n  <ServiceWindow\n    title=\"Завершить аренду?\"\n    description=\"Весь набор «Открытый микрофон» исчезнет с площадки и из проката. Оплата за сутки не возвращается.\"\n    actions={[\n      { label: 'Вернуть набор', variant: 'primary' },\n      { label: 'Отмена', variant: 'secondary' },\n    ]}\n    showClose={false}\n  />\n);",
+          "template": [
+            "const WithoutClose = () => (\n  <ServiceWindow",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Завершить аренду?\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Весь набор «Открытый микрофон» исчезнет с площадки и из проката. Оплата за сутки не возвращается.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actions",
+              "text": "\n    actions={[\n      { label: 'Вернуть набор', variant: 'primary' },\n      { label: 'Отмена', variant: 'secondary' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showClose",
+              "text": "\n    showClose={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "description",
+                "actions",
+                "showClose"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-servicewindow--disabled": {
+          "id": "components-servicewindow--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <ServiceWindow\n    title=\"Завершить аренду?\"\n    description=\"Весь набор «Открытый микрофон» исчезнет с площадки и из проката. Оплата за сутки не возвращается.\"\n    actions={[\n      { label: 'Вернуть набор', variant: 'primary', disabled: true },\n      { label: 'Отмена', variant: 'secondary' },\n    ]}\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <ServiceWindow",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Завершить аренду?\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Весь набор «Открытый микрофон» исчезнет с площадки и из проката. Оплата за сутки не возвращается.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actions",
+              "text": "\n    actions={[\n      { label: 'Вернуть набор', variant: 'primary', disabled: true },\n      { label: 'Отмена', variant: 'secondary' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "description",
+                "actions"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

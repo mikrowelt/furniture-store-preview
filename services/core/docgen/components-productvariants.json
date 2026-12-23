@@ -1,0 +1,205 @@
+{
+  "components": {
+    "components-productvariants": {
+      "id": "components-productvariants",
+      "path": "./src/components/product-variants/ProductVariants.stories.tsx",
+      "name": "ProductVariants",
+      "description": "BEM block: `.k-product-variants`, elements `__label` / `__row` / `__thumb` / `__image`;\nmodifier `__thumb--selected`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ProductVariants",
+        "exportName": "ProductVariants",
+        "filePath": "src/components/product-variants/ProductVariants.tsx",
+        "props": {
+          "options": {
+            "name": "options",
+            "required": true,
+            "type": {
+              "name": "ProductVariantOption[]",
+              "element": {
+                "name": "ProductVariantOption"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProductVariantsProps",
+              "fileName": "src/components/product-variants/ProductVariants.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProductVariantsProps",
+                "fileName": "src/components/product-variants/ProductVariants.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Caption above the thumbnails.",
+            "defaultValue": {
+              "value": "'Другие варианты'"
+            },
+            "parent": {
+              "name": "ProductVariantsProps",
+              "fileName": "src/components/product-variants/ProductVariants.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProductVariantsProps",
+                "fileName": "src/components/product-variants/ProductVariants.tsx"
+              }
+            ]
+          },
+          "selectedId": {
+            "name": "selectedId",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Controlled selected option id. Omit to let the switcher manage selection itself.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProductVariantsProps",
+              "fileName": "src/components/product-variants/ProductVariants.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProductVariantsProps",
+                "fileName": "src/components/product-variants/ProductVariants.tsx"
+              }
+            ]
+          },
+          "defaultSelectedId": {
+            "name": "defaultSelectedId",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProductVariantsProps",
+              "fileName": "src/components/product-variants/ProductVariants.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProductVariantsProps",
+                "fileName": "src/components/product-variants/ProductVariants.tsx"
+              }
+            ]
+          },
+          "onSelect": {
+            "name": "onSelect",
+            "required": false,
+            "type": {
+              "name": "(option: ProductVariantOption) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProductVariantsProps",
+              "fileName": "src/components/product-variants/ProductVariants.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProductVariantsProps",
+                "fileName": "src/components/product-variants/ProductVariants.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes"
+            ],
+            "count": 276
+          }
+        ]
+      },
+      "argTypes": {
+        "options": {
+          "name": "options",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "ProductVariantOption[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "ProductVariantOption"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ProductVariantOption[]"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Caption above the thumbnails.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Другие варианты'"
+            }
+          }
+        },
+        "selectedId": {
+          "name": "selectedId",
+          "description": "Controlled selected option id. Omit to let the switcher manage selection itself.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "defaultSelectedId": {
+          "name": "defaultSelectedId",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onSelect": {
+          "name": "onSelect",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(option: ProductVariantOption) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(option: ProductVariantOption) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

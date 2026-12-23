@@ -1,0 +1,61 @@
+{
+  "components": {
+    "pages-cart": {
+      "id": "pages-cart",
+      "name": "Cart",
+      "path": "./src/pages/cart.stories.tsx",
+      "import": "import { CartPanel } from '../components/cart-panel/CartPanel';\nimport { CheckoutPanel } from '../components/checkout-panel/CheckoutPanel';\nimport { DialogBackdrop } from '../components/dialog-backdrop/DialogBackdrop';\nimport { StoreHome } from '../components/store-home/StoreHome';",
+      "stories": {
+        "pages-cart--cart": {
+          "id": "pages-cart--cart",
+          "name": "Cart",
+          "snippet": "const Cart = () => <CartScreen />;",
+          "template": [
+            "const Cart = () => <CartScreen />;"
+          ]
+        },
+        "pages-cart--cart-empty": {
+          "id": "pages-cart--cart-empty",
+          "name": "Cart Empty",
+          "snippet": "const CartEmpty = () => <CartEmptyScreen />;",
+          "template": [
+            "const CartEmpty = () => <CartEmptyScreen />;"
+          ]
+        },
+        "pages-cart--confirm-purchase": {
+          "id": "pages-cart--confirm-purchase",
+          "name": "Confirm Purchase",
+          "snippet": "const ConfirmPurchase = () => <ConfirmPurchaseScreen />;",
+          "template": [
+            "const ConfirmPurchase = () => <ConfirmPurchaseScreen />;"
+          ]
+        },
+        "pages-cart--demo-purchase": {
+          "id": "pages-cart--demo-purchase",
+          "name": "Demo Purchase",
+          "snippet": "const DemoPurchase = () => <DemoPurchaseScreen />;",
+          "template": [
+            "const DemoPurchase = () => <DemoPurchaseScreen />;"
+          ]
+        },
+        "pages-cart--confirm-rental": {
+          "id": "pages-cart--confirm-rental",
+          "name": "Confirm Rental",
+          "snippet": "const ConfirmRental = () => <ConfirmRentalScreen />;",
+          "template": [
+            "const ConfirmRental = () => <ConfirmRentalScreen />;"
+          ]
+        },
+        "pages-cart--kit-sheet": {
+          "id": "pages-cart--kit-sheet",
+          "name": "Kit Sheet",
+          "snippet": "const KitSheet = () => <CartSheetScreen />;",
+          "template": [
+            "const KitSheet = () => <CartSheetScreen />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
