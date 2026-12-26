@@ -1,1 +1,0 @@
-import{j as r}from"./jsx-runtime-u17CrQMm.js";import{C as e}from"./CategoryRow-B_xxmnjC.js";function j({items:a,activeId:i,onSelect:n,className:s="",...c}){const l=["k-category-grid",s].filter(Boolean).join(" ");return r.jsx("div",{className:l,...c,children:a.map(o=>r.jsx(e,{icon:o.icon,label:o.label,active:o.id===i,onClick:()=>n?.(o.id)},o.id))})}export{j as C};

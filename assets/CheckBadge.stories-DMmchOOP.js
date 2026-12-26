@@ -1,1 +1,0 @@
-import{p as t}from"./iframe-vEIT3sYH.js";import{C as e}from"./CheckBadge-DLxRgFN7.js";import"./preload-helper-PPVm8Dsz.js";import"./jsx-runtime-u17CrQMm.js";import"./Icon-DkS_GjoH.js";const o=t.meta({title:"Components/CheckBadge",component:e,parameters:{layout:"centered"}}),s=o.story({}),c=["Default"];export{s as Default,c as __namedExportsOrder};

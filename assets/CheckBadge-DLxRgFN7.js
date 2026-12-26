@@ -1,1 +1,0 @@
-import{j as e}from"./jsx-runtime-u17CrQMm.js";import{I as s}from"./Icon-DkS_GjoH.js";function i({className:c="",...a}){const o=["k-check-badge",c].filter(Boolean).join(" ");return e.jsx("div",{className:o,"aria-hidden":"true",...a,children:e.jsx(s,{name:"check",className:"k-check-badge__icon"})})}export{i as C};
